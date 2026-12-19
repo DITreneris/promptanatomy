@@ -444,9 +444,9 @@
         }
         var ctaSecondary = document.querySelector('.header-cta .cta-button-outline');
         if (ctaSecondary) {
-            ctaSecondary.textContent = uiText('CEO playbooks ↓', 'See CEO playbooks ↓');
-            ctaSecondary.setAttribute('href', '#pdf-guides');
-            ctaSecondary.setAttribute('aria-label', uiText('Peržiūrėti CEO PDF playbooks', 'See CEO PDF playbooks'));
+            ctaSecondary.textContent = uiText('Komandoms ↓', 'For teams ↓');
+            ctaSecondary.setAttribute('href', '#team-cta');
+            ctaSecondary.setAttribute('aria-label', uiText('Komandoms', 'For teams'));
         }
         var opsTitle = document.querySelector('[data-copy-ops-title]');
         if (opsTitle) opsTitle.textContent = 'Operacinis centras';
@@ -754,9 +754,9 @@
         document.querySelectorAll('.hub-map-item[data-module]').forEach(function (el) {
             var mod = el.getAttribute('data-module');
             if (mod === 'hub') el.setAttribute('href', ANATOMY_URL);
-            if (mod === 'library') el.setAttribute('href', 'https://promptanatomy.info/');
-            if (mod === 'content') el.setAttribute('href', 'https://www.promptanatomy.space/');
-            if (mod === 'free-lesson') el.setAttribute('href', 'https://promptanatomy.cloud/');
+            if (mod === 'library') el.setAttribute('href', '/playbooks/library/');
+            if (mod === 'content') el.setAttribute('href', '/playbooks/marketing/');
+            if (mod === 'free-lesson') el.setAttribute('href', '/playbooks/daily/');
         });
 
         if (window.lucide && typeof window.lucide.createIcons === 'function') {

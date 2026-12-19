@@ -1342,8 +1342,10 @@
     <link rel="stylesheet" href="../styles/tokens.css">
     <link rel="stylesheet" href="../styles/components.css">
     <link rel="stylesheet" href="../styles/utilities.css">
+    <link rel="stylesheet" href="/playbooks/pb-shared.css">
 </head>
 <body>
+    <nav class="pb-bar" aria-label="Promptų anatomija"><a class="pb-bar__back" href="/playbooks/lt/">← Visi playbook’ai</a><a class="pb-bar__cta" href="/lt">Promptų anatomija</a></nav>
     <a href="#main-content" class="skip-link">Pereiti prie turinio</a>
     <div class="container">
         <main id="main-content">
@@ -1406,7 +1408,11 @@
 
         
 
-        <!-- CMO_PDF_STOREFRONT -->
+        <section class="pb-team-cta no-print" id="team-cta" aria-labelledby="team-cta-title">
+            <h2 id="team-cta-title">Įdiekite metodą visoje komandoje</h2>
+            <p>Promptų anatomija moko komandas metodo, kuriuo paremti šie promptai.</p>
+            <a class="pb-team-cta__btn" href="/lt#pricing">Žiūrėti planus</a>
+        </section>
 
         <!-- LIBRARY NAV -->
         <div class="progress-wrap" id="progressIndicator" aria-live="polite" aria-atomic="true">
@@ -1422,7 +1428,7 @@
             <a href="#block3">Check</a>
             <a href="#block5">Improve</a>
             <span class="progress-jump-sep" aria-hidden="true">·</span>
-            <a href="#pdf-storefront" id="progressJumpPro">Pricing</a>
+            <a href="#team-cta" id="progressJumpPro">Komandoms</a>
             <span class="progress-jump-sep" aria-hidden="true">·</span>
             <a href="#faq" id="progressJumpFaq">DUK</a>
         </nav>
@@ -1729,38 +1735,6 @@ Klausimai:
 
 
 
-        <section class="upgrade-section pro-contents" id="pro-contents" aria-labelledby="pro-contents-title">
-            <p class="pro-contents-eyebrow" id="pro-contents-eyebrow">Pro</p>
-            <h2 id="pro-contents-title">Dar 6 workflow Pro rinkinyje</h2>
-            <p class="pro-contents-lead" id="pro-contents-lead">Pilni promptų kūnai offline Pro rinkinyje.</p>
-            <ul class="pro-contents-list" role="list">
-                <li class="pro-contents-item" id="block4" data-teaser-prompt="4">
-                    <span class="pro-contents-job" id="pro-contents-job-4">Video</span>
-                    <span class="pro-contents-outcome" id="prompt-desc-4">30 s video su kabliuku ir CTA</span>
-                </li>
-                <li class="pro-contents-item" id="block6" data-teaser-prompt="6">
-                    <span class="pro-contents-job" id="pro-contents-job-6">Prieštaravimai</span>
-                    <span class="pro-contents-outcome" id="prompt-desc-6">10 vienetų prieštaravimams</span>
-                </li>
-                <li class="pro-contents-item" id="block7" data-teaser-prompt="7">
-                    <span class="pro-contents-job" id="pro-contents-job-7">Lead gen</span>
-                    <span class="pro-contents-outcome" id="prompt-desc-7">Lead postas + DM seka</span>
-                </li>
-                <li class="pro-contents-item" id="block8" data-teaser-prompt="8">
-                    <span class="pro-contents-job" id="pro-contents-job-8">Istorija</span>
-                    <span class="pro-contents-outcome" id="prompt-desc-8">Case study struktūra</span>
-                </li>
-                <li class="pro-contents-item" id="block9" data-teaser-prompt="9">
-                    <span class="pro-contents-job" id="pro-contents-job-9">SEO</span>
-                    <span class="pro-contents-outcome" id="prompt-desc-9">Pillar + subtemos</span>
-                </li>
-                <li class="pro-contents-item" id="block10" data-teaser-prompt="10">
-                    <span class="pro-contents-job" id="pro-contents-job-10">Valdymas</span>
-                    <span class="pro-contents-outcome" id="prompt-desc-10">Control-center planas</span>
-                </li>
-            </ul>
-            <a class="btn" id="pro-contents-cta" href="#pdf-storefront">Žiūrėti Complete rinkinį</a>
-        </section>
 
         <section class="objectives objectives--skim" id="executive-summary" aria-labelledby="executive-summary-title">
             <h2 id="executive-summary-title" class="visually-hidden">Kaip naudoti</h2>
@@ -1862,7 +1836,7 @@ Klausimai:
                 <li role="listitem"><a href="https://t.me/prompt_anatomy" target="_blank" rel="noopener noreferrer">Telegram grupė</a></li>
                 <li role="listitem"><a href="mailto:info@promptanatomy.app">info@promptanatomy.app</a></li>
             </ul>
-            <p class="ecosystem-strip-related">Susijęs: <a href="https://ditreneris.github.io/leader/en/" target="_blank" rel="noopener noreferrer">Prompt Anatomy Leader</a> (CEO/COO rinkinys)</p>
+            <p class="ecosystem-strip-related">Susijęs: <a href="/playbooks/executives/en/" target="_blank" rel="noopener noreferrer">Prompt Anatomy Leader</a> (CEO/COO rinkinys)</p>
         </section>
 
         <!-- FOOTER -->
@@ -1875,7 +1849,7 @@ Klausimai:
 
         <footer class="footer">
             <div class="cmo-footer-meta print-muted">
-                <p class="cmo-footer-crosslink">Reikia CEO/COO rinkinio? <a href="https://ditreneris.github.io/leader/en/" target="_blank" rel="noopener noreferrer">Atidaryti Prompt Anatomy Leader</a></p>
+                <p class="cmo-footer-crosslink">Reikia CEO/COO rinkinio? <a href="/playbooks/executives/en/" target="_blank" rel="noopener noreferrer">Atidaryti Prompt Anatomy Leader</a></p>
                 <p class="cmo-kit-version" data-version="1.11.0">Turinio DI sistema v1.11.0</p>
             </div>
 
@@ -2012,9 +1986,9 @@ Klausimai:
                 setText('#hero-diagram-label', 'From brief → image prompt');
                 var ctaBrief = el('heroCtaBrief');
                 if (ctaBrief) {
-                    ctaBrief.textContent = 'See pricing';
-                    ctaBrief.setAttribute('href', '#pdf-storefront');
-                    setLabel(ctaBrief, 'See pricing – go to pricing');
+                    ctaBrief.textContent = 'For teams';
+                    ctaBrief.setAttribute('href', '#team-cta');
+                    setLabel(ctaBrief, 'For teams – go to team training');
                 }
                 var ctaSpine = el('heroCtaSpine');
                 if (ctaSpine) {
@@ -2072,9 +2046,7 @@ Klausimai:
                     2: { category: 'Create', title: 'One idea → 7 formats', desc: 'From one idea — 7 channel units in ~5–10 min', infoStrong: 'One idea, many formats:', infoP: '1 idea = 7 units. Time saved, consistency kept.', cta: 'Paste into ChatGPT or Claude and replace placeholders with your data.', copyBtn: 'Copy prompt', codeAria: 'Select and copy prompt 2', infoAria: 'Information: prompt 2', btnAria: 'Copy prompt 2 to clipboard', doneAria: 'Mark as done', doneLabel: 'Mark as done' },
                     3: { category: 'Check', title: 'LinkedIn authority building', desc: 'Authority LinkedIn post with proof in ~3–5 min', infoStrong: 'Authority:', infoP: 'Proof + concrete points = trust and engagement.', cta: 'Copy this prompt into ChatGPT or Claude, fill in the brackets, and run it.', copyBtn: 'Copy prompt', codeAria: 'Select and copy prompt 3', infoAria: 'Information: prompt 3', btnAria: 'Copy prompt 3 to clipboard', doneAria: 'Mark as done', doneLabel: 'Mark as done' },
                     5: { category: 'Improve', title: 'Daily analysis (Action→Decision)', desc: 'From metrics — 4 actions for tomorrow in ~3–5 min', infoStrong: 'Closed loop:', infoP: 'Metrics without action = standing still. Data → decisions.', cta: 'Copy this prompt into ChatGPT or Claude, fill in the brackets, and run it.', copyBtn: 'Copy prompt', codeAria: 'Select and copy prompt 5', infoAria: 'Information: prompt 5', btnAria: 'Copy prompt 5 to clipboard', doneAria: 'Mark as done', doneLabel: 'Mark as done' }
-                };
-                setText('#pro-contents-title', 'Also in the Pro kit');
-                setText('#pro-contents-lead', 'Full prompt bodies offline in Pro.');
+                };
                 var proCatalogEn = {
                     4: { job: 'Video', outcome: '30s video with hook and CTA' },
                     6: { job: 'Objections', outcome: '10 assets for objections' },
@@ -2120,16 +2092,12 @@ Klausimai:
                 var faqSummaries = qa('#faq .faq-items--primary .faq-item summary');
                 var faqAnswers = qa('#faq .faq-items--primary .faq-item p');
                 var faqSummaryTexts = [
-                    'Is this a course or a tool?',
-                    'Can I get a refund?',
-                    'What does the team license cover?',
+                    'Is this a course or a tool?',
                     'Will my data be sold or shared?'
                 ];
                 var faqAnswerTexts = [
-                    'This page is the Content AI System. You fill a brief, copy a prompt, and paste it into your own AI tool. It is not the course on promptanatomy.app. The paid kits are PDFs you download, not another login.',
-                    'Yes. 14-day no-questions refund. Reply to your Stripe receipt or email info@promptanatomy.app. We approve through Stripe and revoke the download link.',
-                    'One in-house marketing team at one company. CMO + 1–4 directs, or one CMO equivalent. Print and share within that team. No agency, multi-brand, or training-resale rights without a separate license.',
-                    'No. Stripe processes payment and Resend delivers the email — we store no marketing list and do not add you to one. Post-purchase tips are transactional only. See our privacy page.'
+                    'This page is the Content AI System. You fill a brief, copy a prompt, and paste it into your own AI tool. It is not the course on promptanatomy.app.',
+                    'No. The page runs in your browser and does not send what you type to us. See our privacy page.'
                 ];
                 faqSummaries.forEach(function(item, i) { if (faqSummaryTexts[i]) item.textContent = faqSummaryTexts[i]; });
                 faqAnswers.forEach(function(item, i) { if (faqAnswerTexts[i]) item.textContent = faqAnswerTexts[i]; });
@@ -2161,7 +2129,7 @@ Klausimai:
                 });
                 var ecoRelated = q('.ecosystem-strip-related');
                 if (ecoRelated) {
-                    ecoRelated.innerHTML = 'Related: <a href="https://promptanatomy.ceo/" target="_blank" rel="noopener noreferrer">Prompt Anatomy Leader</a>';
+                    ecoRelated.innerHTML = 'Related: <a href="/playbooks/executives/" target="_blank" rel="noopener noreferrer">Prompt Anatomy Leader</a>';
                 }
 
                 var removeEl = function(n) {

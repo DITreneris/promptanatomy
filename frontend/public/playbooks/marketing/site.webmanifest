@@ -1,7 +1,7 @@
 {
   "name": "Prompt Anatomy",
   "short_name": "PA Library",
-  "description": "Content AI System for marketing leaders – 4 core workflows, creative brief builder, offline kits on promptanatomy.space.",
+  "description": "Content AI System for marketing leaders – 4 core workflows, creative brief builder, part of Prompt Anatomy playbooks.",
   "start_url": "/en/",
   "display": "standalone",
   "background_color": "#0B1320",

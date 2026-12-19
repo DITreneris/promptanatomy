@@ -1,0 +1,61 @@
+/* Shared chrome injected into every /playbooks/<role>/ page (hub tokens). */
+.pb-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 1rem;
+  background: #0b1320;
+  font: 500 0.875rem/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+  position: relative;
+  z-index: 1000;
+}
+.pb-bar a {
+  color: #e8edf4;
+  text-decoration: none;
+}
+.pb-bar a:hover,
+.pb-bar a:focus-visible {
+  color: #cfa73a;
+  text-decoration: underline;
+}
+.pb-bar__cta {
+  color: #cfa73a !important;
+  font-weight: 600;
+}
+.pb-team-cta {
+  margin: 2.5rem auto;
+  max-width: 44rem;
+  padding: 1.75rem 1.5rem;
+  border: 1px solid #cfa73a;
+  border-radius: 12px;
+  background: #0b1320;
+  color: #e8edf4;
+  text-align: center;
+}
+.pb-team-cta h2 {
+  margin: 0 0 0.5rem;
+  color: #fff;
+  font-size: 1.35rem;
+}
+.pb-team-cta p {
+  margin: 0 0 1.25rem;
+  color: #c3ccd8;
+}
+.pb-team-cta__btn {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  border-radius: 8px;
+  background: #cfa73a;
+  color: #0b1320 !important;
+  font-weight: 700;
+  text-decoration: none;
+}
+.pb-team-cta__btn:hover,
+.pb-team-cta__btn:focus-visible {
+  background: #e0bc55;
+}
+@media print {
+  .pb-bar,
+  .pb-team-cta { display: none; }
+}

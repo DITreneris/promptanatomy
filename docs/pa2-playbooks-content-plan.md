@@ -38,19 +38,22 @@ flowchart LR
 Kiekvienam playbook'ui 3 iteracijos (R1, R2, R3); `people` — 4 (+R2b LT vertimas). Iš viso **16 peržiūros vienetų**, **7 Tomo peržiūros taškai** (po R1 · po kiekvieno R2 · po R3).
 
 ### Ciklas 0 — užfiksuoti
-- [ ] Hub commit: 1 banga (.lol unlink) ir `/playbooks` import — atskiri commit'ai, šaka `feat/pa2-playbooks`.
-- [ ] Inzinerija commit (M6 `spinoff_play` nuimtas) → tag → hub submodulio pin bump.
-- [ ] Push šakos → Vercel preview; patikra: `/playbooks/*` 200, redirect'ai, `/` SPA nepaveiktas.
+- [x] Hub commit: 1 banga (.lol unlink) ir `/playbooks` import — atskiri commit'ai, šaka `feat/pa2-playbooks`.
+- [x] Inzinerija commit (M6 `spinoff_play` nuimtas) → tag → hub submodulio pin bump (`2896dcb` / v1.6.8).
+- [x] Push šakos → Vercel preview; patikra: `/playbooks/*` 200, redirect'ai, `/` SPA nepaveiktas.
+- [x] Pataisa: importas praleido `executives/styles/` ir `library/css/tokens.css` (CSS `@import`); sync dabar tikrina ir CSS `url()`.
 
 ### R1 — struktūra ir komercija (visi kartu)
 Bendri vartai: 0 pirkimo teksto ($, PDF kortelės, Stripe checkout, refund, license), 0 nuorodų į spoke domenus, viena CTA į hub kainodarą.
 
-- [ ] **marketing:** pašalinti `#pricing` PDF korteles (Starter/Pro/Complete), „Also in the Pro kit“ / „Dar 6 workflow Pro rinkinyje“, FAQ apie refund/team license/Stripe; hero „See pricing“ → hub CTA.
-- [ ] **executives:** pašalinti „CEO PDF playbooks“ sekciją, PDF preview dialogą, „Questions before you buy“, trust row; `commerce.js` lieka tik copy krovimui arba išimamas.
-- [ ] **people:** pašalinti PDF guide korteles, sample PDF pirkimo kontekstą (sample gali likti kaip nemokamas), buyer FAQ.
-- [ ] **daily, library:** commerce nėra; tik nuorodos.
-- [ ] Visi: kryžminės nuorodos `promptanatomy.{cloud,info,space,help,ceo}` → `/playbooks/<role>/`; `.pro` ir `.blog` lieka.
-- [ ] Visi: navigacijoje nuoroda atgal į `/playbooks/` (LT → `/playbooks/lt/`).
+- [x] **marketing:** pašalinti `#pricing` PDF korteles (Starter/Pro/Complete), „Also in the Pro kit“ / „Dar 6 workflow Pro rinkinyje“, FAQ apie refund/team license/Stripe; hero „See pricing“ → hub CTA.
+- [x] **executives:** pašalinti „CEO PDF playbooks“ sekciją, PDF preview dialogą, „Questions before you buy“, trust row; `commerce.js` lieka tik copy krovimui arba išimamas.
+- [x] **people:** pašalinti PDF guide korteles, sample PDF pirkimo kontekstą (sample gali likti kaip nemokamas), buyer FAQ.
+- [x] **daily, library:** commerce nėra; tik nuorodos.
+- [x] Visi: kryžminės nuorodos `promptanatomy.{cloud,info,space,help,ceo}` → `/playbooks/<role>/`; `.pro` ir `.blog` lieka.
+- [x] Visi: navigacijoje nuoroda atgal į `/playbooks/` (LT → `/playbooks/lt/`).
+- [x] JSON-LD: `Product`/`Offer` mazgai ir pirkimo FAQ klausimai išimti; vietoj PDF parduotuvės — `#team-cta` blokas („See plans“ → `/#pricing`, LT → `/lt#pricing`); bendras `pb-shared.css`.
+- Liko R2/R3: executives LT puslapyje `commerce.js` rašo EN copy iš `sot.json`; og:image (.ceo) vis dar rodo PDF viršelius; ekosistemos diagrama (library) rodo spoke domenus; Alameda adresai.
 - [ ] Tomo peržiūra #1.
 - [ ] **Stripe (Tomas, dashboard):** all-time patikra .space/.ceo/.help → archyvuoti produktus → išjungti Payment Links → išjungti webhook.
 - [ ] 301 banga 5 (.cloud, .info) — spoke Vercel projektuose; banga 3 tik po Stripe.
