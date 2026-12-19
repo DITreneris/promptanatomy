@@ -1,0 +1,140 @@
+/* Design tokens – Prompt Anatomy Product Operator (DS 1.8.0; 1.6.2 atmosphere kept).
+   Source of truth: styles/design-tokens.json (asserted by design-system-smoke). */
+
+:root {
+  /* Surfaces */
+  --color-surface-page: #f6f1e8;
+  --color-surface-card: #ffffff;
+  --color-surface-subtle: #eee6d8;
+
+  /* Text */
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #475569;
+  --color-text-inverse: #ffffff;
+
+  /* Brand (gold + ink – mother site) */
+  --color-brand-primary: #cfa73a;
+  --color-brand-primary-hover: #e8b93c;
+  --color-brand-primary-pressed: #b8922f;
+  --color-brand-dark: #0b1320;
+  --color-brand-dark-hover: #152032;
+  --color-brand-tertiary: #2e9e7e;
+  --color-brand-tertiary-hover: #267d66;
+  --color-brand-tertiary-light: #ccfbf1;
+
+  --color-semantic-success: #38a169;
+  --color-semantic-success-hover: #2f855a;
+  --color-semantic-error: #e53e3e;
+  --color-border-default: #e0d6c6;
+
+  /* Shadows: elevation 0 = none; elevation 1 = restrained; diagram in the same family */
+  --shadow-elevation-0: none;
+  --shadow-elevation-1: 0 8px 24px rgba(15, 23, 42, 0.06);
+  --shadow-elevation-2: 0 8px 24px rgba(15, 23, 42, 0.06);
+  --shadow-elevation-hero: none;
+  --shadow-cta: none;
+  --shadow-cta-hover: none;
+  --shadow-modal: 0 20px 60px rgba(11, 19, 32, 0.16);
+  --shadow-soft: none;
+  --shadow-raised: 0 8px 24px rgba(15, 23, 42, 0.06);
+  --shadow-hero-diagram: 0 8px 24px rgba(15, 23, 42, 0.08);
+
+  /* Typography – Product Operator (serif = hero H1 only in components) */
+  --font-display: Fraunces, Georgia, 'Times New Roman', serif;
+  --font-ui: 'Source Sans 3', 'Source Sans Pro', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --font-size-caption: 12px;
+  --font-size-small: 14px;
+  --font-size-body: 17px;
+  --font-size-body-lg: 18px;
+  --font-size-lead: 18px;
+  --font-size-h3: 20px;
+  --font-size-title: 1.35rem;
+  --font-size-display: clamp(2rem, 4vw + 1rem, 3rem);
+  --font-size-display-lg: clamp(2.25rem, 5vw + 1rem, 3.25rem);
+  --line-height-body: 1.6;
+  --line-height-tight: 1.12;
+  --measure-prose: 70ch;
+
+  /* Hero atmosphere (full-bleed warm paper) */
+  --hero-bg: radial-gradient(circle at 50% 18%, rgba(255, 196, 0, 0.04), transparent 58%),
+    linear-gradient(180deg, #f6f1e8 0%, #ede4d4 100%);
+  --hero-ink: #0b1320;
+  --hero-muted: #475569;
+  --hero-gradient-start: #f6f1e8;
+  --hero-gradient-mid: #eee6d8;
+  --hero-gradient-end: #ede4d4;
+
+  /* Diagram (navy card on light hero) */
+  --color-hero-diagram-surface: #0b1320;
+  --color-hero-diagram-border: rgba(148, 163, 184, 0.2);
+  --color-hero-diagram-line: rgba(148, 163, 184, 0.55);
+  --color-hero-diagram-module: #111827;
+  --color-hero-diagram-muted: #a8b5c7;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-9: 36px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 16px;
+  --radius-pill: 9999px;
+
+  --focus-ring-width: 3px;
+  --focus-ring-offset: 2px;
+
+  --motion-fast: 0.2s;
+  --motion-base: 0.3s;
+
+  --shell-max: 1120px;
+  --shell-pad: 32px;
+
+  /* Legacy names (index.html inline – single source, no duplicate :root in HTML) */
+  --bg: var(--color-surface-page);
+  --white: #ffffff;
+  --text: var(--color-text-primary);
+  --text-light: var(--color-text-secondary);
+  --border: var(--color-border-default);
+
+  --accent-primary: var(--color-brand-primary);
+  --accent-primary-hover: var(--color-brand-primary-hover);
+  --accent-gold: var(--color-brand-primary);
+  --accent-gold-dark: var(--color-brand-primary-pressed);
+
+  --accent-dark: var(--color-brand-dark);
+  --accent-dark-hover: var(--color-brand-dark-hover);
+
+  --cta-bg: #cfa73a;
+  --cta-text: #0b1320;
+  --cta-hover: #e8b93c;
+
+  --tertiary: var(--color-brand-tertiary);
+  --tertiary-dark: #0f5132;
+  --tertiary-hover: var(--color-brand-tertiary-hover);
+  --tertiary-light: var(--color-brand-tertiary-light);
+
+  --blue: #475569;
+  --blue-light: #e8ecf0;
+  --orange: var(--color-brand-primary);
+  --orange-light: #fffbeb;
+  --green: var(--color-semantic-success);
+  --green-dark: var(--color-semantic-success-hover);
+  --error: var(--color-semantic-error);
+  --bg-subtle: var(--color-surface-subtle);
+
+  --community-cta-green: #0e7a33;
+  --community-cta-green-hover: #0b6b2d;
+}

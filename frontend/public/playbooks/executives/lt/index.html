@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="DI Operacinis Centras: legacy Lithuanian regression page for CEO/COO operations prompt testing.">
+    
+    <link rel="canonical" href="https://www.promptanatomy.app/playbooks/executives/lt/">
+    
+    <meta name="robots" content="noindex,follow">
+    <link rel="alternate" hreflang="en-US" href="https://www.promptanatomy.app/playbooks/executives/en/">
+    <link rel="alternate" hreflang="x-default" href="https://www.promptanatomy.app/playbooks/executives/en/">
+    <title>DI Operacinis Centras – TOP vadovams CEO / COO</title>
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Per 5 min. paversk KPI į aiškius savaitės prioritetus.">
+    <meta property="og:description" content="Sugeneruok kopijuojamą operacinės peržiūros promptą CEO ir COO. Įklijuok į ChatGPT, Claude arba Gemini.">
+    <meta property="og:locale" content="lt_LT">
+    <meta property="og:url" content="https://www.promptanatomy.app/playbooks/executives/lt/">
+    <meta property="og:site_name" content="Promptų Anatomija">
+    <meta property="og:image" content="https://www.promptanatomy.app/playbooks/executives/assets/og/og-cover.png?v=4">
+    <meta property="og:image:secure_url" content="https://www.promptanatomy.app/playbooks/executives/assets/og/og-cover.png?v=4">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Two CEO playbooks, one AI system — CEO AI Operations Playbook and CEO AI Strategy Playbook.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Per 5 min. paversk KPI į aiškius savaitės prioritetus.">
+    <meta name="twitter:description" content="Sugeneruok kopijuojamą operacinės peržiūros promptą CEO ir COO. Įklijuok į ChatGPT, Claude arba Gemini.">
+    <meta name="twitter:image" content="https://www.promptanatomy.app/playbooks/executives/assets/og/og-cover.png?v=4">
+    <meta name="twitter:image:alt" content="Two CEO playbooks, one AI system — CEO AI Operations Playbook and CEO AI Strategy Playbook.">
+    <meta name="twitter:site" content="@promptanatomy">
+
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","@id":"https://www.promptanatomy.app/playbooks/executives/en/#app","name":"AI Operations Center","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Browser-based executive prompt builder for US CEOs and COOs. Enter KPIs, project status, and board questions to generate a structured prompt for ChatGPT, Claude, or Gemini.","url":"https://www.promptanatomy.app/playbooks/executives/en/","publisher":{"@id":"https://www.promptanatomy.app/playbooks/executives/#organization"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://www.promptanatomy.app/playbooks/executives/en/#product-faq","mainEntity":[{"@type":"Question","name":"Ar jūs saugote mano duomenis?","acceptedAnswer":{"@type":"Answer","text":"Sesijos išsaugomos tik tavo naršyklėje (localStorage). Šis puslapis neįkelia tavo įvesties į serverį."}},{"@type":"Question","name":"Kuo skiriasi Greita, Gilu ir Valdybai?","acceptedAnswer":{"@type":"Answer","text":"Greita pateikia trumpą prioritetų sąrašą. Gilu prideda analizę ir pagrindimą. Valdybai suformuoja trumpą formalią santrauką su rizikomis ir veiksmais."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Prompt Anatomy","url":"https://www.promptanatomy.app/playbooks/executives/","sameAs":["https://twitter.com/promptanatomy","https://t.me/prompt_anatomy"],"address":{"@type":"PostalAddress","streetAddress":"1311 Park St, Unit #654","addressLocality":"Alameda","addressRegion":"CA","postalCode":"94501","addressCountry":"US"}}</script>
+    <link rel="icon" type="image/svg+xml" href="/playbooks/executives/favicon.svg?v=2.1.4">
+    <!-- First-paint shell: faster meaningful frame for crawlers and Vercel deployment thumbnails -->
+    <link rel="preload" href="/playbooks/executives/style.css?v=2.1.9" as="style">
+    <style>
+      /* LCP shell — must match styles/tokens.css :root (surface, nav, hero, type) */
+      :root {
+        --surface-0: #F6F7FB;
+        --text: #1E1F25;
+        --nav-bar-bg: #0b1320;
+        --hero-soft-start: #F5EDFF;
+        --hero-soft-end: #E9DCFF;
+        --r-hero: 24px;
+        --text-hero: 38px;
+      }
+      html { background: var(--surface-0); }
+      body { margin: 0; min-height: 100vh; font-family: system-ui, sans-serif; background: var(--surface-0); color: var(--text); padding-top: 84px; }
+      .top-nav { position: fixed; inset: 0 0 auto; z-index: 2000; background: var(--nav-bar-bg); }
+      .header { background: linear-gradient(165deg, var(--hero-soft-start) 0%, var(--hero-soft-end) 100%); padding: 36px 48px; border-radius: var(--r-hero); }
+      .header h1 { font-size: var(--text-hero); font-weight: 800; margin: 0 0 12px; max-width: 20ch; }
+    </style>
+    <link rel="stylesheet" href="/playbooks/executives/style.css?v=2.1.9">
+    <link rel="stylesheet" href="/playbooks/pb-shared.css">
+</head>
+<body>
+    <nav class="pb-bar" aria-label="Promptų anatomija"><a class="pb-bar__back" href="/playbooks/lt/">← Visi playbook’ai</a><a class="pb-bar__cta" href="/lt">Promptų anatomija</a></nav>
+    <a href="#main-content" class="skip-link">Pereiti prie turinio</a>
+
+    <nav class="top-nav" aria-label="Greita navigacija">
+        <div class="top-nav-inner">
+            <a href="#main-content" class="top-nav-brand" aria-label="Promptų Anatomija">
+                <span class="brand-lockup">
+                    <svg class="brand-tile" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true">
+                        <rect width="32" height="32" fill="#0b1320"/>
+                        <path fill="#cfa73a" transform="translate(4 3)" d="M13.5 1.5 4.5 14.25h6L8.25 22.5 19.5 9.75h-6L13.5 1.5z"/>
+                    </svg>
+                    <span class="top-nav-brand-text-full"><span class="brand-word" data-brand-word="first">Promptų</span> <span class="brand-word brand-word--accent" data-brand-word="second">Anatomija</span></span>
+                </span>
+            </a>
+            <div class="top-nav-actions">
+                <a href="#team-cta" class="top-nav-playbooks-link btn btn--nav-secondary" data-copy-nav-playbooks-cta aria-label="Komandoms">Komandoms</a>
+                <button type="button" class="top-nav-copy-btn is-hidden" id="stickyCopyBtn" aria-hidden="true" disabled>Kopijuoti užklausą</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <main id="main-content">
+
+        <!-- HERO -->
+        <header class="header">
+            <div class="hero-layout">
+                <div class="hero-content">
+                    <h1 data-copy-hero-headline>DI Operacinis Centras</h1>
+                    <p class="header-lead" data-copy-hero-lead>Įvesk KPI, blockerius ir kontekstą — paruošta per 5 min.</p>
+                    <div class="header-cta">
+                        <a href="#operationsCenter" class="cta-button btn btn--primary" data-copy-hero-primary-cta aria-label="Kurti savaitės brief operaciniame centre">Kurti savaitės brief</a>
+                        <a href="#team-cta" class="btn btn--secondary cta-button-outline" data-copy-hero-secondary-cta aria-label="Komandoms">Komandoms ↓</a>
+                        <p class="header-cta-meta" data-copy-hero-meta>Nemokama · Be paskyros</p>
+                        <p class="hero-use-cases">
+                            <span class="hero-use-cases__label" data-copy-hero-use-cases-label>Use cases:</span>
+                            <span class="trust-row trust-row--hero-inline" data-trust-row="heroStrip" data-trust-format="inline" aria-label="Use cases"></span>
+                        </p>
+                    </div>
+                </div>
+                <aside class="hero-prompt-card" aria-hidden="true">
+                    <p class="hero-prompt-card__label" data-copy-hero-preview-label>Example</p>
+                    <p class="hero-prompt-card__title" data-copy-hero-preview-title>Šios savaitės prioritetai</p>
+                    <ul class="hero-prompt-card__list" data-copy-hero-preview-rows>
+                        <li class="hero-prompt-card__item">
+                            <div class="hero-prompt-card__item-head"><span class="hero-prompt-card__priority">P1</span> <span class="hero-prompt-card__item-title">Cash runway</span></div>
+                            <p class="hero-prompt-card__detail">Review burn and committed pipeline.</p>
+                        </li>
+                        <li class="hero-prompt-card__item">
+                            <div class="hero-prompt-card__item-head"><span class="hero-prompt-card__priority">P2</span> <span class="hero-prompt-card__item-title">Pipeline follow-up</span></div>
+                            <p class="hero-prompt-card__detail">Re-engage top 5 warm deals.</p>
+                        </li>
+                        <li class="hero-prompt-card__item">
+                            <div class="hero-prompt-card__item-head"><span class="hero-prompt-card__priority">P3</span> <span class="hero-prompt-card__item-title">Execution focus</span></div>
+                            <p class="hero-prompt-card__detail">Remove delivery blockers.</p>
+                        </li>
+                        <li class="hero-prompt-card__more" aria-hidden="true">+1 priority in your output</li>
+                    </ul>
+                </aside>
+            </div>
+        </header>
+
+        <!-- OPERATIONS CENTER -->
+        <section class="ops-center" id="operationsCenter">
+            <div class="ops-center-header">
+                <h2 class="ops-center-title" data-copy-ops-title>Režimas ir kontekstas</h2>
+                <button type="button" class="btn btn--secondary ops-sample-btn" id="sampleDataBtn" data-copy-ops-sample-cta aria-label="Užpildyti savaitės formą pavyzdiniais duomenimis">Išbandyti pavyzdį</button>
+            </div>
+            <nav class="ops-journey-steps ops-journey-steps--compact" aria-label="Darbo žingsniai">
+                <ol>
+                    <li><a href="#operationsCenter" class="ops-journey-step is-active" data-journey-step="0"><span class="ops-journey-step-num">1</span> Režimas</a></li>
+                    <li><a href="#opsForm" class="ops-journey-step" data-journey-step="1"><span class="ops-journey-step-num">2</span> Forma</a></li>
+                    <li><a href="#opsOutputSection" class="ops-journey-step" data-journey-step="2"><span class="ops-journey-step-num">3</span> Rezultatas</a></li>
+                    <li><a href="#library" class="ops-journey-step" data-journey-step="3"><span class="ops-journey-step-num">4</span> Biblioteka</a></li>
+                </ol>
+            </nav>
+
+            <div class="ops-control-panel">
+            <!-- Mode Tabs -->
+            <div class="mode-tabs" role="tablist" aria-label="Mode selection">
+                <button type="button" class="mode-tab" role="tab" id="tab-master" aria-selected="false" aria-controls="form-master" data-mode="MASTER">
+                    <i data-lucide="target" class="icon icon--sm mode-tab-icon" aria-hidden="true"></i>
+                    <span class="mode-tab-label">STRATEGIC</span>
+                    <span class="mode-tab-desc">Strategic context</span>
+                </button>
+                <button type="button" class="mode-tab" role="tab" id="tab-dienos" aria-selected="false" aria-controls="form-dienos" data-mode="DIENOS">
+                    <i data-lucide="sun" class="icon icon--sm mode-tab-icon" aria-hidden="true"></i>
+                    <span class="mode-tab-label">DAILY</span>
+                    <span class="mode-tab-desc">Yesterday's operations</span>
+                </button>
+                <button type="button" class="mode-tab is-active" role="tab" id="tab-savaites" aria-selected="true" aria-controls="form-savaites" data-mode="SAVAITES">
+                    <i data-lucide="calendar-days" class="icon icon--sm mode-tab-icon" aria-hidden="true"></i>
+                    <span class="mode-tab-label">WEEKLY</span>
+                    <span class="mode-tab-desc">Projects and runway</span>
+                </button>
+            </div>
+
+            <!-- Depth Selector -->
+            <div class="depth-bar">
+                <span class="depth-label"><i data-lucide="sliders-horizontal" class="icon icon--sm"></i> Analizės gylis</span>
+                <div class="depth-options" role="radiogroup" aria-label="Promptų gylio lygis" aria-describedby="depthTip">
+                    <button type="button" class="depth-btn is-active" role="radio" aria-checked="true" data-depth="GREITA">
+                        <i data-lucide="zap" class="icon icon--sm"></i> Greita</button>
+                    <button type="button" class="depth-btn" role="radio" aria-checked="false" data-depth="GILU">
+                        <i data-lucide="layers" class="icon icon--sm"></i> Gilu</button>
+                    <button type="button" class="depth-btn" role="radio" aria-checked="false" data-depth="BOARD">
+                        <i data-lucide="briefcase" class="icon icon--sm"></i> Valdybai</button>
+                </div>
+                <p id="depthTip" class="field-help depth-tip depth-tip--bar" data-copy-ops-depth-tip><span>Not sure? Start with <strong>Fast</strong>.</span></p>
+            </div>
+            </div>
+
+            <!-- Layout: Form + Output -->
+            <div class="ops-layout">
+                <!-- FORM AREA -->
+                <div class="ops-form" id="opsForm">
+
+                    <!-- MASTER Form -->
+                    <div id="form-master" role="tabpanel" aria-labelledby="tab-master" hidden>
+                        <div class="ops-form-section">
+                            <div class="ops-form-section-title">
+                                <i data-lucide="target" class="icon icon--sm"></i> Strategic context
+                            </div>
+                            <div class="ops-form-grid">
+                                <div class="field-full">
+                                    <label class="field-label" for="m-goal">Strategic goal</label>
+                                    <textarea id="m-goal" name="goal" class="field-textarea" rows="2" placeholder="E.g.: Reach $100K MRR by Q2"></textarea>
+                                </div>
+                                <div>
+                                    <label class="field-label" for="m-horizon">Time horizon</label>
+                                    <select id="m-horizon" name="horizon" class="field-select">
+                                        <option>This month</option>
+                                        <option>This quarter</option>
+                                        <option selected>This year</option>
+                                        <option>3 years</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="field-label" for="m-income">Revenue (monthly)</label>
+                                    <input type="text" id="m-income" name="income" class="field-input" placeholder="E.g.: $45,000">
+                                </div>
+                                <div>
+                                    <label class="field-label" for="m-expenses">Expenses (monthly)</label>
+                                    <input type="text" id="m-expenses" name="expenses" class="field-input" placeholder="E.g.: $38,000">
+                                </div>
+                                <div>
+                                    <label class="field-label" for="m-profit">Profit (monthly)</label>
+                                    <input type="text" id="m-profit" name="profit" class="field-input" placeholder="E.g.: $7,000">
+                                </div>
+                                <div>
+                                    <label class="field-label" for="m-cash">Cash balance</label>
+                                    <input type="text" id="m-cash" name="cash" class="field-input" placeholder="E.g.: $120,000">
+                                </div>
+                                <div>
+                                    <label class="field-label" for="m-runway">Runway (months)</label>
+                                    <input type="text" id="m-runway" name="runway" class="field-input" placeholder="E.g.: 16 months">
+                                </div>
+                                <div class="field-help field-help--row">Kiek mėnesių gali veikti su esamais pinigų likučiais.</div>
+                                <div class="field-full">
+                                    <label class="field-label" for="m-facts">Key facts / context</label>
+                                    <textarea id="m-facts" name="facts" class="field-textarea" rows="3" placeholder="E.g.: Lost 2 clients but gained 5 new. New product launch next month."></textarea>
+                                </div>
+                                <div class="field-full">
+                                    <label class="field-label" for="m-question">Main AI question</label>
+                                    <textarea id="m-question" name="question" class="field-textarea" rows="2" placeholder="E.g.: What 3 actions should I take this week?"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DIENOS Form -->
+                    <div id="form-dienos" role="tabpanel" aria-labelledby="tab-dienos" hidden>
+                        <div class="ops-form-section">
+                            <div class="ops-form-section-title">
+                                <i data-lucide="calendar" class="icon icon--sm"></i> Yesterday’s operations
+                            </div>
+                            <div class="ops-form-grid">
+                                <div>
+                                    <label class="field-label" for="d-pajamos">Yesterday’s revenue</label>
+                                    <input type="text" id="d-pajamos" name="v_pajamos" class="field-input" placeholder="E.g.: $2,340">
+                                </div>
+                                <div>
+                                    <label class="field-label" for="d-klientai">New clients / leads</label>
+                                    <input type="text" id="d-klientai" name="v_klientai" class="field-input" placeholder="E.g.: 3 new leads">
+                                </div>
+                                <div>
+                                    <label class="field-label" for="d-islaidos">Yesterday’s expenses</label>
+                                    <input type="text" id="d-islaidos" name="v_islaidos" class="field-input" placeholder="E.g.: $1,200">
+                                </div>
+                                <div class="field-full">
+                                    <label class="field-label" for="d-ivykiai">Key events</label>
+                                    <textarea id="d-ivykiai" name="v_ivykiai" class="field-textarea" rows="3" placeholder="E.g.: Contract signed with X, meeting cancelled with Y, server incident 2h"></textarea>
+                                </div>
+                                <div class="field-full">
+                                    <label class="field-label" for="d-question">AI question</label>
+                                    <textarea id="d-question" name="question" class="field-textarea" rows="2" placeholder="E.g.: What should I do differently today?"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SAVAITĖS Form -->
+                    <div id="form-savaites" role="tabpanel" aria-labelledby="tab-savaites">
+                        <div class="ops-form-section">
+                            <div class="ops-form-section-title">
+                                <i data-lucide="bar-chart-3" class="icon icon--sm"></i> Weekly overview
+                            </div>
+                            <div class="ops-form-grid">
+                                <div>
+                                    <label class="field-label" for="s-pajamos">Weekly revenue</label>
+                                    <input type="text" id="s-pajamos" name="s_pajamos" class="field-input" placeholder="E.g.: $12,500">
+                                </div>
+                                <div>
+                                    <label class="field-label" for="s-sanaudos">Weekly costs</label>
+                                    <input type="text" id="s-sanaudos" name="s_sanaudos" class="field-input" placeholder="E.g.: $9,800">
+                                </div>
+                                <div>
+                                    <label class="field-label" for="s-likutis">Cash balance</label>
+                                    <input type="text" id="s-likutis" name="s_likutis" class="field-input" placeholder="E.g.: $115,000">
+                                </div>
+                                <div class="field-full">
+                                    <label class="field-label" for="s-projektai">Active projects</label>
+                                    <textarea id="s-projektai" name="projektai" class="field-textarea" rows="3" placeholder="E.g.: New product launch (70%), CRM migration (45%), SEO (20%)"></textarea>
+                                </div>
+                                <div class="field-full">
+                                    <label class="field-label" for="s-pipeline">Sales pipeline</label>
+                                    <textarea id="s-pipeline" name="s_pipeline" class="field-textarea" rows="2" placeholder="E.g.: 3 proposals pending, 2 demos scheduled"></textarea>
+                                </div>
+                                <div class="field-full">
+                                    <label class="field-label" for="s-question">AI question</label>
+                                    <textarea id="s-question" name="question" class="field-textarea" rows="2" placeholder="E.g.: Which projects to prioritize this week?"></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- OUTPUT SIDEBAR -->
+                <div class="ops-sidebar" id="opsOutputSection">
+                    <div class="ops-output card card--surface-dark" role="region" aria-label="Generated AI prompt">
+                        <div class="ops-output-header">
+                            <div class="ops-output-badge">
+                                <span class="pulse"></span>
+                                <span>Generated prompt</span>
+                            </div>
+                            <span class="ops-output-depth" id="depthBadge">Fast</span>
+                            <button class="ops-output-copy" id="outputCopyBtn" aria-label="Copy generated prompt" disabled>
+                                <i data-lucide="copy" class="icon icon--md"></i>
+                            </button>
+                        </div>
+                        <textarea class="ops-output-text" id="opsOutput" rows="10" placeholder="Pradėk rašyti arba išbandyk pavyzdį — CEO brief atsiranda čia." aria-label="Generated executive brief – you can edit" aria-live="polite"></textarea>
+                        <div class="ops-output-footer">
+                            <p class="ops-output-chars">Characters: <strong id="outputCharCount">0</strong></p>
+                            <p>Edit here if needed, then copy and paste into ChatGPT, Claude, or Gemini.</p>
+                            <button class="ops-output-cta" id="outputCopyCta" aria-label="Copy prompt" disabled>
+                                <span>Copy prompt</span>
+                                <i data-lucide="arrow-right" class="icon icon--md"></i>
+                            </button>
+                            <div class="ops-tool-launchers" role="group" aria-label="AI tool selection">
+                                <p class="ops-tool-launchers-label">Continue in:</p>
+                                <div class="ops-tool-launchers-list" role="group" aria-label="Open an AI tool">
+                                    <button type="button" class="ops-tool-btn" data-ai-tool="chatgpt" aria-label="Copy prompt and open ChatGPT in new tab">
+                                        Copy &amp; open ChatGPT
+                                    </button>
+                                    <button type="button" class="ops-tool-btn" data-ai-tool="claude" aria-label="Copy prompt and open Claude in new tab">
+                                        Copy &amp; open Claude
+                                    </button>
+                                    <button type="button" class="ops-tool-btn" data-ai-tool="gemini" aria-label="Copy prompt and open Gemini in new tab">
+                                        Copy &amp; open Gemini
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Sessions (full width under Form + Output) -->
+            <div class="ops-sessions" id="sessionsPanel">
+                <div class="ops-sessions-header">
+                    <span class="ops-sessions-title">
+                        <i data-lucide="history" class="icon icon--sm"></i> Sessions
+                    </span>
+                    <div class="ops-sessions-actions">
+                        <button type="button" class="session-btn" id="sessionSaveBtn">
+                            <i data-lucide="save" class="icon icon--sm"></i> Save
+                        </button>
+                        <button type="button" class="session-btn session-btn--danger" id="sessionClearBtn">
+                            <i data-lucide="trash-2" class="icon icon--sm"></i> Clear sessions
+                        </button>
+                    </div>
+                </div>
+                <ul class="session-list" id="sessionList" aria-label="Saved sessions">
+                    <li class="sessions-empty" id="sessionsEmpty">
+                        <span class="sessions-empty-icon" aria-hidden="true"><i data-lucide="sparkles" class="icon icon--sm"></i></span>
+                        No sessions yet. Save your first analysis.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+
+
+        <section class="pb-team-cta no-print" id="team-cta" aria-labelledby="team-cta-title">
+            <h2 id="team-cta-title">Įdiekite metodą visoje komandoje</h2>
+            <p>Promptų anatomija moko komandas metodo, kuriuo paremti šie promptai.</p>
+            <a class="pb-team-cta__btn" href="/lt#pricing">Žiūrėti planus</a>
+        </section>
+
+        <!-- LIBRARY -->
+        <section class="library-section" id="library">
+            <h2 class="collapsible-heading">
+                <button class="collapsible-toggle" id="libraryToggle" type="button" aria-expanded="false" aria-controls="libraryBody" aria-describedby="libraryDesc">
+                    <span class="step-badge" aria-hidden="true">4</span>
+                    <span class="collapsible-title">Template library</span>
+                    <span class="collapsible-value" id="libraryDesc" aria-hidden="true">Ready-made prompt templates — apply in form or copy</span>
+                    <span class="collapsible-count" id="libraryTemplateCount">6 templates</span>
+                    <span class="collapsible-chevron" aria-hidden="true">▾</span>
+                </button>
+            </h2>
+            <div class="library-body" id="libraryBody" hidden>
+                <div class="library-grid" id="libraryGrid">
+                    <!-- Populated by generator.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- RULES -->
+        <section class="rules-section" id="rules">
+            <h2 class="collapsible-heading">
+                <button class="collapsible-toggle" id="rulesToggle" type="button" aria-expanded="false" aria-controls="rulesBody" aria-describedby="rulesDesc">
+                    <span class="step-badge" aria-hidden="true"><i data-lucide="shield-check" class="icon icon--sm"></i></span>
+                    <span class="collapsible-title">Executive decision rules</span>
+                    <span class="collapsible-value" id="rulesDesc" aria-hidden="true">Decision framework — every prompt follows these principles</span>
+                    <span class="collapsible-chevron" aria-hidden="true">▾</span>
+                </button>
+            </h2>
+            <div class="rules-body" id="rulesBody" hidden>
+                <ul class="rules-list" id="rulesList">
+                    <!-- Populated by generator.js -->
+                </ul>
+                <div class="rules-methodology" id="rulesMethodology">
+                    <h3 class="rules-subtitle">Prompt Anatomy 6-Block Executive Framework</h3>
+                    <p class="rules-intro">Every prompt generated in the AI Operations Center structures executive context across six functional blocks so ChatGPT, Claude, or Gemini returns a decision-ready brief rather than generic advice:</p>
+                    <dl class="rules-methodology-grid">
+                        <div class="rules-block-card">
+                            <dt>1. Meta (Role &amp; Decision Mandate)</dt>
+                            <dd>Sets the executive lens (CEO, COO, or Board advisor), operating cadence, and decision horizon.</dd>
+                        </div>
+                        <div class="rules-block-card">
+                            <dt>2. Input (KPIs, Baseline &amp; Constraints)</dt>
+                            <dd>Anchors weekly revenue, costs, cash balance, runway, active project status, and pipeline facts.</dd>
+                        </div>
+                        <div class="rules-block-card">
+                            <dt>3. Output (Decision-Ready Format)</dt>
+                            <dd>Enforces a 1-page brief layout where every action names an Owner, Deadline, and target KPI.</dd>
+                        </div>
+                        <div class="rules-block-card">
+                            <dt>4. Reasoning (Trade-offs &amp; Bottlenecks)</dt>
+                            <dd>Requires root-cause diagnosis of delivery or pipeline bottlenecks before proposing new initiatives.</dd>
+                        </div>
+                        <div class="rules-block-card">
+                            <dt>5. Quality (Fact vs. Assumption Verification)</dt>
+                            <dd>Separates stated metrics from estimates and flags missing numbers to confirm before acting.</dd>
+                        </div>
+                        <div class="rules-block-card">
+                            <dt>6. Advanced (Risk &amp; Scenario Stress-Test)</dt>
+                            <dd>Surfaces the single highest-probability execution risk and its mitigation for leadership sign-off.</dd>
+                        </div>
+                    </dl>
+                </div>
+                <div class="rules-worked-example" id="rulesWorkedExample">
+                    <h3 class="rules-subtitle">Worked Example: Weekly KPI Input to Reviewed CEO Brief</h3>
+                    <div class="rules-example-columns">
+                        <div class="rules-example-box">
+                            <h4 class="rules-example-heading">1. Sample Executive Input (Weekly Mode)</h4>
+                            <p class="rules-example-text"><strong>Weekly data:</strong> Revenue $310k (vs. $340k plan); Costs $365k; Net burn $55k/week; Cash $2.75M (~11.5 months runway at current burn).<br><strong>Active projects:</strong> Enterprise onboarding v2 delayed 9 days by the customer&rsquo;s SOC 2 security questionnaire; Q4 pricing tier rollout on track.<br><strong>Pipeline:</strong> $1.15M weighted; 3 late-stage renewals ($180k ARR) awaiting SLA sign-off.<br><strong>Question:</strong> Which projects do we prioritize and what are the top 3 actions this week?</p>
+                        </div>
+                        <div class="rules-example-box">
+                            <h4 class="rules-example-heading">2. Reviewed Brief Output (Fast depth)</h4>
+                            <p class="rules-example-text"><strong>Missing data to confirm:</strong> Aged AR over 45 days; churn risk on the 3 renewals.<br><strong>1. Close the 3 renewals ($180k ARR):</strong> COO + Legal finalize SLA redlines | by Thursday noon | KPI: 3 of 3 signed by Friday.<br><strong>2. Unblock Enterprise onboarding v2:</strong> VP Eng + Security Lead close open SOC 2 questionnaire items | by Wednesday 5 PM | KPI: go-live slip held at 9 days.<br><strong>3. Cut net burn:</strong> CFO freezes net-new contractor spend | by Monday EOD | KPI: net burn under $45k/week until revenue is back on plan.<br><strong>Top risk:</strong> A renewal stalls on SLA terms and its ARR slips past quarter end. Mitigation: CEO calls each renewal&rsquo;s executive sponsor by Wednesday.</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="rules-anatomy-hint">
+                    Šios taisyklės grindžiamos <a href="https://www.promptanatomy.app/" target="_blank" rel="noopener noreferrer">Promptų anatomijos</a> 6-block metodologija:
+                    <span class="rules-anatomy-blocks">Meta · Input · Output · Reasoning · Quality · Advanced</span>
+                    — designed by <strong>Tomas Staniulis</strong> (Founder, Prompt Anatomy · AI governance &amp; executive operations).
+                </p>
+            </div>
+        </section>
+
+        <!-- COMMUNITY -->
+        <section class="community" id="community" aria-labelledby="community-title">
+            <h2 id="community-title" data-copy-community-title>Running operations with AI?<br><span class="community-subtitle" data-copy-community-subtitle>Go further with Prompt Anatomy.</span></h2>
+            <a href="https://www.promptanatomy.app/?utm_source=ceo&utm_medium=community&utm_campaign=ecosystem" class="btn btn--primary community-cta-primary" target="_blank" rel="noopener noreferrer" aria-label="Atrask visą Promptų anatomijos AI OS – visus Hub modulius (atidaroma naujame lange)">Atrask visus Hub modulius →</a>
+            <a href="https://t.me/prompt_anatomy" class="btn btn--secondary community-cta-secondary" target="_blank" rel="noopener noreferrer" aria-label="Atidaryti Promptų anatomija Telegram bendruomenę naujame lange">Prisijungti prie Telegram bendruomenės</a>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <h2 class="footer-heading" data-copy-footer-heading>Weekly operating cadence for executive teams <span class="icon-wrap" aria-hidden="true"><i data-lucide="sparkles" class="icon icon--md"></i></span></h2>
+            <p class="footer-summary" data-copy-footer-summary>Nemokamas brief šiame puslapyje. Duomenys lieka jūsų naršyklėje.</p>
+            <p class="footer-product-link" data-copy-footer-product-link>Part of Prompt Anatomy · <a href="/playbooks/">All playbooks</a> · <a href="/">Prompt Anatomy training</a></p>
+
+            <nav class="hub-map" aria-label="Promptų anatomijos Hub moduliai">
+                <p class="hub-map-context" data-copy-hub-context>Esate <strong>Operacijų</strong> modulyje</p>
+                <div class="hub-map-modules">
+                    <a href="https://www.promptanatomy.app/" class="hub-map-item hub-map-item--home" data-module="hub" target="_blank" rel="noopener noreferrer" aria-label="Grįžti į Prompt Anatomy Hub (atidaroma naujame lange)">
+                        <span class="icon-wrap" aria-hidden="true"><i data-lucide="layout-grid" class="icon icon--sm"></i></span>
+                        <span data-copy-hub-home>Prompt Anatomy Hub</span>
+                    </a>
+                    <span class="hub-map-sep" aria-hidden="true">·</span>
+                    <a href="/playbooks/library/" class="hub-map-item" target="_blank" rel="noopener noreferrer" data-module="library">Library</a>
+                    <a href="/playbooks/marketing/" class="hub-map-item" target="_blank" rel="noopener noreferrer" data-module="content">Content</a>
+                    <a href="/playbooks/daily/" class="hub-map-item" target="_blank" rel="noopener noreferrer" data-module="free-lesson">Free Lesson</a>
+                    <span class="hub-map-item is-active" aria-current="page" data-module="operations">Operations <span class="hub-map-here">jūs čia</span></span>
+                </div>
+            </nav>
+
+            <div class="footer-faq" role="group" aria-label="Product FAQ">
+                <details class="footer-faq-item">
+                    <summary class="footer-faq-q">Ar jūs saugote mano duomenis?</summary>
+                    <div class="footer-faq-a">Saved sessions are stored locally in your browser (localStorage). This page does not upload your inputs to a server. When you copy and paste a prompt into ChatGPT, Claude, or Gemini, that conversation is governed by your chosen AI assistant's privacy settings.</div>
+                </details>
+                <details class="footer-faq-item">
+                    <summary class="footer-faq-q">Kuo skiriasi Greita, Gilu ir Valdybai?</summary>
+                    <div class="footer-faq-a">Fast gives a short prioritized answer, Deep adds analysis and rationale, and Board formats a concise executive summary with risks and actions.</div>
+                </details>
+                <details class="footer-faq-item">
+                    <summary class="footer-faq-q">Nori pilnos DI operacinės sistemos?</summary>
+                    <div class="footer-faq-a">Pilną Promptų anatomijos mokymą ir visus Hub modulius rasite <a href="https://www.promptanatomy.app/?utm_source=ceo&utm_medium=faq&utm_campaign=ecosystem" target="_blank" rel="noopener noreferrer">promptanatomy.app</a>.</div>
+                </details>
+            </div>
+            <address class="footer-address" id="footerAddress" aria-label="Business address">
+                <a href="https://www.promptanatomy.app/" class="footer-address-label" target="_blank" rel="noopener noreferrer">Prompt Anatomy</a>
+                <span class="footer-address-line">1311 Park St</span>
+                <span class="footer-address-line">Unit #654</span>
+                <span class="footer-address-line">Alameda, CA 94501</span>
+                <a href="mailto:info@promptanatomy.app" class="footer-address-email">info@promptanatomy.app</a>
+            </address>
+            <div class="copyright">
+                <p>&copy; 2026 Tomas Staniulis. Mokymų medžiaga. Visos teisės saugomos. <a href="/privacy">Privatumas</a> · <a href="/terms">Terms</a></p>
+            </div>
+        </footer>
+
+        </main>
+    </div>
+
+    <textarea class="hidden" id="hiddenTextarea" aria-label="Kopijuojamo teksto laukas" aria-hidden="true"></textarea>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" aria-label="Pranešimas" data-copy-ops-toast-default="Užklausa nukopijuota — įklijuok į ChatGPT, Claude ar Gemini.">
+        <div class="toast-icon" aria-hidden="true"><i data-lucide="check" class="icon icon--lg"></i></div>
+        <span id="toastMessage">Užklausa nukopijuota — įklijuok į ChatGPT, Claude ar Gemini.</span>
+        <span class="toast-progress" id="toastProgress" aria-hidden="true"></span>
+    </div>
+
+    <script src="/playbooks/executives/vendor/lucide.min.js?v=2.1.3"></script>
+    <script src="/playbooks/executives/generator.js?v=2.1.4"></script>
+    <script src="/playbooks/executives/copy.js?v=2.1.3"></script>
+    <script src="/playbooks/executives/commerce.js?v=2.1.4"></script>
+    <script>
+      window.va =
+        window.va ||
+        function () {
+          (window.vaq = window.vaq || []).push(arguments);
+        };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

@@ -17,7 +17,7 @@ Išlaikyti vieną brandą su 9-domenų ekosistema + discovery svetaine taip, kad
 - `promptanatomy.ceo` — Manage (Scale): vadovybė, operacijos → hub.
 - `promptanatomy.pro` — Decide (Scale): B2B, enterprise → hub.
 - `promptanatomy.blog` — Deepen (Learn): žinios, straipsniai (GEO + `.site`).
-- `promptanatomy.lol` — Play (Learn): sandbox (GEO + `.site`).
+- `promptanatomy.lol` — atjungtas nuo hub 2026-12-19 (ne B2B ICP); žr. [ecosystem-canon.md](ecosystem-canon.md).
 
 ## SEO/GEO/AI taisyklės
 

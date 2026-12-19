@@ -49,7 +49,6 @@ Ecosystem spokes use a five-part Quick mode (role, context, reasoning, result, q
 - [Operations center (.ceo)](https://www.promptanatomy.ceo/): Spoke — Manage: CEO/COO leadership and operations prompts (LT: https://www.promptanatomy.ceo/)
 - [PromptAnatomy Pro (.pro)](https://promptanatomy.pro/): Spoke — Decide: B2B scaling and enterprise AI workflows routing to hub (LT: https://promptanatomy.pro/)
 - [Knowledge hub (.blog)](https://promptanatomy.blog/): Spoke — Deepen: articles, canvases, and systems-thinking content (LT: https://promptanatomy.blog/)
-- [Playground (.lol)](https://promptanatomy.lol/): Spoke — Play: structured sandbox for low-stakes prompt experiments (LT: https://promptanatomy.lol/)
 - [Community (Telegram)](https://t.me/prompt_anatomy): Public practitioner support group
 - [YouTube](https://www.youtube.com/@promptanatomy): Brand channel
 

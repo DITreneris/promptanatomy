@@ -1,0 +1,696 @@
+{
+  "product": {
+    "name": "Prompt Anatomy",
+    "repoName": "Personalas",
+    "siteUrl": "/playbooks/people/",
+    "motherBrandUrl": "https://www.promptanatomy.app",
+    "contactEmail": "info@promptanatomy.app",
+    "operatorName": "Tomas Staniulis",
+    "operatorLinkedin": "https://www.linkedin.com/in/staniulis/",
+    "operatorTwitter": "https://x.com/TStaniulis_NFT",
+    "effectiveDate": "May 2026",
+    "businessAddress": {
+      "name": "Prompt Anatomy",
+      "street": "1311 Park St",
+      "unit": "Unit #654",
+      "city": "Alameda",
+      "region": "CA",
+      "postalCode": "94501",
+      "country": "US",
+      "countryName": "United States"
+    }
+  },
+  "brand": {
+    "publicName": "Prompt Anatomy",
+    "motherBrandUrl": "https://www.promptanatomy.app",
+    "productSiteUrl": "https://www.promptanatomy.app/playbooks/people/en/",
+    "slogan": "Hire better, one prompt at a time.",
+    "logoUrl": "https://www.promptanatomy.app/playbooks/people/favicon.svg",
+    "knowsAbout": [
+      "US HR hiring",
+      "AI prompts for HR",
+      "Structured interviewing",
+      "Hiring rubrics",
+      "Onboarding"
+    ],
+    "socialProfiles": {
+      "telegram": "https://t.me/prompt_anatomy",
+      "x": "https://x.com/promptanatom"
+    },
+    "ecosystemUrls": {
+      "blog": "https://promptanatomy.blog",
+      "site": "https://promptanatomy.site"
+    },
+    "verification": {
+      "google": "",
+      "bing": ""
+    }
+  },
+  "positioning": {
+    "primaryKpi": "pdf",
+    "funnelNote": "Free on-page prompts engage; paid PDFs convert."
+  },
+  "marketing": {
+    "seo": {
+      "title": "AI hiring prompts for HR teams — free",
+      "metaDescription": "10 free copy-paste AI prompts for the full hiring cycle — diagnose, define, source, interview, offer, onboard.",
+      "ogTitle": "Hiring loop with AI prompts",
+      "ogImage": {
+        "line1": "Hiring loop in minutes",
+        "line2": "AI prompts for HR teams",
+        "subline": "Copy the free prompts",
+        "alt": "Hiring loop in minutes with AI prompts for HR teams - Prompt Anatomy"
+      }
+    },
+    "hero": {
+      "headline": "Run a repeatable hiring loop in minutes — with AI prompts.",
+      "subhead": "Pick a phase, fill the role, and copy into ChatGPT, Claude, or Gemini.",
+      "priceTeaser": "Beginner $5.99 · Advanced $11.99 · Instant download",
+      "primaryCtaLabel": "Build the prompt",
+      "primaryCtaHref": "#hiring-tool",
+      "secondaryCtaLabel": "For teams",
+      "secondaryCtaHref": "#team-cta",
+      "stickyCtaLabel": "",
+      "laneHintHtml": "<a href=\"#hiring-tool\">Build a prompt in the section below ↓</a>"
+    },
+    "lanes": {
+      "navAria": "On this page",
+      "pdfLabel": "PDF guides",
+      "freeLabel": "Free prompts"
+    },
+    "freeTier": {
+      "sectionTitle": "Free prompt toolkit",
+      "label": "10 copy-paste prompts — full hiring cycle.",
+      "hint": "Pick a phase below to jump straight to the prompt.",
+      "ctaLabel": "Open the 6-phase workflow ↓",
+      "ctaHref": "#workflow-overview"
+    },
+    "workflowOverview": {
+      "title": "How the 6-phase workflow works",
+      "lede": "Open any phase to see the prompts inside."
+    },
+    "hiringTool": {
+      "title": "Build a prompt for one role",
+      "lede": "Pick the phase. Fill the fields you have. Copy into ChatGPT, Claude, or Gemini.",
+      "unsureLabel": "Not sure which phase",
+      "clearLabel": "Clear saved role",
+      "copyLabel": "Copy prompt",
+      "librarySummary": "Same 10 prompts, full text",
+      "savedRoleLabel": "Saved role",
+      "openChatGpt": "Open in ChatGPT",
+      "openClaude": "Open in Claude",
+      "openGemini": "Open in Gemini",
+      "popupBlocked": "The chat tab did not open. The prompt is still on this page.",
+      "fields": {
+        "prompt1": [
+          {
+            "id": "company",
+            "label": "Company",
+            "token": "[company, e.g., New York, NY]",
+            "share": "company"
+          },
+          {
+            "id": "location",
+            "label": "Role location",
+            "token": "[e.g., Remote – US, Hybrid – New York, NY, or On-site – Austin, TX]",
+            "share": "location"
+          },
+          {
+            "id": "role",
+            "label": "Role",
+            "token": "[job title]",
+            "share": "role"
+          },
+          {
+            "id": "period",
+            "label": "Reporting period",
+            "token": "[e.g., 2026-07-01 to 2026-09-30]"
+          },
+          {
+            "id": "applicants",
+            "label": "Applicants",
+            "token": "- Applicants: [ ]",
+            "slot": "[ ]"
+          },
+          {
+            "id": "interviews",
+            "label": "Interviews",
+            "token": "- Interviews: [ ]",
+            "slot": "[ ]"
+          },
+          {
+            "id": "offers",
+            "label": "Offers",
+            "token": "- Offers: [ ]",
+            "slot": "[ ]"
+          },
+          {
+            "id": "accepted",
+            "label": "Accepted offers",
+            "token": "- Accepted offers: [ ]",
+            "slot": "[ ]"
+          }
+        ],
+        "prompt2": [
+          {
+            "id": "company",
+            "label": "Company",
+            "token": "[company, e.g., New York, NY]",
+            "share": "company"
+          },
+          {
+            "id": "location",
+            "label": "Role location",
+            "token": "[e.g., Remote – US, Hybrid – New York, NY, or On-site – Austin, TX]",
+            "share": "location"
+          },
+          {
+            "id": "role",
+            "label": "Role",
+            "token": "[job title]",
+            "share": "role"
+          },
+          {
+            "id": "days90",
+            "label": "First 90 days",
+            "token": "Work this person must do in the first 90 days: [ ]",
+            "slot": "[ ]"
+          },
+          {
+            "id": "strong",
+            "label": "Strong performer",
+            "token": "[observable work, not personality]"
+          },
+          {
+            "id": "train",
+            "label": "What we can train",
+            "token": "What we can train after hire: [ ]",
+            "slot": "[ ]"
+          }
+        ],
+        "prompt3": [
+          {
+            "id": "company",
+            "label": "Company",
+            "token": "[company, e.g., San Francisco, CA]",
+            "share": "company"
+          },
+          {
+            "id": "location",
+            "label": "Role location",
+            "token": "[e.g., San Francisco, CA 94105, Remote – US, or Hybrid – Los Angeles, CA]",
+            "share": "location"
+          },
+          {
+            "id": "ad",
+            "label": "Job ad text",
+            "token": "[paste here]"
+          },
+          {
+            "id": "pay",
+            "label": "Compensation",
+            "token": "[salary range, e.g., $85,000–$105,000]"
+          }
+        ],
+        "prompt4": [
+          {
+            "id": "company",
+            "label": "Company",
+            "token": "[company, e.g., New York, NY]",
+            "share": "company"
+          },
+          {
+            "id": "role",
+            "label": "Role",
+            "token": "[job title]",
+            "share": "role"
+          },
+          {
+            "id": "location",
+            "label": "Role location",
+            "token": "[e.g., Remote – US, Hybrid – New York, NY, or On-site – Austin, TX]",
+            "share": "location"
+          },
+          {
+            "id": "industry",
+            "label": "Industry",
+            "token": "[e.g., B2B SaaS]"
+          },
+          {
+            "id": "skills",
+            "label": "Must-have skills",
+            "token": "[2–4 skills this person used in the work]"
+          }
+        ],
+        "prompt5": [
+          {
+            "id": "role",
+            "label": "Role",
+            "token": "[job title]",
+            "share": "role"
+          },
+          {
+            "id": "location",
+            "label": "Role location",
+            "token": "[e.g., Remote – US, Hybrid – New York, NY, or On-site – Austin, TX]",
+            "share": "location"
+          },
+          {
+            "id": "competencies",
+            "label": "Competencies",
+            "token": "[3–5, tied to the work]"
+          },
+          {
+            "id": "must",
+            "label": "Must-have requirements",
+            "token": "[observable, required on day one]"
+          }
+        ],
+        "prompt6": [
+          {
+            "id": "role",
+            "label": "Role",
+            "token": "[job title]",
+            "share": "role"
+          },
+          {
+            "id": "location",
+            "label": "Role location",
+            "token": "[e.g., Remote – US]",
+            "share": "location"
+          },
+          {
+            "id": "salary",
+            "label": "Salary range",
+            "token": "[e.g., $85,000–$105,000]"
+          },
+          {
+            "id": "offered",
+            "label": "What we offered",
+            "token": "What we offered: [ ]",
+            "slot": "[ ]"
+          },
+          {
+            "id": "said",
+            "label": "What the candidate said",
+            "token": "[paste, or write \"not collected\"]"
+          }
+        ],
+        "prompt7": [
+          {
+            "id": "company",
+            "label": "Company",
+            "token": "[company, e.g., San Francisco, CA]",
+            "share": "company"
+          },
+          {
+            "id": "role",
+            "label": "Role",
+            "token": "[job title]",
+            "share": "role"
+          },
+          {
+            "id": "location",
+            "label": "Role location",
+            "token": "[e.g., San Francisco, CA 94105, Remote – US, or Hybrid – Los Angeles, CA]",
+            "share": "location"
+          },
+          {
+            "id": "phone",
+            "label": "Contact phone",
+            "token": "[optional, e.g., +1 (415) 555-0198]"
+          },
+          {
+            "id": "salary",
+            "label": "Salary range",
+            "token": "[e.g., $85,000–$105,000]"
+          },
+          {
+            "id": "offer",
+            "label": "What we offer",
+            "token": "What we offer: [ ]",
+            "slot": "[ ]"
+          }
+        ],
+        "prompt8": [
+          {
+            "id": "role",
+            "label": "Role",
+            "token": "[job title]",
+            "share": "role"
+          },
+          {
+            "id": "location",
+            "label": "Role location",
+            "token": "[e.g., Seattle, WA, or Remote – US]",
+            "share": "location"
+          },
+          {
+            "id": "start",
+            "label": "Start date",
+            "token": "[MM/DD/YYYY]"
+          },
+          {
+            "id": "manager",
+            "label": "Manager",
+            "token": "[name or role]"
+          }
+        ],
+        "prompt9": [
+          {
+            "id": "company",
+            "label": "Company",
+            "token": "[company, e.g., Chicago, IL]",
+            "share": "company"
+          },
+          {
+            "id": "location",
+            "label": "Role location",
+            "token": "[e.g., Chicago, IL 60601, Remote – US, or Hybrid – Dallas, TX]",
+            "share": "location"
+          },
+          {
+            "id": "role",
+            "label": "Role",
+            "token": "[job title]",
+            "share": "role"
+          },
+          {
+            "id": "reasons",
+            "label": "Reasons we have heard",
+            "token": "Reasons we've heard: [ ]",
+            "slot": "[ ]"
+          }
+        ],
+        "prompt10": [
+          {
+            "id": "role",
+            "label": "Role",
+            "token": "[job title]",
+            "share": "role"
+          },
+          {
+            "id": "location",
+            "label": "Role location",
+            "token": "[e.g., Remote – US, Hybrid – New York, NY, or On-site – Austin, TX]",
+            "share": "location"
+          },
+          {
+            "id": "stuck",
+            "label": "Stuck stage",
+            "token": "[applicants, interviews, offers, or accepted offers]"
+          },
+          {
+            "id": "tried",
+            "label": "What we already tried",
+            "token": "What we've already tried: [ ]",
+            "slot": "[ ]"
+          },
+          {
+            "id": "period",
+            "label": "Reporting period",
+            "token": "[e.g., the last 90 days]"
+          }
+        ]
+      }
+    },
+    "pdfSection": {
+      "title": "HR hiring PDF guides",
+      "lede": "Print-ready checklists and rubrics for US HR teams using ChatGPT, Claude, or Gemini.",
+      "audienceLine": "Built for US HR teams using ChatGPT, Claude, or Gemini.",
+      "freeBridge": {
+        "lead": "Not ready to buy?",
+        "freeCtaLabel": "Free prompts →",
+        "freeCtaHref": "#free-prompts-label",
+        "promptCtaLabel": "Start with Prompt 1 →",
+        "promptCtaHref": "#prompt1"
+      },
+      "sectionTrustHtml": "Stripe checkout · 14-day refund · Instant email delivery · Personal license (team use inside your company) — <a href=\"/terms#paid-pdf-license\">terms</a>",
+      "beginnerCtaLabel": "Buy Beginner — $5.99",
+      "advancedCtaLabel": "Buy Advanced — $11.99",
+      "bundleCtaLabel": "Get both guides — $15.99",
+      "openAllPreviewLabel": "Open sample pages in viewer →"
+    },
+    "community": {
+      "title": "Want the full Prompt Anatomy training?",
+      "telegramCta": "Join the Telegram community",
+      "appCta": "Open Prompt Anatomy course →",
+      "illustrationAlt": "The copy-paste workflow: pick prompt, copy, paste into AI, get answer — unstructured copy-paste is the problem. Prompt Anatomy."
+    },
+    "promptSpokeSafety": "Leave out candidate names, contact details, and government IDs before pasting into a public AI tool.",
+    "promptSpokes": [
+      {
+        "slug": "job-description",
+        "promptId": "prompt3",
+        "blockId": "block3",
+        "title": "Rewrite the job ad in plain language",
+        "metaDescription": "Free US hiring prompt: rewrite a jargon-heavy job ad in plain language, with location and pay stated. Copy-paste for ChatGPT, Claude, or Gemini.",
+        "answerLead": "Use this prompt when a US job ad is hard to scan. It rewrites the posting in plain language and keeps the location and pay in the ad.",
+        "example": {
+          "kind": "job-ad",
+          "label": "Illustrative example—not a live posting.",
+          "before": "Rockstar ninja needed to crush quotas in a fast-paced environment. Competitive pay. Must be a culture fit.",
+          "after": "Account executive, hybrid in Austin, TX. You run first meetings and write proposals. Base salary $85,000–$105,000. Apply with a short note about a deal you closed.",
+          "changes": [
+            "Personality labels (rockstar, ninja, culture fit) are replaced with the work: first meetings and proposals.",
+            "The city and the salary range are stated. The original ad named neither."
+          ]
+        },
+        "llmsLabel": "Job ad rewrite prompt (plain language)",
+        "faq": [
+          {
+            "q": "Will this leak candidate data?",
+            "a": "No candidate PII is required. Paste only the job ad text and company/role fields. Do not paste resumes or personal identifiers into public AI chats."
+          }
+        ]
+      },
+      {
+        "slug": "interview-scorecard",
+        "promptId": "prompt5",
+        "blockId": "block5",
+        "title": "How to run a better interview?",
+        "metaDescription": "Free structured interview prompt for US HR teams: questions from the role's competencies, with evidence and a 1–4 rating. Copy-paste for ChatGPT, Claude, or Gemini.",
+        "answerLead": "Use this prompt to write interview questions from the role's competencies and must-have requirements, with a place to record evidence and a 1–4 rating.",
+        "example": {
+          "kind": "scorecard-row",
+          "label": "Illustrative example—not a candidate record.",
+          "competency": "Explains a pricing decision to a customer",
+          "question": "Tell me about a time you changed a price or a discount and had to explain it to the buyer.",
+          "evidence": "The notes name the buyer, the number, and what the buyer said back. These notes are fictional.",
+          "rating": "3 — described the conversation and the number. Did not say what they would do differently.",
+          "reviewerCheck": "The score has to match the written evidence. A missing number or a missing buyer means the row is incomplete, not a low score by guess."
+        },
+        "llmsLabel": "Structured interview plan prompt",
+        "faq": [
+          {
+            "q": "Do I need to upload interview recordings?",
+            "a": "No. Work from role context and notes you control. Do not paste sensitive candidate data into public models."
+          }
+        ]
+      },
+      {
+        "slug": "master-hiring-prompt",
+        "promptId": "prompt10",
+        "blockId": "block10",
+        "title": "Master prompt (one for everything)",
+        "metaDescription": "Free US hiring prompt for one role: name the stuck stage, what you already tried, and this week's action. Copy-paste for ChatGPT, Claude, or Gemini.",
+        "answerLead": "Use the master prompt for one role: name the stuck stage, what you already tried, and this week's actions.",
+        "llmsLabel": "Master hiring loop prompt (stuck stage for one role)",
+        "faq": [
+          {
+            "q": "Does this replace the other nine prompts?",
+            "a": "No. It names the stuck stage for one role and which single-phase prompt to use next. The job ad, interview plan, offer, and onboarding prompts stay on the main landing."
+          }
+        ]
+      }
+    ]
+  },
+  "legal": {
+    "metaDescription": "10 free copy-paste AI prompts for the full hiring cycle — diagnose, define, source, interview, offer, onboard.",
+    "disclaimerShort": "Educational workflow. Not legal or HR advice. Human review required."
+  },
+  "colors": {
+    "navy": "#103b5a",
+    "gold": "#cfa73a",
+    "blue": "#2B6CB0",
+    "text": "#1A202C",
+    "muted": "#718096"
+  },
+  "theme": {
+    "light": {
+      "accent": "#103b5a",
+      "accentGold": "#cfa73a",
+      "cta": "#103b5a"
+    }
+  },
+  "pdfGuides": {
+    "beginner": {
+      "id": "beginner-pdf",
+      "sku": "beginner-pdf",
+      "title": "Beginner HR Hiring Guide",
+      "subtitle": "First structured US hiring loop",
+      "description": "Step-by-step walkthrough for HR generalists running their first structured US hiring loop. 16 pages of checklists, worked prompt outputs, a fillable 15-minute kickoff worksheet, and a 7-point AI safety verify + decision log.",
+      "pages": 16,
+      "price": 5.99,
+      "priceUSD": "5.99",
+      "priceWas": 15.99,
+      "priceValidUntil": "2027-05-21",
+      "stripePaymentLink": "/#pricing",
+      "coverImage": "/playbooks/people/assets/pdf-covers/beginner.png",
+      "previewPrefix": "beginner",
+      "previewPages": [
+        6,
+        8,
+        9
+      ],
+      "highlights": [
+        "Fill one seat with a 15-minute kickoff worksheet",
+        "Worked outputs for the first structured loop",
+        "7-point AI safety verify + decision log"
+      ],
+      "samplePdfUrl": "/playbooks/people/assets/samples/prompt-anatomy-hiring-kickoff-sample.pdf",
+      "chapters": [
+        "Read this first + TOC",
+        "How a stuck hire talks to AI",
+        "Diagnose the funnel + worked output",
+        "Ideal profile + sample profile",
+        "Job ad rewrite + before/after",
+        "Sourcing + 3-channel plan",
+        "Interview plan + filled kit",
+        "Declines & offers + talk track",
+        "Candidate experience audit",
+        "Hiring manager debrief",
+        "Fillable 15-minute kickoff worksheet",
+        "7-point AI safety + decision log",
+        "Glossary, mistakes & sources",
+        "Routine & 5 takeaways",
+        "Close: license, refund & Advanced upsell"
+      ]
+    },
+    "advanced": {
+      "id": "advanced-pdf",
+      "sku": "advanced-pdf",
+      "title": "Advanced HR Hiring Guide",
+      "subtitle": "Scorecards, rubrics & calibration",
+      "description": "Senior HR playbook with scorecards, calibration scripts, structured interview rubrics, and offer scenarios. 32 pages including STAR question bank, multi-candidate scorecard, sample debrief transcript, and a 4-week team pilot rollout.",
+      "pages": 32,
+      "price": 11.99,
+      "priceUSD": "11.99",
+      "priceWas": 22.99,
+      "priceValidUntil": "2027-05-21",
+      "stripePaymentLink": "/#pricing",
+      "coverImage": "/playbooks/people/assets/pdf-covers/advanced.png",
+      "previewPrefix": "advanced",
+      "previewPages": [
+        10,
+        15,
+        17
+      ],
+      "highlights": [
+        "11 prompts with worked outputs + 4 competency rubrics",
+        "Filled multi-candidate scorecard + sample debrief transcript",
+        "4-week team pilot + 3 rollout email templates"
+      ],
+      "samplePdfUrl": "/playbooks/people/assets/samples/prompt-anatomy-advanced-scorecard-sample.pdf",
+      "chapters": [
+        "Read this first + TOC",
+        "Scorecards vs rubrics (foundation)",
+        "Knockouts & competency model",
+        "Funnel diagnostics + worked output",
+        "Competency model + worked output",
+        "Inclusive JD + before/after",
+        "Sourcing strategy + filled table",
+        "Sourcing quality bar + outreach playbook",
+        "Full interview kit + filled sample",
+        "STAR question bank (5 competencies × 10)",
+        "Work-sample prompts + rubric anchors",
+        "Rubric: Communication (1–4 anchors)",
+        "Rubric: Ownership + Collaboration",
+        "Universal scorecard + filled multi-candidate sample",
+        "90-minute calibration drill + facilitator script",
+        "Sample debrief transcript (protocol in action)",
+        "Debrief protocol (one page)",
+        "Declines & offers + senior talk track",
+        "Negotiation plays (4 counter-offer scenarios)",
+        "Onboarding + 30-60-90 sample",
+        "First-90-day checkpoints + early-warning signals",
+        "One-page hiring plan",
+        "Bias guardrails + EEO statement template",
+        "Comp & pay-transparency worksheet",
+        "Retention & exit-interview playbook",
+        "Team rollout email templates (3 copy-paste)",
+        "Blank rubric worksheet (fillable)",
+        "Blank multi-candidate scorecard grid",
+        "What we reuse next quarter",
+        "4-week pilot rollout + KPIs",
+        "Close: license, refund, sources, upsells"
+      ]
+    },
+    "bundle": {
+      "id": "bundle-pdf",
+      "sku": "bundle-pdf",
+      "title": "Both HR Hiring Guides",
+      "subtitle": "Beginner + Advanced — save when you buy both",
+      "description": "Beginner (16 pages) and Advanced (32 pages) HR hiring playbooks together. One Stripe checkout, two PDFs delivered by email — full hiring system from kickoff worksheet through calibration debrief.",
+      "pages": 48,
+      "price": 15.99,
+      "priceUSD": "15.99",
+      "priceWas": 17.98,
+      "priceValidUntil": "2027-05-21",
+      "stripePaymentLink": "/#pricing",
+      "delivers": [
+        "beginner",
+        "advanced"
+      ],
+      "highlights": [
+        "All 16 + 32 pages — full hiring system",
+        "Checklists through calibration & debrief",
+        "One checkout, two PDFs by email"
+      ]
+    }
+  },
+  "frontFaq": [
+    {
+      "id": "faq-is-ats",
+      "q": "Is this an ATS or recruiting tool?",
+      "a": "No. These are prompts you copy into ChatGPT, Claude, or Gemini. Nothing runs on our servers."
+    },
+    {
+      "id": "faq-phase-order",
+      "q": "Do I have to go through all 6 phases in order?",
+      "a": "No. Use one prompt or a few for the problem that hurts today (e.g. job ad or interview), then return to other phases later."
+    },
+    {
+      "id": "faq-prompt-time",
+      "q": "How long does each prompt take?",
+      "a": "About 3–5 minutes to prepare and copy; the AI chat itself depends on your questions and answers."
+    }
+  ],
+  "buyerFaq": [
+    {
+      "id": "faq-license-team",
+      "q": "Can I share this guide with my recruiting team?",
+      "a": "Yes, within your organization. The Personal license covers your HR and hiring team. Do not post the PDF publicly or resell it. Department-wide redistribution outside your company requires permission — email info@promptanatomy.app."
+    },
+    {
+      "id": "faq-team-rollout",
+      "q": "Can I send the Advanced team rollout emails to my panel?",
+      "a": "Yes — that's exactly what they're for. The 3 rollout email templates and the 4-week pilot timeline are written to be copied into your inbox or wiki for internal use under the Personal license. Don't forward the PDF itself publicly or repost it on the open web."
+    },
+    {
+      "id": "faq-advanced-transcript",
+      "q": "Is the sample debrief transcript in the Advanced guide a real case?",
+      "a": "It's an anonymized composite from real HR debrief patterns—names and companies removed. Use it to train hiring managers on structured debriefs and score alignment."
+    },
+    {
+      "id": "faq-lost-email",
+      "q": "What if I lose the download email?",
+      "a": "Email info@promptanatomy.app from your purchase address and we will resend a fresh signed link. Links expire after 7 days; we re-issue on request."
+    },
+    {
+      "id": "faq-refund",
+      "q": "What if I am not satisfied?",
+      "a": "Reply to your Stripe receipt within 14 days for a no-questions refund. We revoke the download link after approval."
+    }
+  ]
+}

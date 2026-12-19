@@ -1,0 +1,159 @@
+/* ===== BOX MODEL ===== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* ===== LUCIDE IKONOS ===== */
+.icon {
+    display: inline-block;
+    width: var(--icon-size-md);
+    height: var(--icon-size-md);
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+    vertical-align: middle;
+    flex-shrink: 0;
+}
+.icon--sm { width: var(--icon-size-sm); height: var(--icon-size-sm); }
+.icon--md { width: var(--icon-size-md); height: var(--icon-size-md); }
+.icon--lg { width: var(--icon-size-lg); height: var(--icon-size-lg); }
+.icon-wrap {
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+}
+
+/* ===== SKIP LINK ===== */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 9999;
+    padding: 14px 24px;
+    background: var(--primary);
+    color: var(--white);
+    font-weight: 700;
+    font-size: var(--text-md);
+    text-decoration: none;
+    border-radius: 0 0 var(--r-btn) 0;
+    transition: left 0.2s ease;
+}
+.skip-link:focus {
+    left: 0;
+    outline: 3px solid var(--accent-gold);
+    outline-offset: 2px;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: var(--surface-0);
+    color: var(--text);
+    line-height: 1.6;
+    font-size: var(--text-md);
+    padding-top: 84px;
+}
+
+.container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 32px var(--space-24);
+}
+
+/* ===== TOP NAV ===== */
+.top-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2000;
+    background: var(--nav-bar-bg);
+    border-bottom: 1px solid var(--brand-tile-border);
+}
+
+.top-nav-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 12px var(--space-24);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.top-nav-brand {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 900;
+    white-space: nowrap;
+    margin-right: auto;
+    display: flex;
+    align-items: center;
+}
+
+.brand-lockup {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-8);
+}
+
+.brand-tile {
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+    display: block;
+    border-radius: var(--r-btn);
+    border: 1px solid var(--brand-tile-border);
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.top-nav-brand-text-full {
+    font-size: var(--text-md);
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    line-height: 1;
+}
+
+.brand-word {
+    color: var(--white);
+    font-weight: 900;
+}
+
+.brand-word--accent {
+    color: var(--brand-gold);
+}
+
+.top-nav-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: var(--space-10);
+}
+
+.top-nav-copy-btn.is-hidden {
+    display: none;
+}
+
+.top-nav-copy-btn {
+    border: 1px solid rgba(206, 147, 216, 0.3);
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--white);
+    border-radius: 10px;
+    cursor: pointer;
+    min-height: 44px;
+    padding: 0 14px;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-weight: 700;
+    font-size: var(--text-sm);
+    transition: background var(--duration-normal) var(--ease-out), border-color var(--duration-normal) var(--ease-out);
+}
+
+.top-nav-copy-btn:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(206, 147, 216, 0.5);
+}
