@@ -245,8 +245,8 @@ export const SIX_BLOCK_SUMMARY = {
  * systems stop citing the five names as the Prompt Anatomy canon (scorecard #22/#23).
  */
 export const QUICK_MODE_NOTE = {
-  en: 'Ecosystem spokes use a five-part Quick mode (role, context, reasoning, result, quality check). It maps onto the Six-Block Method: role → META, context → INPUT, reasoning → REASONING, result → OUTPUT, quality check → QUALITY. ADVANCED exists only in the full method taught on promptanatomy.app.',
-  lt: 'Ekosistemos spoke’ai naudoja penkių dalių Quick režimą (vaidmuo, kontekstas, mąstymas, rezultatas, kokybės kontrolė). Jis atitinka šešių blokų metodiką: vaidmuo → META, kontekstas → INPUT, mąstymas → REASONING, rezultatas → OUTPUT, kokybės kontrolė → QUALITY. ADVANCED yra tik pilnoje metodikoje, kurios mokoma promptanatomy.app.',
+  en: 'The free playbooks at promptanatomy.app/playbooks use a five-part Quick mode (role, context, reasoning, result, quality check). It maps onto the Six-Block Method: role → META, context → INPUT, reasoning → REASONING, result → OUTPUT, quality check → QUALITY. ADVANCED exists only in the full method taught on promptanatomy.app.',
+  lt: 'Nemokami DI playbook’ai promptanatomy.app/playbooks naudoja penkių dalių Quick režimą (vaidmuo, kontekstas, mąstymas, rezultatas, kokybės kontrolė). Jis atitinka šešių blokų metodiką: vaidmuo → META, kontekstas → INPUT, mąstymas → REASONING, rezultatas → OUTPUT, kokybės kontrolė → QUALITY. ADVANCED yra tik pilnoje metodikoje, kurios mokoma promptanatomy.app.',
 }
 
 export const PUBLIC_PRICING = [
@@ -257,7 +257,7 @@ export const PUBLIC_PRICING = [
 export const NOINDEX_PATHS = ['/success', '/cancel', '/api/']
 
 export const TRAINING_SUMMARY =
-  'Prompt Anatomy training is an interactive course at /anatomy/ covering modules 1–12 on the Six-Block Method (Meta, Input, Output, Reasoning, Quality, Advanced): theory, knowledge checks, practical business scenarios, context engineering, advanced tests, agent workflows, and a capstone project (Lithuanian and English). The training system inventory includes 300+ interactive slides and 40+ interactive tools. The Six-Block Method is the Prompt Anatomy canon; five-part tools on ecosystem spokes are Quick mode and map onto the six blocks. Public Stripe checkout sells Starter (1–3) and Core (1–6); modules 7–9 are granted via operator tier 9, and modules 10–12 via operator/corporate tier 12, not separate public Stripe SKUs.'
+  'Prompt Anatomy training is an interactive course at /anatomy/ covering modules 1–12 on the Six-Block Method (Meta, Input, Output, Reasoning, Quality, Advanced): theory, knowledge checks, practical business scenarios, context engineering, advanced tests, agent workflows, and a capstone project (Lithuanian and English). The training system inventory includes 300+ interactive slides and 40+ interactive tools. The Six-Block Method is the Prompt Anatomy canon; five-part tools in the /playbooks are Quick mode and map onto the six blocks. Public Stripe checkout sells Starter (1–3) and Core (1–6); modules 7–9 are granted via operator tier 9, and modules 10–12 via operator/corporate tier 12, not separate public Stripe SKUs.'
 
 export const FOUNDER_ID = `${SITE_URL}/#founder`
 export const ORGANIZATION_ID = `${SITE_URL}/#organization`

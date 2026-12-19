@@ -86,7 +86,7 @@ Trumpa išvada iš interneto šaltinių (GitHub repo SEO, React/Vite SPA SEO) ir
 - **hreflang** – `SeoHead.jsx`: ant home route'ų (`/`, `/lt`, `/en`) injektuojami `hreflang="lt"` (→ /lt), `hreflang="en"` (→ /en), `hreflang="x-default"` (→ /). Og:locale ir og:locale:alternate pagal locale.
 - **Locale-aware URL** – maršrutai `/lt` ir `/en`; Navbar logo ir „Home“ nuorodos pagal locale; perjungus kalbą – `navigate('/lt')` arba `navigate('/en')`, kad share'intas linkas atspindėtų kalbą.
 - **Success/Cancel puslapiai** – unikalūs `metaTitle` ir `metaDescription` vertimuose (en/lt); `SeoHead.jsx` nustato `title`, `description`, `robots=noindex, nofollow` ir canonical į patį URL. Puslapių funkcionalumas nekeistas.
-- **DUK (FAQ) skyrius** – `frontend/src/components/Faq.jsx`: sekcija `id="faq"`, 9 klausimai/atsakymai iš i18n `faq.title`, `faq.items` (LT/EN). Navbar nuoroda „DUK“ / „FAQ“ į `#faq`. **FAQPage JSON-LD** – dinamiškai injektuojamas į `<head>` per `useEffect` (turinis iš to paties `faq.items`), atnaujinamas pagal locale.
+- **DUK (FAQ) skyrius** – `frontend/src/components/Faq.jsx`: sekcija `id="faq"`, 5 klausimai/atsakymai (nuo 2026-12-19; anksčiau 9) iš i18n `faq.title`, `faq.items` (LT/EN). Navbar nuoroda „DUK“ / „FAQ“ į `#faq`. **FAQPage JSON-LD** – dinamiškai injektuojamas į `<head>` per `useEffect` (turinis iš to paties `faq.items`), atnaujinamas pagal locale.
 - **llms.txt** – `frontend/public/llms.txt` (atnaujinamas build metu): ekosistema, kūrėjas Tomas Staniulis, Medium publikacijos, kainodara.
 - **llms-full.txt** – generuojamas į `dist/` build metu (`generate-geo-static.mjs`): pilnas FAQ (LT/EN), hero, pricing.
 - **geo-manifest.js** – `frontend/src/site/geo-manifest.js` — GEO URL ir founder vienas šaltinis.
