@@ -39,7 +39,8 @@
 
 ## 2. Kas rodoma `.app` LP
 
-- **6 kortelės** Ecosystem sekcijoje (`#ekosistema`): penki `/playbooks` (daily, library, marketing, people, executives) ir `.pro` — layout **3+3** (`lg:grid-cols-3`). Hero, Navbar ir Footer „Cloud“ nuoroda veda į `/playbooks/daily/` (LT — `/playbooks/daily/lt/`), tame pačiame skirtuke, be UTM.
+- **6 kortelės** Ecosystem sekcijoje (`#ekosistema`): penki hub keliai `/playbooks` (daily, library, marketing, people, executives) ir `.pro` — layout **3+3** (`lg:grid-cols-3`). Hero, Navbar ir Footer „Cloud“ nuoroda veda į `/playbooks/daily/` (LT — `/playbooks/daily/lt/`), tame pačiame skirtuke, be UTM.
+- **Likę spoke domenai:** `.pro`, `.blog`, ir `.site` (discovery). Penkios rolės gyvena hub keliuose, ne spoke domenuose.
 - **Antrinė nuoroda** (`ecosystem.mapLink`, LT „Peržiūrėti ekosistemą“) į `promptanatomy.site/#ecosystem` — discovery (9 domenai + quiz).
 - **blog** — tik GEO (`geo-manifest`, `llms.txt`), ne LP kortelėse.
 
@@ -49,7 +50,7 @@
 
 1. Spoke URL keičiami **pirmiausia** `en.json` / `lt.json` (`ecosystem.items`), tada `geo-manifest.js` (`ECOSYSTEM_SPOKES`), tada `npm run build` (`llms.txt`, `llms-full.txt`).
 2. HR kanoninis adresas: **`www.promptanatomy.app/playbooks/people/en/`** (`promptanatomy.help` daro 301 į jį).
-2a. `frontend/scripts/sync-playbooks.mjs` po R1 be `--force` neveikia: pilnas sync perrašytų hub redakciją.
+2a. `frontend/scripts/sync-playbooks.mjs` reikalauja `--force`: be jo skriptas neveikia, nes pilnas sync perrašytų hub redakciją.
 3. `ECOSYSTEM_DISCOVERY` / `ECOSYSTEM_DISCOVERY_SITE` — marketing žemėlapis, ne spoke; įtrauktas į llms ir JSON-LD `ItemList` (8-as elementas).
 4. `SeoHead.jsx` — `getEcosystemItemList(routeLocale)` (7 spokes + discovery); ne hardcoded URL.
 5. PostHog: `ecosystem_card` (5 playbooks + `.pro`; `target` = kortelės URL), „Cloud“ paspaudimai lieka `target: promptanatomy_cloud` dėl laiko eilučių tęstinumo, `ecosystem_site_map` (→ `.site`). Kainodaros CTA ekosistemos sekcijoje nėra (`ecosystem_cta_pricing_click` nebefire’ina).
@@ -59,6 +60,6 @@
 
 ## 4. Intent atskyrimas (nekonkuravimas)
 
-- **`.app`** — pirk ir prisijunk; 6 spokes kaip routing į specializuotus produktus.
+- **`.app`** — pirk ir prisijunk; penkios rolės yra hub `/playbooks/*` keliai, `.pro` lieka atskiras spoke.
 - **`.site`** — paaiškink ekosistemą, quiz, Anatomizer demo; CTA atgal į `.app`.
-- Kiekvienas spoke domenas — savo canonical ir turinys; nedubliuoti LP 1:1.
+- Likę spoke domenai (`.pro`, `.blog`, `.site`) — savo canonical ir turinys; nedubliuoti LP 1:1. Penki buvę spoke domenai daro 301 į hub `/playbooks/*`.

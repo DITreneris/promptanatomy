@@ -6,7 +6,7 @@
 
 ## A. `.app` sitemap — kas įtraukta ir kas ne
 
-**Įtraukta** ([frontend/public/sitemap.xml](../frontend/public/sitemap.xml)): `/`, `/lt`, `/privacy`, `/terms` (4 URL). `/en` – share URL su canonical → `/`, ne sitemap.
+**Įtraukta** ([frontend/public/sitemap.xml](../frontend/public/sitemap.xml)): `/`, `/lt`, `/privacy`, `/terms` (4 URL). `/en` – share URL su canonical → `/`, ne sitemap. `/playbooks/*` yra hub URL; į sitemap juos įtraukti laukiama R3 (kartu su CI `loc` patikra).
 
 **Neįtraukti sąmoningai:**
 
@@ -43,7 +43,7 @@
 | Domenas | Veiksmas |
 |---------|----------|
 | `promptanatomy.site` | Atskiras property; submit `https://promptanatomy.site/sitemap.xml` ([DITreneris/site](https://github.com/DITreneris/site)) |
-| Gyvi spoke (`.pro`, `.blog`, `.lol`) | Savo property + sitemap kai deploy paruoštas |
+| Gyvi spoke (`.pro`, `.blog`) | Savo property + sitemap kai deploy paruoštas |
 | 301 spoke (`.info`, `.space`, `.help`, `.ceo`, `.cloud`) | `sc-domain:` property lieka; sitemap neteikiamas; stebėti redirect / 404 2 sav. po 301 |
 
 ---
@@ -161,6 +161,6 @@ Each spoke / discovery domain should eventually have its own:
 | `sitemap.xml` | Own indexable URLs only |
 | GSC property | Separate from hub |
 
-**Priority order:** `.site` → `.blog` → remaining live spokes (`.pro`, `.lol`). `.cloud`, `.info`, `.space`, `.help`, `.ceo` 301 to hub `/playbooks` (2026-12-19) — no sitemap.
+**Priority order:** `.site` → `.blog` → remaining live spokes (`.pro`). `.cloud`, `.info`, `.space`, `.help`, `.ceo` 301 to hub `/playbooks` (2026-12-19) — no sitemap. `.lol` unlinked 2026-12-19.
 
 Hub sitemap must **not** list spoke URLs. See [ecosystem-governance.md](ecosystem-governance.md).
