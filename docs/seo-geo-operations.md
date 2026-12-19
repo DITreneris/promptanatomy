@@ -97,7 +97,7 @@ Po ADR-0003 Production: GSC → URL Inspection `/` ir `/lt` → „Test live URL
 ## F. Rich Results Test (po JSON-LD pakeitimų)
 
 1. [Rich Results Test](https://search.google.com/test/rich-results) — `https://www.promptanatomy.app/` ir `/lt`
-2. Tikėtina: `Course`, `Offer` (×2), `ItemList` (9 items: 8 spokes + discovery), `FAQPage` (jei injektuojamas Faq komponente), `Organization` su `sameAs`
+2. Tikėtina: `Course`, `Offer` (×2), `ItemList` (8 items: 7 spokes + discovery), `FAQPage` (jei injektuojamas Faq komponente), `Organization` su `sameAs`
 3. Kritinių klaidų neturėtų būti
 
 ---

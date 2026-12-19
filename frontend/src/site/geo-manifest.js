@@ -92,11 +92,6 @@ export const ECOSYSTEM_SPOKES = [
     urls: { en: 'https://promptanatomy.blog/', lt: 'https://promptanatomy.blog/' },
     role: 'Spoke — Deepen: articles, canvases, and systems-thinking content',
   },
-  {
-    name: 'Playground (.lol)',
-    urls: { en: 'https://promptanatomy.lol/', lt: 'https://promptanatomy.lol/' },
-    role: 'Spoke — Play: structured sandbox for low-stakes prompt experiments',
-  },
 ]
 
 /** Discovery — not a spoke; full map lives on .site */
@@ -106,7 +101,7 @@ export const ECOSYSTEM_DISCOVERY = {
   role: 'Discovery — full 9-domain journey map, maturity quiz, Prompt Builder',
 }
 
-/** JSON-LD + AI index: 8 spokes then discovery (9 ListItems). */
+/** JSON-LD + AI index: 7 spokes then discovery (8 ListItems). */
 export function getEcosystemItemList(locale = 'en') {
   const pick = (spoke) => (locale === 'lt' ? spoke.urls.lt : spoke.urls.en)
   return [
