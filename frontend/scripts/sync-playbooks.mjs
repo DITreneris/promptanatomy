@@ -71,6 +71,7 @@ const SPOKES = {
       'copy.js',
       'generator.js',
       'style.css',
+      'styles',
       'favicon.svg',
       'vendor/lucide.min.js',
       'assets/pdf-covers',
@@ -128,6 +129,7 @@ const SPOKES = {
       'en/index.html',
       'lt/index.html',
       'css/library.css',
+      'css/tokens.css',
       'js/hreflang.js',
       'js/lang-switcher.js',
       'js/library.js',
@@ -198,6 +200,12 @@ function brokenLinks(html, relPath, role, destDir) {
   for (const m of html.matchAll(/srcset="([^"]+)"/g)) {
     urls.push(...m[1].split(',').map((c) => c.trim().split(/\s+/)[0]))
   }
+  if (relPath.endsWith('.css')) {
+    urls.length = 0
+    for (const m of html.matchAll(/url\(\s*['"]?([^'")]+)/g)) {
+      if (!m[1].startsWith('%23')) urls.push(m[1])
+    }
+  }
   for (const raw of urls) {
     let url = raw.replace(/&amp;/g, '&')
     if (/^(?:[a-z]+:|#|\/\/|\/_vercel\/)/i.test(url) || url.includes("'")) continue
@@ -264,8 +272,8 @@ function syncRole(role) {
       if (next.includes(`${origin}/`)) throw new Error(`${rel}: ${origin} survived transform`)
     }
     writeFileSync(file, next, 'utf8')
-    if (extname(file) === '.html') {
-      pages += 1
+    if (extname(file) === '.html' || extname(file) === '.css') {
+      if (extname(file) === '.html') pages += 1
       const broken = brokenLinks(next, rel, role, destDir)
       if (broken.length) console.warn(`  ${role}/${rel}: unresolved links: ${broken.join(', ')}`)
     }

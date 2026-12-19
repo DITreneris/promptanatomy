@@ -1,0 +1,144 @@
+:root {
+    /* Promptų anatomija spin-off – spalvų gama (suderinta su Prompt Anatomy brand) */
+    --bg: #F7F8FA;
+    --bg-subtle: #F0F4F8;
+    --white: #FFFFFF;
+    --text: #1A202C;
+    --text-light: #4A5568;
+    --border: #CBD5E0;
+
+    /* Pagrindinis akcentas (brand gold) */
+    --accent-gold: #CFA73A;
+    --accent-gold-hover: #E8B93C;
+    --accent-gold-dark: #B8932E;
+
+    /* Antrinis akcentas (brand dark navy) – CTA, hero */
+    --accent-dark: #0B1320;
+    --accent-dark-hover: #16202F;
+
+    /* Hero gradientas: brand dark navy ramp */
+    --hero-gradient-start: #0B1320;
+    --hero-gradient-mid: #16202F;
+    --hero-gradient-end: #243044;
+    --cta-bg: #16202F;
+    --cta-text: #FFFFFF;
+    --cta-hover: var(--accent-dark-hover);
+
+    /* Bibliotekos mark (teal) – vienas kanoninis atspalvis */
+    --brand-teal: #008579;
+    --brand-teal-hover: #006960;
+    --brand-teal-dark: #0a5c54;
+    --tertiary: var(--brand-teal);
+    --tertiary-light: #CCFBF1;
+
+    /* Semantiniai – suderinti su palete */
+    --blue-light: #E8ECF0;
+    --orange-light: #FBF6EB;
+    --green: #38A169;
+    --green-hover: #2F855A;
+    --error: #C53030;
+
+    /* ===== SEMANTIC (intent) – naudoti komponentuose ===== */
+    --color-text-primary: var(--text);
+    --color-text-secondary: var(--text-light);
+    --color-surface-page: var(--bg);
+    --color-surface-subtle: var(--bg-subtle);
+    --color-action-primary-bg: var(--accent-dark);
+    --color-action-primary-hover: var(--accent-dark-hover);
+    --color-link: var(--brand-teal);
+    --color-link-hover: var(--brand-teal-hover);
+    /* Light surfaces: navy clears 3:1. Hero chrome uses --white, not this token. */
+    --color-focus-ring: var(--accent-dark);
+    /* Fill that holds white text. --green is the icon/border green (non-text). */
+    --color-feedback-success: var(--green-hover);
+    --color-feedback-error: var(--error);
+    --color-border-default: var(--border);
+    --color-print-border: #000000;
+    --color-text-on-dark: #F5F5F5;
+    --color-text-on-dark-muted: rgba(255, 255, 255, 0.85);
+
+    /* ===== ELEVATION (shadow tiers) ===== */
+    --shadow-1: 0 4px 20px rgba(11, 19, 32, 0.08);
+    --shadow-2: 0 8px 30px rgba(11, 19, 32, 0.12);
+    --shadow-3: 0 20px 40px rgba(11, 19, 32, 0.18);
+    --shadow-accent-ring: 0 0 0 4px rgba(207, 167, 58, 0.15);
+    --shadow-cta: 0 4px 14px rgba(11, 19, 32, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.08);
+    --shadow-cta-hover: 0 8px 28px rgba(11, 19, 32, 0.55), 0 0 20px rgba(255, 255, 255, 0.12);
+    --shadow-modal: 0 20px 60px rgba(0, 0, 0, 0.3);
+    --shadow-focus-navy: 0 0 0 4px rgba(11, 19, 32, 0.12);
+    --shadow-focus-navy-strong: 0 0 0 4px rgba(11, 19, 32, 0.2);
+    --shadow-lift-navy: 0 6px 20px rgba(11, 19, 32, 0.4);
+    --shadow-lift-navy-lg: 0 8px 20px rgba(11, 19, 32, 0.4);
+    --shadow-btn: 0 4px 12px rgba(11, 19, 32, 0.35);
+    --shadow-number: 0 4px 12px rgba(207, 167, 58, 0.35);
+    --shadow-focus-green: 0 0 0 4px rgba(56, 161, 105, 0.2);
+    --shadow-btn-success: 0 4px 12px rgba(56, 161, 105, 0.3);
+    --shadow-toast: 0 12px 40px rgba(0, 0, 0, 0.15);
+    --shadow-soft: 0 6px 20px rgba(0, 0, 0, 0.06);
+    --shadow-raised: 0 6px 16px rgba(0, 0, 0, 0.12);
+
+    /* ===== RADIUS ===== */
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 20px;
+
+    /* ===== SPACING ===== */
+    --space-0: 4px;
+    --space-1: 8px;
+    --space-1_5: 12px;
+    --space-2: 16px;
+    --space-3: 20px;
+    --space-4: 24px;
+    --space-5: 28px;
+    --space-6: 36px;
+    --space-7: 40px;
+    --space-8: 48px;
+
+    /* ===== TYPOGRAPHY ===== */
+    --font-family-sans: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-family-mono: 'JetBrains Mono', monospace;
+    --font-size-xs: 0.75rem;
+    --font-size-sm: 0.875rem;
+    --font-size-meta: 0.9375rem;
+    --font-size-body-sm: 1rem;
+    --font-size-body: 1.125rem;
+    --font-size-button: 1.0625rem;
+    --font-size-lead: 1.25rem;
+    --font-size-h2: 1.375rem;
+    --font-size-h2-lg: 1.5rem;
+    --font-size-hero: clamp(1.75rem, 2vw + 1.5rem, 3.25rem);
+    --line-height-body: 1.6;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+    --font-weight-black: 900;
+    /* Lockup tile edge on the navy hero. Manual §3.2. */
+    --brand-tile-border: rgb(255 255 255 / 0.10);
+
+    /* ===== FOCUS ===== */
+    --focus-ring-width: 3px;
+    --focus-ring-offset: 2px;
+    --focus-ring-color: var(--color-focus-ring);
+
+    /* ===== MOTION ===== */
+    --duration-fast: 0.2s;
+    --ease-default: ease;
+
+    /* ===== OVERLAYS / SURFACES ===== */
+    --overlay-hero: rgba(0, 0, 0, 0.1);
+    --overlay-modal: rgba(0, 0, 0, 0.6);
+    --surface-hero-badge: rgba(255, 255, 255, 0.25);
+    --surface-hero-badge-hover: rgba(255, 255, 255, 0.4);
+    --surface-navy-06: rgba(11, 19, 32, 0.06);
+    --surface-navy-08: rgba(11, 19, 32, 0.08);
+    --surface-navy-10: rgba(11, 19, 32, 0.1);
+    --surface-white-15: rgba(255, 255, 255, 0.15);
+    --on-dark-strong: rgba(255, 255, 255, 0.9);
+
+    /* ===== BREAKPOINTS (dokumentacija; @media negali naudoti var()) ===== */
+    --breakpoint-lg: 1024px;
+    --breakpoint-md: 768px;
+    --breakpoint-sm: 480px;
+    --breakpoint-xs: 375px;
+}
