@@ -1,0 +1,26 @@
+{
+  "name": "Prompt Anatomy",
+  "short_name": "Prompt Anatomy",
+  "description": "US HR hiring playbooks from $5.99 — checklists, rubrics, and 10 free copy-paste prompts on the page. Instant PDF download.",
+  "start_url": "/playbooks/people/en/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F8FA",
+  "theme_color": "#103B5A",
+  "lang": "en-US",
+  "icons": [
+    {
+      "src": "/playbooks/people/apple-touch-icon.png?v=1.6.9",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/playbooks/people/favicon.svg?v=1.6.9",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

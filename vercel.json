@@ -64,7 +64,17 @@
     { "source": "/anatomija", "destination": "/anatomy/", "permanent": true },
     { "source": "/anatomija/", "destination": "/anatomy/", "permanent": true },
     { "source": "/anatomija/:path*", "destination": "/anatomy/:path*", "permanent": true },
-    { "source": "/anatomy", "destination": "/anatomy/", "permanent": true }
+    { "source": "/anatomy", "destination": "/anatomy/", "permanent": true },
+    { "source": "/playbooks", "destination": "/playbooks/", "permanent": true },
+    { "source": "/playbooks/lt", "destination": "/playbooks/lt/", "permanent": true },
+    { "source": "/playbooks/:role(marketing|executives|library)", "destination": "/playbooks/:role/en/", "permanent": true },
+    { "source": "/playbooks/:role(marketing|executives|library)/", "destination": "/playbooks/:role/en/", "permanent": true },
+    { "source": "/playbooks/:role(marketing|executives|library)/:locale(en|lt)", "destination": "/playbooks/:role/:locale/", "permanent": true },
+    { "source": "/playbooks/people", "destination": "/playbooks/people/en/", "permanent": true },
+    { "source": "/playbooks/people/", "destination": "/playbooks/people/en/", "permanent": true },
+    { "source": "/playbooks/people/en", "destination": "/playbooks/people/en/", "permanent": true },
+    { "source": "/playbooks/daily", "destination": "/playbooks/daily/", "permanent": true },
+    { "source": "/playbooks/daily/lt", "destination": "/playbooks/daily/lt/", "permanent": true }
   ],
   "rewrites": [
     { "source": "/anatomy/:path*", "destination": "/anatomy/index.html" },
@@ -73,7 +83,7 @@
     { "source": "/lt", "destination": "/lt.html" },
     { "source": "/en", "destination": "/en.html" },
     {
-      "source": "/((?!api)(?!anatomy)(?!sitemap\\.xml$)(?!robots\\.txt$)(?!llms\\.txt$)(?!llms-full\\.txt$)(?!privacy\\.md$)(?!terms\\.md$)(?!index\\.en\\.md$)(?!index\\.lt\\.md$).*)",
+      "source": "/((?!api)(?!anatomy)(?!playbooks)(?!sitemap\\.xml$)(?!robots\\.txt$)(?!llms\\.txt$)(?!llms-full\\.txt$)(?!privacy\\.md$)(?!terms\\.md$)(?!index\\.en\\.md$)(?!index\\.lt\\.md$).*)",
       "destination": "/index.html"
     }
   ]

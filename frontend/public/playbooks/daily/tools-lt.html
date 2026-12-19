@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, follow">
+    <meta name="description" content="Trumpas DI įrankių gidas komandai — priedas prie interaktyvios Promptų Anatomijos pamokos.">
+    <link rel="canonical" href="https://www.promptanatomy.app/playbooks/daily/lt/">
+    <title>Promptų Anatomija — DI įrankių gidas</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        /* DS_TOKENS_START — from styles/tokens-satellite.css; do not edit here */
+        /* DS v3.1 subset — minimal :root for 404.html and tools.html (subset of styles/tokens.css) */
+        :root {
+            --primary-blue: #103b5a;
+            --accent-yellow: #cfa73a;
+            --accent-red: #ff5a5f;
+            --bg-dark: #071b29;
+            --surface-base: var(--bg-dark);
+            --surface-raised: rgba(255, 255, 255, 0.045);
+            --surface-inset: rgba(0, 0, 0, 0.2);
+            --border-hairline: rgba(255, 255, 255, 0.065);
+            --border-subtle: rgba(255, 255, 255, 0.16);
+            --text-bright: #f8fafc;
+            --text-body: #e2e8f0;
+            --text-muted: #cbd5e1;
+            --text-soft: #94a3b8;
+            --text-on-accent: #0a0a0a;
+            --text-tertiary: rgba(255, 255, 255, 0.82);
+            --text-secondary: rgba(255, 255, 255, 0.88);
+            --text-on-dark-high: var(--text-tertiary);
+            --brand-wordmark: #ffffff;
+            --brand-navy: #0b1320;
+            --brand-gold: #cfa73a;
+            --border: rgba(255, 255, 255, 0.1);
+            --font-size-label: 13px;
+            --font-size-ui: 14px;
+            --tracking-label: 0.12em;
+            --radius-sm: 6px;
+            --radius-md: 8px;
+            --radius-lg: 12px;
+            --font-display: 'Space Grotesk', sans-serif;
+            --font-main: 'Inter', sans-serif;
+            --space-6: 24px;
+            --space-8: 32px;
+            --space-10: 40px;
+            --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+            --duration-fast: 180ms;
+            --duration-base: 220ms;
+            --shadow-lg: 0 18px 60px rgba(0, 0, 0, 0.45);
+        }
+        /* DS_TOKENS_END */
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            padding: 16px;
+            font-family: var(--font-main);
+            background: var(--surface-base);
+            color: var(--text-bright);
+            line-height: 1.5;
+        }
+        @media (min-width: 768px) {
+            body { padding: 48px; }
+        }
+        .page-shell {
+            max-width: 72rem;
+            margin: 0 auto;
+            background: var(--surface-raised);
+            border: 1px solid var(--border-hairline);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+        .page-header {
+            padding: var(--space-8);
+            border-bottom: 1px solid var(--border-hairline);
+        }
+        @media (min-width: 768px) {
+            .page-header { padding: 48px; }
+        }
+        .brand-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 0;
+        }
+        .brand-icon-wrap {
+            background: var(--brand-navy);
+            width: 40px;
+            height: 40px;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .brand-icon-wrap svg { display: block; width: 22px; height: 22px; color: var(--brand-gold); }
+        .brand-lockup-title {
+            font-family: ui-sans-serif, system-ui, sans-serif;
+            font-size: 16px;
+            font-weight: 900;
+            letter-spacing: -0.03em;
+            line-height: 1;
+            margin: 0;
+            color: var(--brand-wordmark);
+        }
+        .brand-lockup-title .brand-gold { color: var(--brand-gold); }
+        .brand-tagline {
+            margin: 8px 0 var(--space-8);
+            font-size: var(--font-size-label);
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            font-weight: 700;
+            color: var(--text-soft);
+        }
+        .header-title {
+            font-family: var(--font-display);
+            font-weight: 700;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            letter-spacing: -0.025em;
+            line-height: 1.1;
+            margin: 0;
+            max-width: 32rem;
+            color: var(--text-bright);
+        }
+        .header-title .brand-gold { color: var(--accent-yellow); }
+        .tools-grid-wrap {
+            padding: var(--space-8);
+        }
+        @media (min-width: 768px) {
+            .tools-grid-wrap { padding: 48px; }
+        }
+        .tools-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 48px 40px;
+        }
+        @media (min-width: 640px) {
+            .tools-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (min-width: 1024px) {
+            .tools-grid { grid-template-columns: repeat(4, 1fr); }
+        }
+        .tools-column {
+            display: flex;
+            flex-direction: column;
+            gap: 48px;
+        }
+        .category-pill {
+            border-radius: var(--radius-sm);
+            padding: 6px 16px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            display: inline-block;
+            margin-bottom: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .bg-cat-1 {
+            background-color: var(--primary-blue);
+            color: var(--text-bright);
+        }
+        .bg-cat-2 {
+            background-color: var(--accent-yellow);
+            color: var(--text-on-accent);
+        }
+        .tool-list {
+            position: relative;
+            padding-left: 24px;
+            border-left: 1px solid var(--border-hairline);
+            margin-left: 8px;
+        }
+        .tool-item {
+            position: relative;
+            margin-bottom: 10px;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            row-gap: 4px;
+            font-weight: 500;
+            color: var(--text-body);
+        }
+        .tool-item::before {
+            content: "";
+            position: absolute;
+            left: -24px;
+            top: 50%;
+            width: 16px;
+            height: 1px;
+            background-color: var(--border-hairline);
+        }
+        .tool-dot {
+            width: 6px;
+            height: 6px;
+            background-color: var(--accent-yellow);
+            border-radius: 50%;
+            margin-right: 10px;
+            flex-shrink: 0;
+        }
+        .version-tag {
+            font-size: 0.75rem;
+            background: var(--surface-inset);
+            padding: 1px 6px;
+            border-radius: 4px;
+            margin-left: 8px;
+            color: var(--text-soft);
+        }
+        .header-note {
+            margin: 16px 0 0;
+            max-width: 36rem;
+            font-size: var(--font-size-ui);
+            font-weight: 500;
+            color: var(--text-muted);
+        }
+        .tool-link {
+            color: var(--text-body);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            text-decoration-color: var(--border-subtle);
+        }
+        .tool-link:hover {
+            color: var(--text-bright);
+            text-decoration-color: var(--accent-yellow);
+        }
+        .page-footer {
+            padding: var(--space-8);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+            font-size: 0.875rem;
+            color: var(--text-soft);
+            background: var(--surface-inset);
+            border-top: 1px solid var(--border-hairline);
+        }
+        @media (min-width: 768px) {
+            .page-footer {
+                flex-direction: row;
+                text-align: left;
+            }
+        }
+        .page-footer strong {
+            color: var(--text-bright);
+            font-weight: 600;
+        }
+        .page-footer .link-tier-tertiary {
+            color: var(--text-muted);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+        .page-footer .link-tier-tertiary:hover {
+            color: var(--text-bright);
+        }
+        a:focus-visible {
+            outline: 2px solid var(--accent-yellow);
+            outline-offset: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="page-shell">
+        <header class="page-header">
+            <div class="brand-row">
+                <div class="brand-icon-wrap">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path fill="currentColor" d="M13.5 1.5 4.5 14.25h6L8.25 22.5 19.5 9.75h-6L13.5 1.5z"/>
+                    </svg>
+                </div>
+                <p class="brand-lockup-title">Promptų <span class="brand-gold">Anatomija</span></p>
+            </div>
+            <p class="brand-tagline">DI mokymų sistema</p>
+            <h1 class="header-title">
+                <span class="brand-gold">DI įrankių</span> rinkinys (2026 m. spalis)
+            </h1>
+            <p class="header-note">Kiekvienas pavadinimas atidaro įrankio svetainę naujame lange.</p>
+        </header>
+
+        <div class="tools-grid-wrap">
+            <div class="tools-grid">
+                <div class="tools-column">
+                    <section>
+                        <div class="category-pill bg-cat-1">DI prezentacijos</div>
+                        <div class="tool-list">
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://gamma.app" target="_blank" rel="noopener noreferrer">Gamma</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://plusai.com" target="_blank" rel="noopener noreferrer">Plus AI</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://www.beautiful.ai" target="_blank" rel="noopener noreferrer">Beautiful.ai</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://pitch.com" target="_blank" rel="noopener noreferrer">Pitch</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://www.napkin.ai" target="_blank" rel="noopener noreferrer">Napkin AI</a></div>
+                        </div>
+                    </section>
+                    <section>
+                        <div class="category-pill bg-cat-2">DI skaičiuoklės</div>
+                        <div class="tool-list">
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://workspace.google.com/products/sheets/" target="_blank" rel="noopener noreferrer">Gemini in Sheets</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://www.microsoft.com/microsoft-365/copilot" target="_blank" rel="noopener noreferrer">Copilot in Excel</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://betteranalyst.com" target="_blank" rel="noopener noreferrer">Better Analyst</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://www.gigasheet.com" target="_blank" rel="noopener noreferrer">Gigasheet</a></div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="tools-column">
+                    <section>
+                        <div class="category-pill bg-cat-2">DI pokalbiai</div>
+                        <div class="tool-list">
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">ChatGPT</a> <span class="version-tag">5.6 Sol</span></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://claude.ai" target="_blank" rel="noopener noreferrer">Claude</a> <span class="version-tag">Opus 5.5</span></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">Gemini</a> <span class="version-tag">3.8 Flash</span></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://www.perplexity.ai" target="_blank" rel="noopener noreferrer">Perplexity</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://chat.deepseek.com" target="_blank" rel="noopener noreferrer">DeepSeek</a> <span class="version-tag">V4.1</span></div>
+                        </div>
+                    </section>
+                    <section>
+                        <div class="category-pill bg-cat-1">Vaizdų generavimas</div>
+                        <div class="tool-list">
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://www.midjourney.com" target="_blank" rel="noopener noreferrer">Midjourney</a> <span class="version-tag">v8.2</span></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://bfl.ai" target="_blank" rel="noopener noreferrer">FLUX.2</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">GPT Image 2</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://www.adobe.com/products/firefly.html" target="_blank" rel="noopener noreferrer">Adobe Firefly</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://leonardo.ai" target="_blank" rel="noopener noreferrer">Leonardo.ai</a></div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="tools-column">
+                    <section>
+                        <div class="category-pill bg-cat-1">Programavimo asistentai</div>
+                        <div class="tool-list">
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://cursor.com" target="_blank" rel="noopener noreferrer">Cursor</a> <span class="version-tag">Composer 2.5</span></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://claude.com/product/claude-code" target="_blank" rel="noopener noreferrer">Claude Code</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://github.com/features/copilot" target="_blank" rel="noopener noreferrer">GitHub Copilot</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://devin.ai/desktop" target="_blank" rel="noopener noreferrer">Devin Desktop</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://lovable.dev" target="_blank" rel="noopener noreferrer">Lovable</a></div>
+                        </div>
+                    </section>
+                    <section>
+                        <div class="category-pill bg-cat-2">Rašymas ir SEO</div>
+                        <div class="tool-list">
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://claude.ai" target="_blank" rel="noopener noreferrer">Claude</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://www.jasper.ai" target="_blank" rel="noopener noreferrer">Jasper</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://www.copy.ai" target="_blank" rel="noopener noreferrer">Copy.ai</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://www.grammarly.com/business" target="_blank" rel="noopener noreferrer">Grammarly Business</a></div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="tools-column">
+                    <section>
+                        <div class="category-pill bg-cat-2">Video ir animacija</div>
+                        <div class="tool-list">
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://runway.com" target="_blank" rel="noopener noreferrer">Runway</a> <span class="version-tag">Gen-4.5</span></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://deepmind.google/models/veo/" target="_blank" rel="noopener noreferrer">Google Veo</a> <span class="version-tag">3.1</span></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://kling.ai" target="_blank" rel="noopener noreferrer">Kling</a> <span class="version-tag">3.0</span></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://www.heygen.com" target="_blank" rel="noopener noreferrer">HeyGen</a></div>
+                        </div>
+                    </section>
+                    <section>
+                        <div class="category-pill bg-cat-1">Susitikimai ir užrašai</div>
+                        <div class="tool-list">
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://otter.ai" target="_blank" rel="noopener noreferrer">Otter.ai</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://fireflies.ai" target="_blank" rel="noopener noreferrer">Fireflies</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://www.fathom.ai" target="_blank" rel="noopener noreferrer">Fathom</a></div>
+                            <div class="tool-item"><div class="tool-dot"></div><a class="tool-link" href="https://notebooklm.google.com" target="_blank" rel="noopener noreferrer">NotebookLM</a></div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+
+        <footer class="page-footer" role="contentinfo">
+            <p><strong>Prompt Anatomy</strong><br>1311 Park St, Unit #654 · Alameda, CA 94501<br><a href="mailto:info@promptanatomy.app">info@promptanatomy.app</a></p>
+            <p><a class="link-tier-tertiary" href="./lt/">Grįžk į pamoką</a></p>
+            <p>Atrinkta PromptAnatomy.app · Atnaujinta 2026-10-02</p>
+        </footer>
+    </div>
+</body>
+</html>

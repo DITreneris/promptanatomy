@@ -1,0 +1,90 @@
+{
+  "color": {
+    "surface": {
+      "page": "#F6F1E8",
+      "card": "#FFFFFF",
+      "subtle": "#EEE6D8"
+    },
+    "text": {
+      "primary": "#0F172A",
+      "secondary": "#475569",
+      "inverse": "#FFFFFF"
+    },
+    "brand": {
+      "primary": "#CFA73A",
+      "primaryHover": "#E8B93C",
+      "primaryPressed": "#B8922F",
+      "dark": "#0B1320",
+      "darkHover": "#152032",
+      "tertiary": "#2E9E7E",
+      "tertiaryHover": "#267D66",
+      "tertiaryLight": "#CCFBF1"
+    },
+    "semantic": {
+      "success": "#38A169",
+      "successHover": "#2F855A",
+      "error": "#E53E3E",
+      "border": "#E0D6C6"
+    }
+  },
+  "spacing": {
+    "1": "4px",
+    "2": "8px",
+    "3": "12px",
+    "4": "16px",
+    "5": "20px",
+    "6": "24px",
+    "7": "28px",
+    "8": "32px",
+    "9": "36px",
+    "10": "40px",
+    "12": "48px",
+    "16": "64px"
+  },
+  "radius": {
+    "sm": "8px",
+    "md": "12px",
+    "lg": "16px",
+    "xl": "16px",
+    "pill": "9999px"
+  },
+  "focus": {
+    "ringWidth": "3px",
+    "ringOffset": "2px"
+  },
+  "motion": {
+    "fast": "0.2s",
+    "base": "0.3s"
+  },
+  "shadow": {
+    "elevation1": "0 8px 24px rgba(15, 23, 42, 0.06)",
+    "elevation2": "0 8px 24px rgba(15, 23, 42, 0.06)",
+    "cta": "none",
+    "ctaHover": "none",
+    "modal": "0 20px 60px rgba(11, 19, 32, 0.16)",
+    "soft": "none",
+    "raised": "0 8px 24px rgba(15, 23, 42, 0.06)",
+    "heroDiagram": "0 8px 24px rgba(15, 23, 42, 0.08)"
+  },
+  "typography": {
+    "fontDisplay": "Fraunces, Georgia, 'Times New Roman', serif",
+    "fontUi": "'Source Sans 3', 'Source Sans Pro', system-ui, sans-serif",
+    "fontMono": "'JetBrains Mono', ui-monospace, monospace",
+    "caption": "12px",
+    "small": "14px",
+    "body": "17px",
+    "bodyLg": "18px",
+    "title": "1.35rem",
+    "display": "clamp(2rem, 4vw + 1rem, 3rem)",
+    "displayLg": "clamp(2.25rem, 5vw + 1rem, 3.25rem)"
+  },
+  "hero": {
+    "ink": "#0B1320",
+    "muted": "#475569",
+    "diagramMuted": "#A8B5C7"
+  },
+  "layout": {
+    "shellMax": "1120px",
+    "shellPad": "32px"
+  }
+}

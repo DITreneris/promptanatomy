@@ -1,0 +1,1047 @@
+{
+  "brand": {
+    "productName": "AI Operations Center",
+    "edition": "US Edition",
+    "positioning": "From scattered AI experiments to a weekly operating cadence; board-ready strategy when you need decisions, not more tools. By Prompt Anatomy.",
+    "primaryAudience": "US founders, CEOs, COOs, and executive operators",
+    "market": "United States",
+    "language": "en-US"
+  },
+  "productDecision": {
+    "lockedAt": "2026-05-21",
+    "contentVersion": "2.0",
+    "strategicPositioning": "playbook",
+    "strategicTagline": "Run AI like operations — a methodology and prompt system, not installed software",
+    "launchScope": "two_pdfs_only",
+    "deferredTopics": [
+      "Broad enterprise AI transformation programs",
+      "EU regulatory compliance packs",
+      "Multi-module product line before core PDFs are premium-grade"
+    ],
+    "pricingRationale": {
+      "operating": "21 pages: weekly CEO/COO operating cadence with prompts, samples, meeting agenda, decision log, and CEO quick picks — entry playbook at $9.99",
+      "strategic": "43 pages: board-ready decision system with memo examples, ROI/runway samples, governance gates, 90-day rollout, and strategic shortcuts — flagship at $19.99"
+    },
+    "promptAuditV2": {
+      "operating": {
+        "dailyFast": "improve",
+        "dailyDeep": "rewrite",
+        "weeklyFast": "improve",
+        "weeklyDeep": "rewrite",
+        "reflection": "improve"
+      },
+      "strategic": {
+        "masterFast": "improve",
+        "masterDeep": "rewrite",
+        "masterBoard": "rewrite",
+        "unitEconomics": "improve",
+        "growthLevers": "improve",
+        "cashRunway": "improve",
+        "pricing": "improve",
+        "risk": "improve",
+        "hubEcosystem": "remove"
+      }
+    }
+  },
+  "buyerProblems": [
+    {
+      "id": "unclear_roi",
+      "label": "Unclear ROI from AI spend",
+      "description": "Executives cannot tie AI use to cash, runway, or measurable decisions."
+    },
+    {
+      "id": "random_prompting",
+      "label": "Random prompting without cadence",
+      "description": "Ad-hoc ChatGPT use with no repeatable weekly operating rhythm."
+    },
+    {
+      "id": "tool_overload",
+      "label": "Tool overload",
+      "description": "Too many AI tools and frameworks; no single executive workflow."
+    },
+    {
+      "id": "weak_ownership",
+      "label": "Weak ownership inside the company",
+      "description": "No clear who owns AI outputs, review, or governance-lite guardrails."
+    },
+    {
+      "id": "low_quality_outputs",
+      "label": "Low-quality executive outputs",
+      "description": "Generic AI answers that are not decision-ready for CEO/COO review."
+    },
+    {
+      "id": "fragmented_knowledge",
+      "label": "Fragmented knowledge",
+      "description": "Prompts and rituals live in scattered docs, not one playbook."
+    },
+    {
+      "id": "poor_decision_support",
+      "label": "Poor decision and board support",
+      "description": "Missing board-ready framing, risk view, and Type 1/Type 2 decision structure."
+    },
+    {
+      "id": "no_repeatable_workflows",
+      "label": "Lack of repeatable workflows",
+      "description": "No fixed daily/weekly steps the leadership team can run every week."
+    }
+  ],
+  "copy": {
+    "hero": {
+      "headlineBenefit": "Turn scattered KPIs into a clear weekly CEO brief",
+      "lead": "Add KPIs, blockers, and context — ready in 5 minutes.",
+      "ctaMeta": "Free · No account",
+      "useCasesLabel": "Use cases:",
+      "primaryCta": "Build weekly brief",
+      "secondaryCta": "View playbooks",
+      "secondaryHref": "#pdf-guides",
+      "preview": {
+        "label": "Example",
+        "title": "This week's priorities",
+        "more": "+1 priority in your output",
+        "rows": [
+          {
+            "priority": "P1",
+            "title": "Cash runway",
+            "detail": "Review burn and committed pipeline."
+          },
+          {
+            "priority": "P2",
+            "title": "Pipeline follow-up",
+            "detail": "Re-engage top 5 warm deals."
+          },
+          {
+            "priority": "P3",
+            "title": "Execution focus",
+            "detail": "Remove delivery blockers."
+          }
+        ]
+      }
+    },
+    "pdfStorefront": {
+      "eyebrow": "Optional executive playbooks",
+      "heading": "CEO PDF playbooks",
+      "lead": "Fix unclear ROI, random prompting, and weak ownership—pick Operations for weekly cadence or Strategy for board-ready decisions.",
+      "buyerFaqHeading": "Questions before you buy",
+      "ctaOperating": "Get Operations Playbook — $9.99",
+      "ctaStrategic": "Get Strategy Playbook — $19.99",
+      "cardBullets": {
+        "operating": [
+          "Print-ready — reuse every Monday with your team"
+        ],
+        "strategic": [
+          "Governance gates for Type 1 and Type 2 decisions"
+        ]
+      },
+      "cardKickers": {
+        "operating": "Best for weekly operating cadence",
+        "strategic": "For board and strategy leads"
+      }
+    },
+    "opsCenter": {
+      "title": "Set mode and context",
+      "sampleCta": "Try sample data",
+      "sampleAriaLabel": "Fill the weekly form with sample CEO data"
+    },
+    "nav": {
+      "playbooksCta": "Playbooks",
+      "playbooksAriaLabel": "View PDF playbooks from $9.99"
+    },
+    "opsDepth": {
+      "tip": "Not sure? Start with Fast."
+    },
+    "opsOutput": {
+      "emptyPlaceholder": "Start typing or try sample data — your CEO brief builds here.",
+      "copiedToast": "Brief copied — paste the structured prompt into ChatGPT, Claude, or Gemini.",
+      "emptyCopyToast": "Add context or try sample data first."
+    },
+    "journeySteps": [
+      "Choose mode",
+      "Add context",
+      "Generate prompt",
+      "Reuse templates"
+    ],
+    "community": {
+      "title": "Running operations with AI?",
+      "subtitle": "Go further with Prompt Anatomy."
+    },
+    "footer": {
+      "heading": "Weekly operating cadence for executive teams",
+      "summary": "Free brief on this page. Paid playbooks are in the section above.",
+      "productLink": "Part of Prompt Anatomy · Training & checkout → <a href=\"https://www.promptanatomy.app/?utm_source=ceo&utm_medium=entity_footer&utm_campaign=ecosystem\" target=\"_blank\" rel=\"noopener noreferrer\">promptanatomy.app</a>",
+      "hubContext": "You're in the <strong>Operations</strong> module",
+      "hubHomeLabel": "Prompt Anatomy Hub",
+      "hubHomeAriaLabel": "Return to Prompt Anatomy Hub (opens in new tab)"
+    },
+    "trust": {
+      "privacy": "No account required. Inputs stay in your browser until you copy the brief.",
+      "responsibleAi": "Review every AI response before using it for executive decisions.",
+      "heroStrip": [
+        {
+          "icon": "calendar-check",
+          "label": "Planning rhythm"
+        },
+        {
+          "icon": "target",
+          "label": "Ops reviews"
+        },
+        {
+          "icon": "briefcase",
+          "label": "Board prep"
+        }
+      ],
+      "row": [
+        {
+          "icon": "lock",
+          "label": "Secure Stripe checkout"
+        },
+        {
+          "icon": "shield-check",
+          "label": "14-day refund"
+        },
+        {
+          "icon": "credit-card",
+          "label": "Visa · Mastercard · Apple Pay"
+        },
+        {
+          "icon": "badge-check",
+          "label": "256-bit SSL"
+        }
+      ],
+      "sectionFooter": [
+        {
+          "icon": "map-pin",
+          "label": "Prompt Anatomy · Alameda, CA"
+        },
+        {
+          "icon": "mail",
+          "label": "Support: info@promptanatomy.app"
+        }
+      ]
+    },
+    "opsUpsell": "Want the full weekly cadence in print?",
+    "opsUpsellCta": "See Operations playbook",
+    "opsUpsellHref": "#operating-pdf"
+  },
+  "seo": {
+    "canonicalPath": "/en/",
+    "defaultLocale": "en-US",
+    "xDefaultPath": "/en/",
+    "legacyLocales": [
+      "lt"
+    ],
+    "title": "Turn KPIs into a Weekly CEO Brief | AI Operations Center",
+    "description": "Free AI prompt builder for CEOs and COOs: turn KPIs, runway, and pipeline into a CEO-ready weekly operating brief. Playbooks from $9.99."
+  },
+  "geo": {
+    "siteUrl": "https://www.promptanatomy.ceo",
+    "canonicalPath": "/en/",
+    "crawlers": {
+      "default": "allow",
+      "explicitBots": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ChatGPT-User",
+        "PerplexityBot",
+        "Perplexity-User",
+        "ClaudeBot",
+        "Claude-SearchBot",
+        "Claude-User",
+        "Claude-Web",
+        "anthropic-ai",
+        "Google-Extended",
+        "Googlebot",
+        "Bingbot",
+        "Applebot-Extended",
+        "CCBot",
+        "meta-externalagent"
+      ],
+      "disallowPaths": [
+        "/api/",
+        "/lt/"
+      ]
+    },
+    "llms": {
+      "title": "AI Operations Center",
+      "summary": "Free CEO/COO weekly operating brief builder by Tomas Staniulis (Prompt Anatomy). Optional Operations cadence and board-ready Strategy playbooks from $9.99.",
+      "ecosystem": [
+        {
+          "url": "https://www.promptanatomy.app/",
+          "label": "Prompt Anatomy",
+          "description": "Product hub for training and modules"
+        }
+      ],
+      "keyPages": [
+        {
+          "url": "/en/",
+          "label": "Main tool",
+          "description": "Weekly operating brief builder; free tool plus CEO AI Operations and Strategy playbooks"
+        }
+      ],
+      "optionalPages": [
+        {
+          "url": "/privacy/",
+          "label": "Privacy policy",
+          "description": "Local browser storage; inputs are not uploaded to a server"
+        },
+        {
+          "url": "/terms/",
+          "label": "Terms",
+          "description": "License and paid PDF terms"
+        }
+      ],
+      "related": [
+        {
+          "url": "https://www.promptanatomy.app/",
+          "label": "Prompt Anatomy hub",
+          "description": "Sister site for the full Prompt Anatomy system"
+        }
+      ]
+    },
+    "entity": {
+      "organizationId": "https://www.promptanatomy.app/playbooks/executives/#organization",
+      "logo": "https://www.promptanatomy.app/playbooks/executives/favicon.svg",
+      "founderId": "https://www.promptanatomy.app/playbooks/executives/#founder",
+      "founder": {
+        "name": "Tomas Staniulis",
+        "jobTitle": "Founder",
+        "sameAs": [
+          "https://www.linkedin.com/in/staniulis/",
+          "https://x.com/TStaniulis_NFT"
+        ]
+      },
+      "sameAs": [
+        "https://www.promptanatomy.app/",
+        "https://twitter.com/promptanatomy",
+        "https://t.me/prompt_anatomy"
+      ]
+    },
+    "sitemap": {
+      "include": [
+        "/en/",
+        "/privacy/",
+        "/terms/"
+      ],
+      "exclude": [
+        "/lt/",
+        "/api/"
+      ]
+    }
+  },
+  "rules": [
+    "Prioritize cash flow, runway, and action clarity over AI novelty.",
+    "Every prompt should produce decisions, risks, and next actions a CEO or COO can review.",
+    "Use numbers where available, but do not pretend uncertain inputs are precise.",
+    "The executive remains responsible for reviewing AI output before acting."
+  ],
+  "pdfGuides": {
+    "operating": {
+      "label": "CEO AI Operations Playbook",
+      "role": "cadence_playbook",
+      "pages": 21,
+      "version": "2.1",
+      "coverImage": "/playbooks/executives/assets/pdf-covers/operating.png",
+      "buyerPromise": "Run a practical CEO/COO AI operating cadence in one week: daily priorities, weekly decisions, owner/deadline discipline, fact-based reflection, and CEO quick picks for 2-minute decisions.",
+      "solvesProblems": [
+        "random_prompting",
+        "no_repeatable_workflows",
+        "low_quality_outputs",
+        "fragmented_knowledge",
+        "unclear_roi",
+        "tool_overload",
+        "weak_ownership"
+      ],
+      "chapters": [
+        {
+          "title": "How to use this playbook",
+          "painIds": [
+            "fragmented_knowledge",
+            "no_repeatable_workflows"
+          ],
+          "action": "upgrade",
+          "notes": "V2: First 7 days path."
+        },
+        {
+          "title": "CEO AI operating loop",
+          "painIds": [
+            "no_repeatable_workflows"
+          ],
+          "action": "add",
+          "notes": "V2: inputs → prompt → review → decide → act."
+        },
+        {
+          "title": "Daily CEO ritual (10 min)",
+          "painIds": [
+            "random_prompting",
+            "no_repeatable_workflows"
+          ],
+          "action": "upgrade",
+          "notes": "V2: good vs bad input."
+        },
+        {
+          "title": "Daily prompts — Fast and Deep",
+          "painIds": [
+            "low_quality_outputs",
+            "random_prompting"
+          ],
+          "action": "rewrite",
+          "notes": "V2: full prompts with quality gate."
+        },
+        {
+          "title": "Daily sample output",
+          "painIds": [
+            "low_quality_outputs"
+          ],
+          "action": "add",
+          "notes": "V2: completed example."
+        },
+        {
+          "title": "Weekly CEO ritual (20 min)",
+          "painIds": [
+            "no_repeatable_workflows",
+            "random_prompting"
+          ],
+          "action": "upgrade",
+          "notes": "V2: meeting decisions."
+        },
+        {
+          "title": "Weekly prompts — Fast and Deep",
+          "painIds": [
+            "low_quality_outputs",
+            "no_repeatable_workflows"
+          ],
+          "action": "rewrite",
+          "notes": "V2: owner/deadline table."
+        },
+        {
+          "title": "Weekly operating meeting agenda",
+          "painIds": [
+            "no_repeatable_workflows",
+            "weak_ownership"
+          ],
+          "action": "add",
+          "notes": "V2: 20-min flow."
+        },
+        {
+          "title": "Executive workflow map",
+          "painIds": [
+            "no_repeatable_workflows",
+            "fragmented_knowledge"
+          ],
+          "action": "upgrade",
+          "notes": "V2: owner/deadline discipline."
+        },
+        {
+          "title": "CEO reflection (weekly)",
+          "painIds": [
+            "weak_ownership",
+            "unclear_roi"
+          ],
+          "action": "upgrade",
+          "notes": "V2: facts vs interpretation."
+        },
+        {
+          "title": "Decision log template",
+          "painIds": [
+            "weak_ownership"
+          ],
+          "action": "add",
+          "notes": "V2: follow-through."
+        },
+        {
+          "title": "Economic discipline (top 5 rules)",
+          "painIds": [
+            "unclear_roi"
+          ],
+          "action": "upgrade",
+          "notes": "V2: runway/cost/pipeline triggers."
+        },
+        {
+          "title": "Troubleshooting weak AI output",
+          "painIds": [
+            "tool_overload",
+            "low_quality_outputs"
+          ],
+          "action": "upgrade",
+          "notes": "V2: examples + depth cheat sheet."
+        },
+        {
+          "title": "Techniques that work for CEOs",
+          "painIds": [
+            "low_quality_outputs"
+          ],
+          "action": "keep",
+          "notes": ""
+        },
+        {
+          "title": "Common mistakes",
+          "painIds": [
+            "low_quality_outputs"
+          ],
+          "action": "add",
+          "notes": "V2: refund-risk reduction."
+        },
+        {
+          "title": "Activation checklist",
+          "painIds": [
+            "fragmented_knowledge"
+          ],
+          "action": "upgrade",
+          "notes": "V2: replaces upsell-heavy next steps."
+        },
+        {
+          "title": "License and contact",
+          "painIds": [
+            "weak_ownership"
+          ],
+          "action": "upgrade",
+          "notes": "V2.1: full address block."
+        },
+        {
+          "title": "CEO quick picks",
+          "painIds": [
+            "random_prompting",
+            "no_repeatable_workflows"
+          ],
+          "action": "add",
+          "notes": "V2.1: 5 micro-prompts for 2-min decisions."
+        }
+      ]
+    },
+    "strategic": {
+      "label": "CEO AI Strategy Playbook",
+      "labelLegacy": "CEO Executive Strategic AI Playbook",
+      "role": "flagship_playbook",
+      "pages": 43,
+      "version": "2.1",
+      "coverImage": "/playbooks/executives/assets/pdf-covers/strategic.png",
+      "buyerPromise": "Turn AI from random prompting into a board-ready executive decision system: strategy prompts, finance checks, risk review, ownership gates, 30/90-day implementation, and strategic shortcuts for 2-minute decisions.",
+      "solvesProblems": [
+        "poor_decision_support",
+        "unclear_roi",
+        "weak_ownership",
+        "low_quality_outputs",
+        "random_prompting",
+        "fragmented_knowledge",
+        "tool_overload"
+      ],
+      "chapters": [
+        {
+          "title": "Executive summary",
+          "painIds": [
+            "poor_decision_support",
+            "unclear_roi"
+          ],
+          "action": "upgrade",
+          "notes": "V2: asset-specific deliverables."
+        },
+        {
+          "title": "First 7 days with this PDF",
+          "painIds": [
+            "no_repeatable_workflows"
+          ],
+          "action": "add",
+          "notes": "V2: activation path."
+        },
+        {
+          "title": "AI maturity diagnosis",
+          "painIds": [
+            "unclear_roi",
+            "weak_ownership"
+          ],
+          "action": "upgrade",
+          "notes": "V2: score bands."
+        },
+        {
+          "title": "Strategic workflow map",
+          "painIds": [
+            "no_repeatable_workflows",
+            "poor_decision_support"
+          ],
+          "action": "upgrade",
+          "notes": "V2: board/ops/strategic flows."
+        },
+        {
+          "title": "Run AI like operations",
+          "painIds": [
+            "tool_overload"
+          ],
+          "action": "keep",
+          "notes": "Type 1/2 framing."
+        },
+        {
+          "title": "Prompt Anatomy 6-block methodology",
+          "painIds": [
+            "low_quality_outputs"
+          ],
+          "action": "compress",
+          "notes": "V2: shorter."
+        },
+        {
+          "title": "Structured prompt anatomy",
+          "painIds": [
+            "low_quality_outputs"
+          ],
+          "action": "compress",
+          "notes": ""
+        },
+        {
+          "title": "Strategic mode field guide",
+          "painIds": [
+            "poor_decision_support"
+          ],
+          "action": "upgrade",
+          "notes": "Required vs optional inputs."
+        },
+        {
+          "title": "Strategic questions bank",
+          "painIds": [
+            "poor_decision_support"
+          ],
+          "action": "rewrite",
+          "notes": "V2: categorized bank."
+        },
+        {
+          "title": "Master prompt — Fast",
+          "painIds": [
+            "poor_decision_support"
+          ],
+          "action": "improve",
+          "notes": "V2: quality gate."
+        },
+        {
+          "title": "Master prompt — Deep",
+          "painIds": [
+            "poor_decision_support"
+          ],
+          "action": "rewrite",
+          "notes": "V2: full prompt."
+        },
+        {
+          "title": "Master prompt — Board",
+          "painIds": [
+            "poor_decision_support"
+          ],
+          "action": "rewrite",
+          "notes": "V2: CFO review gate."
+        },
+        {
+          "title": "Board workflow and checklist",
+          "painIds": [
+            "poor_decision_support"
+          ],
+          "action": "upgrade",
+          "notes": ""
+        },
+        {
+          "title": "Board memo example (completed)",
+          "painIds": [
+            "poor_decision_support"
+          ],
+          "action": "add",
+          "notes": "V2: high perceived value."
+        },
+        {
+          "title": "Unit economics",
+          "painIds": [
+            "unclear_roi"
+          ],
+          "action": "upgrade",
+          "notes": ""
+        },
+        {
+          "title": "ROI scorecard (executive)",
+          "painIds": [
+            "unclear_roi"
+          ],
+          "action": "upgrade",
+          "notes": "V2: completed sample."
+        },
+        {
+          "title": "Growth levers matrix",
+          "painIds": [
+            "unclear_roi"
+          ],
+          "action": "upgrade",
+          "notes": "V2: impact/confidence scoring."
+        },
+        {
+          "title": "Cash runway",
+          "painIds": [
+            "unclear_roi"
+          ],
+          "action": "upgrade",
+          "notes": ""
+        },
+        {
+          "title": "Cash scenarios (completed example)",
+          "painIds": [
+            "unclear_roi"
+          ],
+          "action": "upgrade",
+          "notes": ""
+        },
+        {
+          "title": "Pricing strategy",
+          "painIds": [
+            "unclear_roi"
+          ],
+          "action": "upgrade",
+          "notes": ""
+        },
+        {
+          "title": "Risk management matrix",
+          "painIds": [
+            "poor_decision_support"
+          ],
+          "action": "upgrade",
+          "notes": "P×I + owners."
+        },
+        {
+          "title": "Decision architecture",
+          "painIds": [
+            "poor_decision_support"
+          ],
+          "action": "upgrade",
+          "notes": "Automate/Assist/Avoid."
+        },
+        {
+          "title": "Governance-lite ownership",
+          "painIds": [
+            "weak_ownership"
+          ],
+          "action": "upgrade",
+          "notes": "Approval gates."
+        },
+        {
+          "title": "AI delegation matrix",
+          "painIds": [
+            "weak_ownership"
+          ],
+          "action": "add",
+          "notes": "V2: CEO/COO/CFO/leads."
+        },
+        {
+          "title": "30-day executive action plan",
+          "painIds": [
+            "no_repeatable_workflows"
+          ],
+          "action": "upgrade",
+          "notes": "Weekly deliverables."
+        },
+        {
+          "title": "90-day implementation (phases 1–3)",
+          "painIds": [
+            "no_repeatable_workflows"
+          ],
+          "action": "rewrite",
+          "notes": "V2: gates + metrics."
+        },
+        {
+          "title": "Function prompts — CEO",
+          "painIds": [
+            "poor_decision_support"
+          ],
+          "action": "add",
+          "notes": "V2: function library."
+        },
+        {
+          "title": "Function prompts — COO",
+          "painIds": [
+            "no_repeatable_workflows"
+          ],
+          "action": "add",
+          "notes": ""
+        },
+        {
+          "title": "Function prompts — CFO",
+          "painIds": [
+            "unclear_roi"
+          ],
+          "action": "add",
+          "notes": ""
+        },
+        {
+          "title": "Function prompts — team leads",
+          "painIds": [
+            "weak_ownership"
+          ],
+          "action": "add",
+          "notes": ""
+        },
+        {
+          "title": "AI Operations Center three modes",
+          "painIds": [
+            "tool_overload"
+          ],
+          "action": "keep",
+          "notes": "Bridge to Operations Playbook."
+        },
+        {
+          "title": "Printable worksheets",
+          "painIds": [
+            "fragmented_knowledge"
+          ],
+          "action": "upgrade",
+          "notes": "Filled samples."
+        },
+        {
+          "title": "Executive decision review template",
+          "painIds": [
+            "poor_decision_support"
+          ],
+          "action": "add",
+          "notes": "V2."
+        },
+        {
+          "title": "Common mistakes",
+          "painIds": [
+            "low_quality_outputs"
+          ],
+          "action": "add",
+          "notes": "V2."
+        },
+        {
+          "title": "Activation checklist",
+          "painIds": [
+            "fragmented_knowledge"
+          ],
+          "action": "add",
+          "notes": ""
+        },
+        {
+          "title": "License and contact",
+          "painIds": [
+            "weak_ownership"
+          ],
+          "action": "upgrade",
+          "notes": "V2.1: full address block."
+        },
+        {
+          "title": "Strategic shortcuts",
+          "painIds": [
+            "random_prompting",
+            "poor_decision_support"
+          ],
+          "action": "add",
+          "notes": "V2.1: 6 micro-prompts for 2-min strategic decisions."
+        }
+      ]
+    }
+  },
+  "productBlueprint": {
+    "flagship": {
+      "productId": "strategic",
+      "intent": "Paid executive strategic playbook—board-ready decision system, not software OS.",
+      "sections": [
+        {
+          "id": "cover_promise",
+          "status": "keep",
+          "phase": "v2"
+        },
+        {
+          "id": "executive_summary",
+          "status": "upgrade",
+          "phase": "v2"
+        },
+        {
+          "id": "first_7_days",
+          "status": "add",
+          "phase": "v2"
+        },
+        {
+          "id": "diagnosis_maturity",
+          "status": "upgrade",
+          "phase": "v2"
+        },
+        {
+          "id": "workflow_map",
+          "status": "upgrade",
+          "phase": "v2"
+        },
+        {
+          "id": "board_memo_example",
+          "status": "add",
+          "phase": "v2"
+        },
+        {
+          "id": "ownership_model",
+          "status": "upgrade",
+          "phase": "v2"
+        },
+        {
+          "id": "delegation_matrix",
+          "status": "add",
+          "phase": "v2"
+        },
+        {
+          "id": "implementation_roadmap",
+          "status": "rewrite",
+          "phase": "v2"
+        },
+        {
+          "id": "roi_logic",
+          "status": "upgrade",
+          "phase": "v2"
+        },
+        {
+          "id": "function_prompt_library",
+          "status": "add",
+          "phase": "v2"
+        },
+        {
+          "id": "templates_checklists",
+          "status": "upgrade",
+          "phase": "v2"
+        },
+        {
+          "id": "risks",
+          "status": "upgrade",
+          "phase": "v2"
+        }
+      ]
+    },
+    "operating": {
+      "productId": "operating",
+      "intent": "Weekly CEO/COO operating cadence with tools—not a prompt teaser.",
+      "sections": [
+        {
+          "id": "operating_loop",
+          "status": "add",
+          "phase": "v2"
+        },
+        {
+          "id": "cadence_rituals",
+          "status": "upgrade",
+          "phase": "v2"
+        },
+        {
+          "id": "prompts_fast_deep",
+          "status": "rewrite",
+          "phase": "v2"
+        },
+        {
+          "id": "daily_sample_output",
+          "status": "add",
+          "phase": "v2"
+        },
+        {
+          "id": "meeting_agenda",
+          "status": "add",
+          "phase": "v2"
+        },
+        {
+          "id": "decision_log",
+          "status": "add",
+          "phase": "v2"
+        },
+        {
+          "id": "workflow_map",
+          "status": "upgrade",
+          "phase": "v2"
+        },
+        {
+          "id": "economic_discipline",
+          "status": "upgrade",
+          "phase": "v2"
+        }
+      ]
+    },
+    "deferredModules": [
+      {
+        "id": "ai_roi_scorecard",
+        "title": "AI ROI Scorecard",
+        "rationale": "Standalone deep dive after flagship scorecard page proves value."
+      },
+      {
+        "id": "governance_lite",
+        "title": "AI Governance Lite for Leadership Teams",
+        "rationale": "Expand ownership model when buyers ask for team rollout."
+      },
+      {
+        "id": "board_briefing_kit",
+        "title": "Board AI Briefing Kit",
+        "rationale": "Extract board workflow into focused kit."
+      },
+      {
+        "id": "executive_stack_standard",
+        "title": "Executive AI Stack Standard",
+        "rationale": "Tool stack standardization; after cadence playbook adoption."
+      }
+    ]
+  },
+  "commerce": {
+    "allowPlaceholderCheckout": false,
+    "stripePaymentLinks": {
+      "operating": "/#pricing",
+      "strategic": "/#pricing"
+    },
+    "pricing": {
+      "operating": {
+        "now": "$9.99",
+        "was": "$19.99",
+        "pages": 21
+      },
+      "strategic": {
+        "now": "$19.99",
+        "was": "$39.99",
+        "pages": 43
+      }
+    },
+    "compareStrip": {
+      "pdLabel": "Typical executive coach session",
+      "pdValue": "often $500+",
+      "vsLabel": "vs",
+      "operatingLabel": "Operations Playbook",
+      "strategicLabel": "Strategy Playbook",
+      "caption": "Re-readable. Yours to print. Built for weekly CEO operating cadence.",
+      "sourceNote": "Estimate; replace with cited figure when available."
+    },
+    "deliveryPromise": "After checkout: Stripe receipt plus a separate download email. The success page also shows a one-click download when fulfillment is ready. Link valid 7 days — ask us to resend anytime.",
+    "testimonialsNote": "Quotes paraphrased from pilot feedback. Names withheld at request.",
+    "testimonials": [
+      {
+        "quote": "The daily/weekly prompt structure is what I keep using Monday mornings.",
+        "cite": "Pilot CEO",
+        "meta": "B2B SaaS · US"
+      },
+      {
+        "quote": "Master Board mode gave me a one-page draft I could actually edit before the meeting.",
+        "cite": "Pilot COO",
+        "meta": "Services · US"
+      }
+    ]
+  },
+  "buyerFaq": [
+    {
+      "id": "buyer-faq-license",
+      "q": "Can my leadership team use the playbook?",
+      "a": "Executive License covers your organization for internal use by you and your leadership team (COO, CFO, department heads). Print for internal meetings; share short excerpts with board or advisors. Do not email the full PDF, post on intranet, or redistribute publicly."
+    },
+    {
+      "id": "buyer-faq-refund",
+      "q": "What if I am not satisfied?",
+      "a": "Reply to your Stripe receipt within 14 days for a no-questions-asked refund. We approve through Stripe and revoke the download link."
+    },
+    {
+      "id": "buyer-faq-lost-email",
+      "q": "How do I get my download if I lose the email?",
+      "a": "After checkout you get a Stripe receipt plus a separate download email (link valid 7 days). Email info@promptanatomy.app from the address you used to buy and we resend anytime."
+    }
+  ],
+  "legal": {
+    "operatorLine": "© 2026 Tomas Staniulis. Training material. All rights reserved.",
+    "supportEmail": "info@promptanatomy.app",
+    "refundWindowDays": 14,
+    "responsibleAiDisclaimer": "This tool generates prompts and training material. Review AI outputs before using them for executive decisions.",
+    "address": {
+      "name": "Prompt Anatomy",
+      "street1": "1311 Park St",
+      "street2": "Unit #654",
+      "locality": "Alameda",
+      "region": "CA",
+      "postalCode": "94501",
+      "country": "US",
+      "countryName": "United States"
+    }
+  }
+}
