@@ -59,7 +59,7 @@
 | Promptanatomy 2.0 playbooks | [pa2-playbooks-content-plan.md](pa2-playbooks-content-plan.md) | Hub `/playbooks` SOT, R1–R3, cycle 4. |
 | GEO citation scorecard | [templates/geo-citation-scorecard.md](templates/geo-citation-scorecard.md) | Monthly AI citation prompts; snapshots → archive. |
 | LT social pack (FB / LinkedIn) | [templates/lt-geo-social-pack.md](templates/lt-geo-social-pack.md) | 10 trumpų LT žinučių su nuorodomis į `.app` `/lt`. |
-| Ekosistemos kanonas | [ecosystem-canon.md](ecosystem-canon.md) | 9 domenų pipeline, LP kortelės. |
+| Ekosistemos kanonas | [ecosystem-canon.md](ecosystem-canon.md) | Hub `/playbooks` + remaining spokes `.pro` / `.blog` / `.site`; LP kortelės. |
 | Ekosistemos valdymas | [ecosystem-governance.md](ecosystem-governance.md) | Hub-and-spoke taisyklės, KPI. |
 | Sibling memo (footer) | [sibling_memo.md](sibling_memo.md) | QW1b handoff spoke repo. |
 | Brand manual (spokes) | [design/brand-manual.md](design/brand-manual.md) | Bendras identitetas spoke’ams: vardai, wordmark, navy `#0b1320`, gold `#cfa73a`, CTA gradientas, tipas, footer. Header lockup kairėje; paspaudimas grąžina į tą patį spoke. |

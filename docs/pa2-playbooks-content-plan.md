@@ -56,7 +56,7 @@ Bendri vartai: 0 pirkimo teksto ($, PDF kortelės, Stripe checkout, refund, lice
 - Liko R2/R3: executives LT puslapyje `commerce.js` rašo EN copy iš `sot.json`; og:image (.ceo) vis dar rodo PDF viršelius; ekosistemos diagrama (library) rodo spoke domenus; Alameda adresai.
 - [x] Tomo peržiūra #1 (2026-12-19: OK; FAQ JSON-LD pataisa #126, hub DUK 5 + teisinis tekstas #127).
 - [x] **Stripe (2026-12-19, CLI live):** all-time patikra .space/.ceo/.help (4 apmokėjimai, ~$40, paskutinis 2026-09-05) → 8 Payment Links išjungti, 8 produktai/kainos archyvuoti, 3 spoke webhook'ai `disabled`, 1 open session expired. Hub (€39/99/149/199, `.app` webhook) ir `.online` nepaliesti.
-- [x] 301 banga 5 (.cloud, .info) ir banga 3 (.space, .help, .ceo) — spoke Vercel projektuose, pilnas redirect įskaitant `/api/*` (Stripe istorijoje tik testiniai pirkimai). LT privatumas → `/lt/privacy`; apex → www 308; spoke `api/` ir GitHub Pages deploy workflow pašalinti, slaptieji env ištrinti. Patikra: `npm run check:spokes`.
+- [x] 301 banga 5 (.cloud, .info) ir banga 3 (.space, .help, .ceo) — spoke Vercel projektuose, pilnas redirect įskaitant `/api/*` (Stripe istorijoje tik testiniai pirkimai). LT privatumas → hub `/privacy` (spoke 301; hub `/lt/privacy` ir `/lt/terms` 308 į `/privacy` ir `/terms`); apex → www 308; spoke `api/` ir GitHub Pages deploy workflow pašalinti, slaptieji env ištrinti. Patikra: `npm run check:spokes`.
 - [x] Hub kanono PR `pa2/canon-playbooks` (2026-12-19): ekosistemos kortelės, Hero/Navbar/Footer „Cloud“, `geo-manifest.js` ir `llms*.txt` → `/playbooks`; CI draudžia spoke domenus `llms*.txt`; `sync-playbooks.mjs` reikalauja `--force`; inzinerija v1.6.9 (`e987281`).
 
 ### R2 — redakcija (po vieną, pagal srautą)

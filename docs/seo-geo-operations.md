@@ -84,6 +84,9 @@ curl -s  https://www.promptanatomy.app/lt | grep -o '<title>[^<]*</title>'   # L
 curl -s  https://www.promptanatomy.app/lt | grep -c 'Turn random AI chats'   # 0
 curl -sI https://www.promptanatomy.app/lt | grep -i '^link:'                 # describedby llms.txt
 curl -s  https://www.promptanatomy.app/sitemap.xml | grep -c '<loc>'         # 4
+curl -sI https://www.promptanatomy.app/lt/privacy     # 308; Location /privacy (relative or absolute)
+curl -sI https://www.promptanatomy.app/lt/terms       # 308; Location /terms
+curl -sI https://promptanatomy.app/lt/privacy         # 307 → https://www.promptanatomy.app/lt/privacy
 # ADR-0003 static first-byte body (2026-10-14): raw HTML carries H1 + six blocks without JS
 curl -s  https://www.promptanatomy.app/   | grep -o '<h1>[^<]*</h1>'          # Stop talking. Start building.
 curl -s  https://www.promptanatomy.app/lt | grep -o '<h1>[^<]*</h1>'          # Nustok kalbėti. Pradėk kurti.
