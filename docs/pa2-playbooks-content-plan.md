@@ -54,7 +54,7 @@ Bendri vartai: 0 pirkimo teksto ($, PDF kortelės, Stripe checkout, refund, lice
 - [x] Visi: navigacijoje nuoroda atgal į `/playbooks/` (LT → `/playbooks/lt/`).
 - [x] JSON-LD: `Product`/`Offer` mazgai ir pirkimo FAQ klausimai išimti; vietoj PDF parduotuvės — `#team-cta` blokas („See plans“ → `/#pricing`, LT → `/lt#pricing`); bendras `pb-shared.css`.
 - Liko R2/R3: executives LT puslapyje `commerce.js` rašo EN copy iš `sot.json`; og:image (.ceo) vis dar rodo PDF viršelius; ekosistemos diagrama (library) rodo spoke domenus; Alameda adresai.
-- [ ] Tomo peržiūra #1.
+- [x] Tomo peržiūra #1 (2026-12-19: OK; FAQ JSON-LD pataisa #126, hub DUK 5 + teisinis tekstas #127).
 - [x] **Stripe (2026-12-19, CLI live):** all-time patikra .space/.ceo/.help (4 apmokėjimai, ~$40, paskutinis 2026-09-05) → 8 Payment Links išjungti, 8 produktai/kainos archyvuoti, 3 spoke webhook'ai `disabled`, 1 open session expired. Hub (€39/99/149/199, `.app` webhook) ir `.online` nepaliesti.
 - [x] 301 banga 5 (.cloud, .info) ir banga 3 (.space, .help, .ceo) — spoke Vercel projektuose, pilnas redirect įskaitant `/api/*` (Stripe istorijoje tik testiniai pirkimai). LT privatumas → `/lt/privacy`; apex → www 308; spoke `api/` ir GitHub Pages deploy workflow pašalinti, slaptieji env ištrinti. Patikra: `npm run check:spokes`.
 - [x] Hub kanono PR `pa2/canon-playbooks` (2026-12-19): ekosistemos kortelės, Hero/Navbar/Footer „Cloud“, `geo-manifest.js` ir `llms*.txt` → `/playbooks`; CI draudžia spoke domenus `llms*.txt`; `sync-playbooks.mjs` reikalauja `--force`; inzinerija v1.6.9 (`e987281`).
@@ -67,6 +67,8 @@ Bendri kriterijai kiekvienam:
 - Tonas pagal [language-guidelines-en-lt.md](language-guidelines-en-lt.md).
 
 - [ ] **daily** (`.cloud`, 912 PV / 90 d.) → Tomo peržiūra #2.
+  - [x] Redakcija (2026-12-19): schemos 5 žingsniai pažymėti META/INPUT/OUTPUT/REASONING/QUALITY + ADVANCED pastaba; „Prompt Anatomy“ / „Promptų Anatomija“; CTA tame pačiame skirtuke į `/` ir `/#pricing` (LT `/lt`), be `utm_source=cloud`; „Executives playbook“ / „Vadovų playbook’as“ → `/playbooks/executives/`; Alameda pašalinta (taip pat `tools*.html`); JSON-LD be atskiro Organization/WebSite — `publisher`/`isPartOf` → hub `#organization`/`#website`; LT og/twitter tekstai LT.
+  - Liko: santraukos PDF (`assets/*.pdf`) nuorodos į `promptanatomy.cloud` (veikia per 301) → perkurti PDF.
 - [ ] **library** (`.info`, 377 PV) → #3.
 - [ ] **people** (`.help`) — EN redakcija → #4; **R2b:** LT vertimas `/playbooks/people/lt/` + 3 HR puslapiai, LT indekso kortelė → LT.
 - [ ] **executives** (`.ceo`) — LT iš legacy noindex į pilną LT → #5.
