@@ -4,9 +4,9 @@
  * so the copied files are committed. Paths mirror the spoke (spoke /en/ -> /playbooks/<role>/en/),
  * so domain 301s can be path-to-path.
  *
- *   node scripts/sync-playbooks.mjs marketing executives
- *   node scripts/sync-playbooks.mjs all
- *   PLAYBOOKS_SRC_PEOPLE=D:/personalas node scripts/sync-playbooks.mjs people
+ *   node scripts/sync-playbooks.mjs --force marketing executives
+ *   node scripts/sync-playbooks.mjs --force all
+ *   PLAYBOOKS_SRC_PEOPLE=D:/personalas node scripts/sync-playbooks.mjs --force people
  *
  * Transforms (text files only): spoke origins -> hub /playbooks/<role>/, root-absolute spoke paths
  * -> /playbooks/<role>/..., Stripe Payment Links -> hub pricing, spoke legal -> hub /privacy /terms,
@@ -287,9 +287,17 @@ function syncRole(role) {
 }
 
 const args = process.argv.slice(2)
-const roles = args.includes('all') ? Object.keys(SPOKES) : args
+const force = args.includes('--force')
+const roles = (args.includes('all') ? Object.keys(SPOKES) : args).filter((a) => a !== '--force')
 if (roles.length === 0) {
-  console.error(`usage: node scripts/sync-playbooks.mjs <role...|all>  (roles: ${Object.keys(SPOKES).join(', ')})`)
+  console.error(`usage: node scripts/sync-playbooks.mjs --force <role...|all>  (roles: ${Object.keys(SPOKES).join(', ')})`)
+  process.exit(1)
+}
+if (!force) {
+  console.error(
+    'sync-playbooks: the hub copy is the source of truth since R1 and a sync overwrites its edits. ' +
+      'Pass --force only to import into a scratch checkout (see docs/pa2-playbooks-content-plan.md).',
+  )
   process.exit(1)
 }
 roles.forEach(syncRole)

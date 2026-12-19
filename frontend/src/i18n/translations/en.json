@@ -91,35 +91,35 @@
     "items": [
       {
         "title": "Enter",
-        "url": "https://promptanatomy.cloud/",
+        "url": "https://www.promptanatomy.app/playbooks/daily/",
         "outcome": "Start using AI with clarity.",
         "tags": "Lesson · onboarding",
         "cta": "Start"
       },
       {
         "title": "Use",
-        "url": "https://www.promptanatomy.info/en/",
+        "url": "https://www.promptanatomy.app/playbooks/library/en/",
         "outcome": "Prompts for daily work.",
         "tags": "Prompt library · workflow",
         "cta": "Use"
       },
       {
         "title": "Create",
-        "url": "https://www.promptanatomy.space/en/",
+        "url": "https://www.promptanatomy.app/playbooks/marketing/en/",
         "outcome": "Marketing content with AI.",
         "tags": "Plans · campaigns",
         "cta": "Create"
       },
       {
         "title": "Hire",
-        "url": "https://promptanatomy.help/",
+        "url": "https://www.promptanatomy.app/playbooks/people/en/",
         "outcome": "HR tasks, faster.",
         "tags": "Job posts · hiring",
         "cta": "Hire"
       },
       {
         "title": "Manage",
-        "url": "https://www.promptanatomy.ceo/",
+        "url": "https://www.promptanatomy.app/playbooks/executives/en/",
         "outcome": "Decisions and operations.",
         "tags": "Priorities · meetings",
         "cta": "Manage"

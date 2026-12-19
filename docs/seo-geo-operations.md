@@ -10,7 +10,7 @@
 
 **Neįtraukti sąmoningai:**
 
-- Spoke domenai (`promptanatomy.info`, `.help`, `.cloud` ir kt.) — kiekvienas turi savo canonical ir savo sitemap
+- Spoke domenai (`.pro`, `.blog`, `.site`) — kiekvienas turi savo canonical ir savo sitemap. `.cloud`, `.info`, `.space`, `.help`, `.ceo` nuo 2026-12-19 daro 301 į hub `/playbooks/*` — jų GSC property lieka tik redirect stebėsenai
 - Hash sekcijos (`#pricing`, `#ekosistema`, `#faq`)
 - `/anatomy/` — `User-agent: *` `Disallow` [robots.txt](../frontend/public/robots.txt); share preview crawlers (`facebookexternalhit`, `Facebot`, `Twitterbot`, `LinkedInBot`, `WhatsApp`) have their own `Allow: /anatomy/` groups so Facebook Debugger is not 403. HTML stays `noindex`. Not in sitemap.
 - `/success`, `/cancel` — noindex, ne sitemap
@@ -43,7 +43,8 @@
 | Domenas | Veiksmas |
 |---------|----------|
 | `promptanatomy.site` | Atskiras property; submit `https://promptanatomy.site/sitemap.xml` ([DITreneris/site](https://github.com/DITreneris/site)) |
-| Kiekvienas spoke (`.info`, `.space`, `.help`, `.ceo`, `.cloud`, `.pro`, `.blog`, `.lol`) | Savo property + sitemap kai deploy paruoštas |
+| Gyvi spoke (`.pro`, `.blog`, `.lol`) | Savo property + sitemap kai deploy paruoštas |
+| 301 spoke (`.info`, `.space`, `.help`, `.ceo`, `.cloud`) | `sc-domain:` property lieka; sitemap neteikiamas; stebėti redirect / 404 2 sav. po 301 |
 
 ---
 
@@ -111,7 +112,7 @@ Po ADR-0003 Production: GSC → URL Inspection `/` ir `/lt` → „Test live URL
 | [index.html](../frontend/index.html) | First-byte Organization (+ `sameAs`) / Person / Article / WebSite |
 | [SeoHead.jsx](../frontend/src/components/SeoHead.jsx) | Home JSON-LD `ItemList`; home `dateModified` ← `LAST_UPDATED` |
 | [generate-geo-static.mjs](../frontend/scripts/generate-geo-static.mjs) | `llms.txt` (Answer.AI shape), `llms-full.txt`, sitemap `lastmod` |
-| CI [.github/workflows/ci.yml](../.github/workflows/ci.yml) | GEO smoke: bots, `.site`/`.help`, llms blockquote + markdown links |
+| CI [.github/workflows/ci.yml](../.github/workflows/ci.yml) | GEO smoke: bots, `.site`, `/playbooks` nuorodos (be 301 spoke domenų), llms blockquote + markdown links |
 
 Keičiant spoke URL — atnaujinti `geo-manifest.js`, tada `npm run build`.
 
@@ -160,6 +161,6 @@ Each spoke / discovery domain should eventually have its own:
 | `sitemap.xml` | Own indexable URLs only |
 | GSC property | Separate from hub |
 
-**Priority order:** `.site` → `.blog` → remaining spokes (`.cloud`, `.info`, `.space`, `.help`, `.ceo`, `.pro`, `.lol`).
+**Priority order:** `.site` → `.blog` → remaining live spokes (`.pro`, `.lol`). `.cloud`, `.info`, `.space`, `.help`, `.ceo` 301 to hub `/playbooks` (2026-12-19) — no sitemap.
 
 Hub sitemap must **not** list spoke URLs. See [ecosystem-governance.md](ecosystem-governance.md).

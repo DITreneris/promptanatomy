@@ -12,7 +12,7 @@
 
 export const SITE_URL = 'https://www.promptanatomy.app'
 
-export const LAST_UPDATED = '2026-10-15'
+export const LAST_UPDATED = '2026-12-19'
 
 /** Marketing / discovery site — full 9-domain map, quiz, Anatomizer (not a spoke). */
 export const ECOSYSTEM_DISCOVERY_SITE = 'https://promptanatomy.site'
@@ -58,29 +58,29 @@ export const ECOSYSTEM_HUB = {
 
 export const ECOSYSTEM_SPOKES = [
   {
-    name: 'PromptAnatomy Cloud (.cloud)',
-    urls: { en: 'https://promptanatomy.cloud/', lt: 'https://promptanatomy.cloud/' },
-    role: 'Spoke — Enter: onboarding and first lesson, routing to hub',
+    name: 'First lesson playbook',
+    urls: { en: `${SITE_URL}/playbooks/daily/`, lt: `${SITE_URL}/playbooks/daily/lt/` },
+    role: 'Playbook on the hub (formerly .cloud) — Enter: onboarding and first lesson',
   },
   {
-    name: 'Prompt library (.info)',
-    urls: { en: 'https://www.promptanatomy.info/en/', lt: 'https://www.promptanatomy.info/lt/' },
-    role: 'Spoke — Use: prompt library and daily automation workflows',
+    name: 'Prompt library playbook',
+    urls: { en: `${SITE_URL}/playbooks/library/en/`, lt: `${SITE_URL}/playbooks/library/lt/` },
+    role: 'Playbook on the hub (formerly .info) — Use: prompt library and daily automation workflows',
   },
   {
-    name: 'Content system (.space)',
-    urls: { en: 'https://www.promptanatomy.space/en/', lt: 'https://www.promptanatomy.space/' },
-    role: 'Spoke — Create: marketing content prompts and templates',
+    name: 'Marketing playbook',
+    urls: { en: `${SITE_URL}/playbooks/marketing/en/`, lt: `${SITE_URL}/playbooks/marketing/lt/` },
+    role: 'Playbook on the hub (formerly .space) — Create: marketing content prompts and templates',
   },
   {
-    name: 'HR system (.help)',
-    urls: { en: 'https://promptanatomy.help/', lt: 'https://promptanatomy.help/' },
-    role: 'Spoke — Hire: HR, recruitment, and people operations prompts',
+    name: 'People and HR playbook',
+    urls: { en: `${SITE_URL}/playbooks/people/en/`, lt: `${SITE_URL}/playbooks/people/en/` },
+    role: 'Playbook on the hub (formerly .help) — Hire: HR, recruitment, and people operations prompts',
   },
   {
-    name: 'Operations center (.ceo)',
-    urls: { en: 'https://www.promptanatomy.ceo/', lt: 'https://www.promptanatomy.ceo/' },
-    role: 'Spoke — Manage: CEO/COO leadership and operations prompts',
+    name: 'Executives playbook',
+    urls: { en: `${SITE_URL}/playbooks/executives/en/`, lt: `${SITE_URL}/playbooks/executives/lt/` },
+    role: 'Playbook on the hub (formerly .ceo) — Manage: CEO/COO leadership and operations prompts',
   },
   {
     name: 'PromptAnatomy Pro (.pro)',
@@ -142,7 +142,7 @@ export const TOPICS_LT = [
  * Starter/Core euros live on .app; 399 EUR is the IVS workshop, not a Stripe SKU.
  */
 export const LLMS_LT_SUMMARY =
-  'Promptų Anatomija (promptanatomy.app) – dvikalbė DI mokymų sistema: 6 blokų metodika, interaktyvūs mokymai ir lifetime prieiga. Checkout čia: Starter 39 EUR (moduliai 1–3) ir Core 99 EUR (moduliai 1–6), vienkartinis mokėjimas. 399 EUR yra IVS seminaras komandai, ne viešas Stripe planas. Prieiga – Check formoje naršyklėje, laiško su nuoroda nesiunčiame. Kasdienė promptų biblioteka – promptanatomy.info, ne .cloud (Enter pamoka).'
+  'Promptų Anatomija (promptanatomy.app) – dvikalbė DI mokymų sistema: 6 blokų metodika, interaktyvūs mokymai ir lifetime prieiga. Checkout čia: Starter 39 EUR (moduliai 1–3) ir Core 99 EUR (moduliai 1–6), vienkartinis mokėjimas. 399 EUR yra IVS seminaras komandai, ne viešas Stripe planas. Prieiga – Check formoje naršyklėje, laiško su nuoroda nesiunčiame. Kasdienė promptų biblioteka – promptanatomy.app/playbooks/library/lt/, ne pirmoji pamoka (/playbooks/daily/lt/).'
 
 /**
  * Six-Block Method — canonical one-sentence definitions for AI retrieval (llms.txt, llms-full.txt,

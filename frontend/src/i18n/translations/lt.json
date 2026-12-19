@@ -90,35 +90,35 @@
     "items": [
       {
         "title": "Įėjimas",
-        "url": "https://promptanatomy.cloud/",
+        "url": "https://www.promptanatomy.app/playbooks/daily/lt/",
         "outcome": "Pradėk naudoti DI aiškiai.",
         "tags": "Pamoka · onboarding",
         "cta": "Pradėti"
       },
       {
         "title": "Naudojimas",
-        "url": "https://www.promptanatomy.info/lt/",
+        "url": "https://www.promptanatomy.app/playbooks/library/lt/",
         "outcome": "Promptai kasdieniam darbui.",
         "tags": "Promptų biblioteka · workflow",
         "cta": "Naudoti"
       },
       {
         "title": "Kūrimas",
-        "url": "https://www.promptanatomy.space/",
+        "url": "https://www.promptanatomy.app/playbooks/marketing/lt/",
         "outcome": "Rinkodaros turinys su DI.",
         "tags": "Planai · kampanijos",
         "cta": "Kurti"
       },
       {
         "title": "Atranka",
-        "url": "https://promptanatomy.help/",
+        "url": "https://www.promptanatomy.app/playbooks/people/en/",
         "outcome": "HR užduotys greičiau.",
         "tags": "Skelbimai · atranka",
         "cta": "Atrinkti"
       },
       {
         "title": "Valdymas",
-        "url": "https://www.promptanatomy.ceo/",
+        "url": "https://www.promptanatomy.app/playbooks/executives/lt/",
         "outcome": "Sprendimai ir operacijos.",
         "tags": "Prioritetai · susitikimai",
         "cta": "Valdyti"

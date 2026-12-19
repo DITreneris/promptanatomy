@@ -42,11 +42,11 @@ Ecosystem spokes use a five-part Quick mode (role, context, reasoning, result, q
 - [Hub (conversion)](https://www.promptanatomy.app/): Hub — pricing, checkout, access, conversion
 - [Training app](https://www.promptanatomy.app/anatomy/): Interactive training app (modules 1–12, 6-block methodology; Stripe Core checkout sells 1–6; 7–12 via operator/corporate tier 9/12 grants)
 - [Ecosystem discovery map (.site)](https://promptanatomy.site): Discovery — full 9-domain journey map, maturity quiz, Prompt Builder
-- [PromptAnatomy Cloud (.cloud)](https://promptanatomy.cloud/): Spoke — Enter: onboarding and first lesson, routing to hub (LT: https://promptanatomy.cloud/)
-- [Prompt library (.info)](https://www.promptanatomy.info/en/): Spoke — Use: prompt library and daily automation workflows (LT: https://www.promptanatomy.info/lt/)
-- [Content system (.space)](https://www.promptanatomy.space/en/): Spoke — Create: marketing content prompts and templates (LT: https://www.promptanatomy.space/)
-- [HR system (.help)](https://promptanatomy.help/): Spoke — Hire: HR, recruitment, and people operations prompts (LT: https://promptanatomy.help/)
-- [Operations center (.ceo)](https://www.promptanatomy.ceo/): Spoke — Manage: CEO/COO leadership and operations prompts (LT: https://www.promptanatomy.ceo/)
+- [First lesson playbook](https://www.promptanatomy.app/playbooks/daily/): Playbook on the hub (formerly .cloud) — Enter: onboarding and first lesson (LT: https://www.promptanatomy.app/playbooks/daily/lt/)
+- [Prompt library playbook](https://www.promptanatomy.app/playbooks/library/en/): Playbook on the hub (formerly .info) — Use: prompt library and daily automation workflows (LT: https://www.promptanatomy.app/playbooks/library/lt/)
+- [Marketing playbook](https://www.promptanatomy.app/playbooks/marketing/en/): Playbook on the hub (formerly .space) — Create: marketing content prompts and templates (LT: https://www.promptanatomy.app/playbooks/marketing/lt/)
+- [People and HR playbook](https://www.promptanatomy.app/playbooks/people/en/): Playbook on the hub (formerly .help) — Hire: HR, recruitment, and people operations prompts (LT: https://www.promptanatomy.app/playbooks/people/en/)
+- [Executives playbook](https://www.promptanatomy.app/playbooks/executives/en/): Playbook on the hub (formerly .ceo) — Manage: CEO/COO leadership and operations prompts (LT: https://www.promptanatomy.app/playbooks/executives/lt/)
 - [PromptAnatomy Pro (.pro)](https://promptanatomy.pro/): Spoke — Decide: B2B scaling and enterprise AI workflows routing to hub (LT: https://promptanatomy.pro/)
 - [Knowledge hub (.blog)](https://promptanatomy.blog/): Spoke — Deepen: articles, canvases, and systems-thinking content (LT: https://promptanatomy.blog/)
 - [Community (Telegram)](https://t.me/prompt_anatomy): Public practitioner support group
@@ -68,7 +68,7 @@ prompt engineering, context engineering, context architecture, AI agents, AI aut
 
 ## LT
 
-Promptų Anatomija (promptanatomy.app) – dvikalbė DI mokymų sistema: 6 blokų metodika, interaktyvūs mokymai ir lifetime prieiga. Checkout čia: Starter 39 EUR (moduliai 1–3) ir Core 99 EUR (moduliai 1–6), vienkartinis mokėjimas. 399 EUR yra IVS seminaras komandai, ne viešas Stripe planas. Prieiga – Check formoje naršyklėje, laiško su nuoroda nesiunčiame. Kasdienė promptų biblioteka – promptanatomy.info, ne .cloud (Enter pamoka).
+Promptų Anatomija (promptanatomy.app) – dvikalbė DI mokymų sistema: 6 blokų metodika, interaktyvūs mokymai ir lifetime prieiga. Checkout čia: Starter 39 EUR (moduliai 1–3) ir Core 99 EUR (moduliai 1–6), vienkartinis mokėjimas. 399 EUR yra IVS seminaras komandai, ne viešas Stripe planas. Prieiga – Check formoje naršyklėje, laiško su nuoroda nesiunčiame. Kasdienė promptų biblioteka – promptanatomy.app/playbooks/library/lt/, ne pirmoji pamoka (/playbooks/daily/lt/).
 
 - [Pagrindinis LT](https://www.promptanatomy.app/lt): Lietuviškas landing
 - [Kainodara](https://www.promptanatomy.app/lt#pricing): Starter 39 EUR, Core 99 EUR
@@ -85,4 +85,4 @@ Temos: DI mokymai, promptų inžinerija, konteksto inžinerija, 6 blokų metodik
 - [Terms of Service](https://www.promptanatomy.app/terms): Legal — secondary for AI context
 - [Training app](https://www.promptanatomy.app/anatomy/): Interactive course; disallowed in robots.txt for hub crawl focus
 - Do not index transactional routes: https://www.promptanatomy.app/success, https://www.promptanatomy.app/cancel, https://www.promptanatomy.app/api/
-- lastUpdated: 2026-10-15
+- lastUpdated: 2026-12-19

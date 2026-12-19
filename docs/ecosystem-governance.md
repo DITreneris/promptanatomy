@@ -10,11 +10,12 @@ Išlaikyti vieną brandą su 9-domenų ekosistema + discovery svetaine taip, kad
 
 - `promptanatomy.app` — pagrindinis hub: kainodara, checkout, prieiga, konversija; LP rodo **6 spokes** (3+3 grid).
 - `promptanatomy.site` — discovery: pilnas 9-domenų žemėlapis, maturity quiz, Prompt Builder; CTA į `.app`.
-- `promptanatomy.cloud` — Enter (Adopt): onboarding, pirmoji pamoka → hub.
-- `promptanatomy.info` — Use (Adopt): promptų biblioteka, kasdieniai workflow → hub.
-- `promptanatomy.space` — Create (Apply): rinkodaros turinys → hub.
-- `promptanatomy.help` — Hire (Apply): HR, atranka → hub.
-- `promptanatomy.ceo` — Manage (Scale): vadovybė, operacijos → hub.
+- `/playbooks/daily/` — Enter (Adopt): onboarding, pirmoji pamoka. `promptanatomy.cloud` → 301.
+- `/playbooks/library/` — Use (Adopt): promptų biblioteka, kasdieniai workflow. `promptanatomy.info` → 301.
+- `/playbooks/marketing/` — Create (Apply): rinkodaros turinys. `promptanatomy.space` → 301.
+- `/playbooks/people/` — Hire (Apply): HR, atranka. `promptanatomy.help` → 301.
+- `/playbooks/executives/` — Manage (Scale): vadovybė, operacijos. `promptanatomy.ceo` → 301.
+- Penki buvę spoke'ai nuo 2026-12-19: repo užšaldyti (tik redirect `vercel.json`), Stripe išjungtas, funkcijos ir slaptieji env pašalinti. Žr. [ecosystem-canon.md](ecosystem-canon.md).
 - `promptanatomy.pro` — Decide (Scale): B2B, enterprise → hub.
 - `promptanatomy.blog` — Deepen (Learn): žinios, straipsniai (GEO + `.site`).
 - `promptanatomy.lol` — atjungtas nuo hub 2026-12-19 (ne B2B ICP); žr. [ecosystem-canon.md](ecosystem-canon.md).
@@ -30,11 +31,11 @@ Išlaikyti vieną brandą su 9-domenų ekosistema + discovery svetaine taip, kad
 
 ## KPI minimumas (14 dienų ciklas)
 
-- Outbound CTR į 6 spokes iš `ecosystem_card` (cloud, info, space, help, ceo, pro) pagal locale (LT/EN).
-- Outbound CTR į `.cloud` ir `.pro` taip pat iš `footer_network`, `navbar_mobile` (papildomi placement).
+- CTR į 5 `/playbooks` ir `.pro` iš `ecosystem_card` pagal locale (LT/EN). `/playbooks` nuorodos yra hub vidinės — be UTM.
+- „Cloud“ (`/playbooks/daily/`) ir `.pro` taip pat iš `footer_network`, `navbar_mobile`, `hero` (papildomi placement).
 - Outbound CTR į `promptanatomy.site` iš `ecosystem_site_map` (pilnas žemėlapis).
 - Hub konversijos signalas: kainodara iš nav/hero/`#pricing` (ne ekosistemos sekcijos). `ecosystem_cta_pricing_click` **nebefire’ina** — LP hub CTA į `#pricing` pašalintas.
-- Assisted conversion (srautas iš `.cloud/.pro` į `.app` ir checkout/success santykis).
+- Assisted conversion (srautas iš `/playbooks` ir `.pro` į checkout/success santykis).
 - LT/EN split ir GEO split (LT vs US/EU) pagal įėjimo kanalą.
 
 ## GEO failai (hub `.app`)
