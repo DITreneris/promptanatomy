@@ -55,8 +55,9 @@ Bendri vartai: 0 pirkimo teksto ($, PDF kortelės, Stripe checkout, refund, lice
 - [x] JSON-LD: `Product`/`Offer` mazgai ir pirkimo FAQ klausimai išimti; vietoj PDF parduotuvės — `#team-cta` blokas („See plans“ → `/#pricing`, LT → `/lt#pricing`); bendras `pb-shared.css`.
 - Liko R2/R3: executives LT puslapyje `commerce.js` rašo EN copy iš `sot.json`; og:image (.ceo) vis dar rodo PDF viršelius; ekosistemos diagrama (library) rodo spoke domenus; Alameda adresai.
 - [ ] Tomo peržiūra #1.
-- [ ] **Stripe (Tomas, dashboard):** all-time patikra .space/.ceo/.help → archyvuoti produktus → išjungti Payment Links → išjungti webhook.
-- [ ] 301 banga 5 (.cloud, .info) — spoke Vercel projektuose; banga 3 tik po Stripe.
+- [x] **Stripe (2026-12-19, CLI live):** all-time patikra .space/.ceo/.help (4 apmokėjimai, ~$40, paskutinis 2026-09-05) → 8 Payment Links išjungti, 8 produktai/kainos archyvuoti, 3 spoke webhook'ai `disabled`, 1 open session expired. Hub (€39/99/149/199, `.app` webhook) ir `.online` nepaliesti.
+- [x] 301 banga 5 (.cloud, .info) ir banga 3 (.space, .help, .ceo) — spoke Vercel projektuose, pilnas redirect įskaitant `/api/*` (Stripe istorijoje tik testiniai pirkimai). LT privatumas → `/lt/privacy`; apex → www 308; spoke `api/` ir GitHub Pages deploy workflow pašalinti, slaptieji env ištrinti. Patikra: `npm run check:spokes`.
+- [x] Hub kanono PR `pa2/canon-playbooks` (2026-12-19): ekosistemos kortelės, Hero/Navbar/Footer „Cloud“, `geo-manifest.js` ir `llms*.txt` → `/playbooks`; CI draudžia spoke domenus `llms*.txt`; `sync-playbooks.mjs` reikalauja `--force`; inzinerija v1.6.9 (`e987281`).
 
 ### R2 — redakcija (po vieną, pagal srautą)
 Bendri kriterijai kiekvienam:
@@ -74,7 +75,7 @@ Bendri kriterijai kiekvienam:
 ### R3 — QA, SEO, matavimas (visi kartu)
 - [ ] canonical / hreflang / JSON-LD → hub; `noindex` nuimti nuo executives LT.
 - [ ] Sitemap: įtraukti `/playbooks` URL; CI `loc` = 4 tikrinimas pakeičiamas sąmoningai; SEO KMK doc atnaujinamas.
-- [ ] `llms.txt` / `llms-full.txt`: `/playbooks` skiltis (`geo-manifest.js`).
+- [ ] `llms.txt` / `llms-full.txt`: `/playbooks` skiltis (`geo-manifest.js`). Spoke nuorodos jau perjungtos į `/playbooks` (kanono PR); lieka atskira skiltis su visais playbook puslapiais.
 - [ ] PostHog: `playbook_view`, `playbook_copy`, `playbook_cta_team` (projektas 155249).
 - [ ] a11y smoke, Lighthouse; paveikslėliai: marketing hero 1.9 MB, daily memes ~1.3 MB → webp/resize.
 - [ ] GSC: 404 / redirect stebėsena 2 sav. po 301.

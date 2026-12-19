@@ -5,7 +5,7 @@ import { useLocale } from '../i18n/LocaleContext'
 import { captureEcosystemOutboundClick } from '../analytics/posthog'
 import { APP_UTM_MEDIUM, siblingHref } from '../utils/appUtm'
 
-const FREE_LESSON_URL = 'https://promptanatomy.cloud/'
+const FREE_LESSON_URL = '/playbooks/daily/'
 
 const HERO_BULLET_KEYS = ['hero.bullet1', 'hero.bullet2', 'hero.bullet3']
 const TYPING_MS = 55

@@ -117,7 +117,7 @@ export default function Navbar({ onCtaClick, hasAccess = false, onTrainingClick,
   ]
   const drawerOnlyNavItems = [
     { name: t('nav.alreadyHaveAccess'), id: 'access' },
-    { name: t('nav.cloud'), id: null, href: 'https://promptanatomy.cloud/', external: true },
+    { name: t('nav.cloud'), id: null, href: locale === 'lt' ? '/playbooks/daily/lt/' : '/playbooks/daily/' },
     { name: t('nav.pro'), id: null, href: 'https://promptanatomy.pro/', external: true },
     ...(GLOSSARY_URL
       ? [{ name: t('nav.repo'), id: null, href: GLOSSARY_URL, external: true }]
@@ -316,7 +316,6 @@ export default function Navbar({ onCtaClick, hasAccess = false, onTrainingClick,
               target="_blank"
               rel={outboundRel(item.href)}
               onClick={() => {
-                if (item.href?.includes('promptanatomy.cloud')) captureEcosystemOutboundClick({ target: 'promptanatomy_cloud', placement: 'navbar_mobile', locale, pagePath: location.pathname })
                 if (item.href?.includes('promptanatomy.pro')) captureEcosystemOutboundClick({ target: 'promptanatomy_pro', placement: 'navbar_mobile', locale, pagePath: location.pathname })
                 closeMobile()
               }}
@@ -328,7 +327,10 @@ export default function Navbar({ onCtaClick, hasAccess = false, onTrainingClick,
             <a
               key={item.href}
               href={item.href}
-              onClick={closeMobile}
+              onClick={() => {
+                if (item.href.startsWith('/playbooks/daily')) captureEcosystemOutboundClick({ target: 'promptanatomy_cloud', placement: 'navbar_mobile', locale, pagePath: location.pathname })
+                closeMobile()
+              }}
               className={mobileClass}
             >
               {item.name}

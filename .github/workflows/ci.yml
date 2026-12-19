@@ -124,7 +124,12 @@ jobs:
           grep -q 'Tomas Staniulis' dist/llms-full.txt
           grep -q 'medium.com/@tomas.staniulis76' dist/llms-full.txt
           grep -q 'promptanatomy.site' dist/llms-full.txt
-          grep -q 'promptanatomy.help' dist/llms-full.txt
+          grep -q '/playbooks/people/en/' dist/llms-full.txt
+          grep -q 'https://www.promptanatomy.app/playbooks/' dist/llms.txt
+          if grep -qE 'https?://(www\.)?promptanatomy\.(cloud|info|space|help|ceo)' dist/llms.txt dist/llms-full.txt; then
+            echo '::error::llms files must link the hub /playbooks pages, not the redirected spoke domains' >&2
+            exit 1
+          fi
           head -n 1 dist/llms.txt | grep -qx '# Prompt Anatomy'
           grep -q '^>' dist/llms.txt
           grep -q '\[Home EN\](https://www.promptanatomy.app/)' dist/llms.txt

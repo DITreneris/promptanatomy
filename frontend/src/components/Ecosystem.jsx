@@ -2,30 +2,35 @@ import { ArrowRight, Users, BookOpen, Megaphone, LayoutDashboard, Zap, Cpu, Targ
 import { useLocale } from '../i18n/LocaleContext'
 import { captureEcosystemOutboundClick } from '../analytics/posthog'
 import { ECOSYSTEM_DISCOVERY_SITE } from '../site/geo-manifest'
-import { APP_UTM_MEDIUM, FIRST_PARTY_REL, withAppUtm } from '../utils/appUtm'
+import { APP_UTM_MEDIUM, FIRST_PARTY_REL, siblingHref, withAppUtm } from '../utils/appUtm'
 
 const ECOSYSTEM_MAP_URL = `${ECOSYSTEM_DISCOVERY_SITE}/#ecosystem`
 
 const FALLBACK_ICONS = [<Zap key="z" className="icon-lg" />, <BookOpen key="b" className="icon-lg" />, <Target key="t" className="icon-lg" />, <Users key="u" className="icon-lg" />, <LayoutDashboard key="d" className="icon-lg" />, <Cpu key="c" className="icon-lg" />]
 /** URL → theme index 1–4 (phase: 1=Adopt, 2=Apply, 3=Scale) */
+const PLAYBOOKS = 'https://www.promptanatomy.app/playbooks'
 const ECOSYSTEM_URL_INDEX = {
-  'https://promptanatomy.cloud/': 1,
-  'https://www.promptanatomy.info/lt/': 1,
-  'https://www.promptanatomy.info/en/': 1,
-  'https://www.promptanatomy.space/': 2,
-  'https://www.promptanatomy.space/en/': 2,
-  'https://promptanatomy.help/': 2,
-  'https://www.promptanatomy.ceo/': 3,
+  [`${PLAYBOOKS}/daily/`]: 1,
+  [`${PLAYBOOKS}/daily/lt/`]: 1,
+  [`${PLAYBOOKS}/library/en/`]: 1,
+  [`${PLAYBOOKS}/library/lt/`]: 1,
+  [`${PLAYBOOKS}/marketing/en/`]: 2,
+  [`${PLAYBOOKS}/marketing/lt/`]: 2,
+  [`${PLAYBOOKS}/people/en/`]: 2,
+  [`${PLAYBOOKS}/executives/en/`]: 3,
+  [`${PLAYBOOKS}/executives/lt/`]: 3,
   'https://promptanatomy.pro/': 3,
 }
 const ECOSYSTEM_URL_ICON = {
-  'https://promptanatomy.cloud/': <Zap key="z" className="icon-lg" />,
-  'https://www.promptanatomy.info/lt/': <BookOpen key="b" className="icon-lg" />,
-  'https://www.promptanatomy.info/en/': <BookOpen key="b" className="icon-lg" />,
-  'https://www.promptanatomy.space/': <Megaphone key="m" className="icon-lg" />,
-  'https://www.promptanatomy.space/en/': <Megaphone key="m" className="icon-lg" />,
-  'https://promptanatomy.help/': <Users key="u" className="icon-lg" />,
-  'https://www.promptanatomy.ceo/': <LayoutDashboard key="d" className="icon-lg" />,
+  [`${PLAYBOOKS}/daily/`]: <Zap key="z" className="icon-lg" />,
+  [`${PLAYBOOKS}/daily/lt/`]: <Zap key="z" className="icon-lg" />,
+  [`${PLAYBOOKS}/library/en/`]: <BookOpen key="b" className="icon-lg" />,
+  [`${PLAYBOOKS}/library/lt/`]: <BookOpen key="b" className="icon-lg" />,
+  [`${PLAYBOOKS}/marketing/en/`]: <Megaphone key="m" className="icon-lg" />,
+  [`${PLAYBOOKS}/marketing/lt/`]: <Megaphone key="m" className="icon-lg" />,
+  [`${PLAYBOOKS}/people/en/`]: <Users key="u" className="icon-lg" />,
+  [`${PLAYBOOKS}/executives/en/`]: <LayoutDashboard key="d" className="icon-lg" />,
+  [`${PLAYBOOKS}/executives/lt/`]: <LayoutDashboard key="d" className="icon-lg" />,
   'https://promptanatomy.pro/': <Cpu key="c" className="icon-lg" />,
 }
 const ECOSYSTEM_BG_CLASSES = ['bg-ecosystem-1', 'bg-ecosystem-2', 'bg-ecosystem-3', 'bg-ecosystem-4']
@@ -149,7 +154,7 @@ function renderCard(item, i, t, locale, pagePath) {
   const cta = useCtaLayout && ctaLabel && item.url && (
     <div className="mt-auto pt-3">
       <a
-        href={withAppUtm(item.url, APP_UTM_MEDIUM.ecosystemCard)}
+        href={siblingHref(item.url, APP_UTM_MEDIUM.ecosystemCard)}
         target="_blank"
         rel={FIRST_PARTY_REL}
         aria-label={ctaAriaLabel}
@@ -179,7 +184,7 @@ function renderCard(item, i, t, locale, pagePath) {
   return item.url ? (
     <a
       key={i}
-      href={withAppUtm(item.url, APP_UTM_MEDIUM.ecosystemCard)}
+      href={siblingHref(item.url, APP_UTM_MEDIUM.ecosystemCard)}
       target="_blank"
       rel={FIRST_PARTY_REL}
       onClick={() => captureEcosystemOutboundClick({ target: item.url, placement: 'ecosystem_card', locale, pagePath })}

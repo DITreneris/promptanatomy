@@ -11,15 +11,15 @@ Bilingual (LT/EN) landing hub for AI prompt engineering training, Stripe checkou
 | [promptanatomy.app](https://www.promptanatomy.app) | Hub — pricing, checkout, access |
 | [promptanatomy.app/anatomy/](https://www.promptanatomy.app/anatomy/) | Training app (M1–12 corporate12; Stripe checkout max 6, operator/Supabase grants tier 9/12) |
 | [promptanatomy.site](https://promptanatomy.site) | Ecosystem map, quiz, Prompt Builder (discovery) |
-| [promptanatomy.cloud](https://promptanatomy.cloud/) | Enter — onboarding → hub |
-| [promptanatomy.info](https://www.promptanatomy.info/en/) | Use — prompt library |
-| [promptanatomy.space](https://www.promptanatomy.space/en/) | Create — content / marketing |
-| [promptanatomy.help](https://promptanatomy.help/) | Hire — HR / recruitment |
-| [promptanatomy.ceo](https://www.promptanatomy.ceo/) | Manage — operations center |
+| [/playbooks/daily/](https://www.promptanatomy.app/playbooks/daily/) | Enter — first lesson (`promptanatomy.cloud` 301s here) |
+| [/playbooks/library/](https://www.promptanatomy.app/playbooks/library/en/) | Use — prompt library (`promptanatomy.info` 301s here) |
+| [/playbooks/marketing/](https://www.promptanatomy.app/playbooks/marketing/en/) | Create — content / marketing (`promptanatomy.space` 301s here) |
+| [/playbooks/people/](https://www.promptanatomy.app/playbooks/people/en/) | Hire — HR / recruitment (`promptanatomy.help` 301s here) |
+| [/playbooks/executives/](https://www.promptanatomy.app/playbooks/executives/en/) | Manage — operations center (`promptanatomy.ceo` 301s here) |
 | [promptanatomy.pro](https://promptanatomy.pro/) | Decide — B2B / enterprise scale |
 | [promptanatomy.blog](https://promptanatomy.blog/) | Deepen — knowledge hub |
 
-**Version:** parent **1.5.0** (`frontend/package.json`); training submodule pin — [docs/golden-legacy-standard.md](docs/golden-legacy-standard.md) §4 (`2896dcb` / tag v1.6.8).
+**Version:** parent **1.5.0** (`frontend/package.json`); training submodule pin — [docs/golden-legacy-standard.md](docs/golden-legacy-standard.md) §4 (`e987281` / tag v1.6.9).
 
 ### Publications (founder)
 

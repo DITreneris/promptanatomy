@@ -111,7 +111,7 @@ Trumpa išvada iš interneto šaltinių (GitHub repo SEO, React/Vite SPA SEO) ir
 - **llms.txt / llms-full.txt** — [generate-geo-static.mjs](../frontend/scripts/generate-geo-static.mjs): `ECOSYSTEM_DISCOVERY` eilutė ekosistemos bloke.
 - **index.html** — `<link rel="alternate" type="text/plain" href=".../llms.txt">` papildomai prie `vercel.json` `rel=describedby`.
 - **sitemap.xml** — **neplėsti** spokes; lieka 4 hub URL (`/`, `/lt`, `/privacy`, `/terms`). GSC: žr. [seo-geo-operations.md](seo-geo-operations.md).
-- **CI** — GEO smoke: `promptanatomy.site`, `promptanatomy.help` grep `dist/llms-full.txt`.
+- **CI** — GEO smoke: `promptanatomy.site`, `/playbooks/people/en/` grep `dist/llms-full.txt`; `llms*.txt` neturi turėti 301 spoke domenų (`.cloud`, `.info`, `.space`, `.help`, `.ceo`).
 
 ---
 

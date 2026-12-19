@@ -62,5 +62,5 @@
 ## 7. Ekosistemos domenų srautas (hub-and-spoke)
 
 - `promptanatomy.app` yra **hub** (checkout, prieiga, konversija).
-- `promptanatomy.cloud` ir `promptanatomy.pro` yra **spokes**, kurie siunčia kvalifikuotą srautą atgal į hub.
+- `promptanatomy.pro` yra **spoke**, kuris siunčia kvalifikuotą srautą atgal į hub. Buvęs `promptanatomy.cloud` (ir `.info`, `.space`, `.help`, `.ceo`) nuo 2026-12-19 daro 301 į hub `/playbooks/*`; jų repo neturi nei Stripe, nei `/api` funkcijų.
 - LP sluoksnyje outbound į šiuos domenus matuojamas per `ecosystem_outbound_click` (placement + locale + page_path), kad būtų galima vertinti kanalų kokybę be spėjimų.

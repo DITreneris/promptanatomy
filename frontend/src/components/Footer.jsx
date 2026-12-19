@@ -196,9 +196,7 @@ export default function Footer({ hasAccess = false, onTrainingClick, trainingLin
               </li>
               <li>
                 <a
-                  href={withAppUtm('https://promptanatomy.cloud/', APP_UTM_MEDIUM.footerNetwork)}
-                  target="_blank"
-                  rel={`${FIRST_PARTY_REL} external nofollow`}
+                  href={locale === 'lt' ? '/playbooks/daily/lt/' : '/playbooks/daily/'}
                   onClick={() =>
                     captureEcosystemOutboundClick({
                       target: 'promptanatomy_cloud',
