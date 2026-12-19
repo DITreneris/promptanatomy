@@ -107,6 +107,26 @@ jobs:
       - name: Bundle size budget (LP critical path)
         run: node scripts/check-bundle-size.mjs
 
+      - name: Hub LT legal alias redirects
+        run: |
+          node --input-type=module -e "
+          import { readFileSync } from 'node:fs'
+          const redirects = JSON.parse(readFileSync('vercel.json', 'utf8')).redirects
+          const want = [
+            ['/lt/privacy', '/privacy'],
+            ['/lt/privacy/', '/privacy'],
+            ['/lt/terms', '/terms'],
+            ['/lt/terms/', '/terms'],
+          ]
+          for (const [source, destination] of want) {
+            const rule = redirects.find((r) => r.source === source)
+            if (!rule || rule.destination !== destination || rule.permanent !== true) {
+              console.error('::error::vercel.json must permanently redirect ' + source + ' to ' + destination)
+              process.exit(1)
+            }
+          }
+          "
+
       - name: GEO static assets smoke check
         working-directory: frontend
         run: |

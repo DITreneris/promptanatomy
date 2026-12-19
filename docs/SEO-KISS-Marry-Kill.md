@@ -162,7 +162,7 @@ Trumpa išvada iš interneto šaltinių (GitHub repo SEO, React/Vite SPA SEO) ir
 
 - **Spoke domenai hub sitemap'e** — neįtraukiami (nepakito). Hub sitemap vis dar 4 URL: `/`, `/lt`, `/privacy`, `/terms`.
 - **`/playbooks/*`** — hub URL, ne spoke domenai. Sitemap lieka 4, kol R3 pakeis sitemap ir CI `loc = 4` patikrą kartu.
-- **`/lt/privacy`** — puslapio nėra. Legal lieka `/privacy` ir `/terms`.
+- **`/lt/privacy`** — puslapio nėra. `/lt/privacy` ir `/lt/terms` (su ir be `/`) 308 į `/privacy` ir `/terms`. Legal lieka `/privacy` ir `/terms`.
 - **KILL unchanged** — no SSR/Next.js; no public `/glossary`; no spoke domains in hub sitemap.
 
 ---
