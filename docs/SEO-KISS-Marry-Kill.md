@@ -158,6 +158,13 @@ Trumpa išvada iš interneto šaltinių (GitHub repo SEO, React/Vite SPA SEO) ir
 - **Neimta iš auditų** — email „Check“ ≠ signup gate (pirkimas → Stripe tiesiogiai), hreflang/canonical „contracts“ (jau yra nuo 2026-09-15), nauji `/methodology` / `/about` / `/lt/di-mokymai-*` URL, EU AI Act puslapiai. Statinis body pirmame baite — atskiras ADR (Banga 2).
 - **KILL unchanged** — no SSR/Next.js; hub sitemap still 4 URLs; no public `/glossary`; no spokes in hub sitemap.
 
+### Įgyvendinimo būsena (2026-12-19, Promptanatomy 2.0)
+
+- **Spoke domenai hub sitemap'e** — neįtraukiami (nepakito). Hub sitemap vis dar 4 URL: `/`, `/lt`, `/privacy`, `/terms`.
+- **`/playbooks/*`** — hub URL, ne spoke domenai. Sitemap lieka 4, kol R3 pakeis sitemap ir CI `loc = 4` patikrą kartu.
+- **`/lt/privacy`** — puslapio nėra. Legal lieka `/privacy` ir `/terms`.
+- **KILL unchanged** — no SSR/Next.js; no public `/glossary`; no spoke domains in hub sitemap.
+
 ---
 
 *Dokumentas: `docs/SEO-KISS-Marry-Kill.md`. Atnaujinta pagal projekto būseną ir viešas SEO praktikas.*
