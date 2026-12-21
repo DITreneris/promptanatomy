@@ -56,7 +56,7 @@
 |------------|--------|-----------|
 | SEO (KISS–Marry–Kill) | [SEO-KISS-Marry-Kill.md](SEO-KISS-Marry-Kill.md) | Sitemap, llms, Org sameAs, GEO manifest. KILL: viešas hub Žodynėlis — [ADR-0002](decisions/0002-hub-glossary-wont.md). |
 | SEO / GEO operacijos | [seo-geo-operations.md](seo-geo-operations.md) | GSC, IndexNow, post-deploy smoke. |
-| Promptanatomy 2.0 playbooks | [pa2-playbooks-content-plan.md](pa2-playbooks-content-plan.md) | Hub `/playbooks` SOT, R1–R3, cycle 4. |
+| Promptanatomy 2.0 playbooks | [pa2-playbooks-content-plan.md](pa2-playbooks-content-plan.md) | Hub `/playbooks` SOT. Kitas žingsnis: Tomo peržiūros #2–#7 ir GSC 404/redirect stebėsena. |
 | GEO citation scorecard | [templates/geo-citation-scorecard.md](templates/geo-citation-scorecard.md) | Monthly AI citation prompts; snapshots → archive. |
 | LT social pack (FB / LinkedIn) | [templates/lt-geo-social-pack.md](templates/lt-geo-social-pack.md) | 10 trumpų LT žinučių su nuorodomis į `.app` `/lt`. |
 | Ekosistemos kanonas | [ecosystem-canon.md](ecosystem-canon.md) | Hub `/playbooks` + remaining spokes `.pro` / `.blog` / `.site`; LP kortelės. |

@@ -50,6 +50,29 @@ function mdLink(label, url, note) {
   return note ? `- [${label}](${url}): ${note}` : `- [${label}](${url})`
 }
 
+function playbookSpokes() {
+  return ECOSYSTEM_SPOKES.filter((spoke) => spoke.urls.en.includes('/playbooks/'))
+}
+
+function buildPlaybooksShortLinks() {
+  return [
+    mdLink('Playbooks hub', `${SITE_URL}/playbooks/`, 'Role playbooks on this hub (EN)'),
+    mdLink('Playbooks hub LT', `${SITE_URL}/playbooks/lt/`, 'Role playbooks on this hub (LT)'),
+    ...playbookSpokes().flatMap((spoke) => [
+      mdLink(spoke.name, spoke.urls.en, spoke.role),
+      mdLink(`${spoke.name} LT`, spoke.urls.lt, spoke.role),
+    ]),
+  ].join('\n')
+}
+
+function buildPlaybooksBlock() {
+  return bulletList([
+    `Hub EN: ${SITE_URL}/playbooks/`,
+    `Hub LT: ${SITE_URL}/playbooks/lt/`,
+    ...playbookSpokes().map((spoke) => `${spoke.name}: ${spoke.urls.en} (EN) / ${spoke.urls.lt} (LT) — ${spoke.role}`),
+  ])
+}
+
 function buildEcosystemBlock() {
   const lines = [
     `Hub (conversion): ${ECOSYSTEM_HUB.url}`,
@@ -200,6 +223,7 @@ ${section(
 ${section('Method', buildMethodShort('en'))}
 ${section('Creator', buildCreatorShortLinks())}
 ${section('Publications', buildPublicationsShortLinks())}
+${section('Playbooks', buildPlaybooksShortLinks())}
 ${section('Ecosystem', buildEcosystemShortLinks())}
 ${section('Pricing', pricingLines)}
 ${section(
@@ -244,6 +268,7 @@ function buildLlmsFull(en, lt) {
     '',
     section('Creator', buildCreatorBlock()),
     section('Publications', buildPublicationsBlock(true)),
+    section('Playbooks', buildPlaybooksBlock()),
     section('Ecosystem (hub-and-spoke)', buildEcosystemBlock()),
     section('Six-Block Method (EN)', buildMethodFull('en')),
     section('Šešių blokų metodika (LT)', buildMethodFull('lt')),

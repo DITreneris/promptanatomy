@@ -30,7 +30,7 @@
 | `.cloud` | `/playbooks/daily/` | `/playbooks/daily/lt/` |
 | `.info` | `/playbooks/library/en/` | `/playbooks/library/lt/` |
 | `.space` | `/playbooks/marketing/en/` | `/playbooks/marketing/lt/` |
-| `.help` | `/playbooks/people/en/` | `/playbooks/people/en/` (LT dar nėra) |
+| `.help` | `/playbooks/people/en/` | `/playbooks/people/lt/` |
 | `.ceo` | `/playbooks/executives/en/` | `/playbooks/executives/lt/` |
 
 **Atjungta 2026-12-19 (Promptanatomy 2.0, 1 banga):** `promptanatomy.lol` (Play) nebėra kanone — ne B2B ICP. Domenas gyvas, bet hub'as, `llms.txt` ir JSON-LD į jį nebenukreipia. `promptanatomy.online` kanone niekada nebuvo.
@@ -49,7 +49,7 @@
 ## 3. Sinchronizacijos taisyklės
 
 1. Spoke URL keičiami **pirmiausia** `en.json` / `lt.json` (`ecosystem.items`), tada `geo-manifest.js` (`ECOSYSTEM_SPOKES`), tada `npm run build` (`llms.txt`, `llms-full.txt`).
-2. HR kanoninis adresas: **`www.promptanatomy.app/playbooks/people/en/`** (`promptanatomy.help` daro 301 į jį).
+2. HR kanoninis adresas: EN **`www.promptanatomy.app/playbooks/people/en/`**, LT **`www.promptanatomy.app/playbooks/people/lt/`** (`promptanatomy.help` daro 301 į EN).
 2a. `frontend/scripts/sync-playbooks.mjs` reikalauja `--force`: be jo skriptas neveikia, nes pilnas sync perrašytų hub redakciją.
 3. `ECOSYSTEM_DISCOVERY` / `ECOSYSTEM_DISCOVERY_SITE` — marketing žemėlapis, ne spoke; įtrauktas į llms ir JSON-LD `ItemList` (8-as elementas).
 4. `SeoHead.jsx` — `getEcosystemItemList(routeLocale)` (7 spokes + discovery); ne hardcoded URL.

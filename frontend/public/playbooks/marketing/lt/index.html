@@ -58,11 +58,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700;900&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
     <script type="application/ld+json">
-        {"@context":"https://schema.org","@type":"WebSite","name":"Prompt Anatomy Teams","url":"https://www.promptanatomy.app/playbooks/marketing/","inLanguage":["en","lt"],"publisher":{"@type":"Organization","name":"Prompt Anatomy","url":"https://www.promptanatomy.app/playbooks/marketing/"}}
+        {"@context":"https://schema.org","@type":"WebSite","name":"Prompt Anatomy Teams","url":"https://www.promptanatomy.app/playbooks/marketing/","inLanguage":["en","lt"],"publisher":{"@id":"https://www.promptanatomy.app/#organization"}}
     </script>
-    <script type="application/ld+json">
-        {"@context":"https://schema.org","@type":"Organization","name":"Prompt Anatomy","url":"https://www.promptanatomy.app/playbooks/marketing/","email":"info@promptanatomy.app","address":{"@type":"PostalAddress","streetAddress":"1311 Park St, Unit #654","addressLocality":"Alameda","addressRegion":"CA","postalCode":"94501","addressCountry":"US"},"sameAs":["https://www.promptanatomy.app/playbooks/marketing/","https://t.me/prompt_anatomy"]}
-    </script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://www.promptanatomy.app/playbooks/marketing/lt/","isPartOf":{"@id":"https://www.promptanatomy.app/#website"},"publisher":{"@id":"https://www.promptanatomy.app/#organization"}}</script>
     <style>
         * {
             margin: 0;
@@ -1857,10 +1855,6 @@ Klausimai:
             <p id="footerPlaceholderHint">Nepamiršk pakeisti <strong>[auditorija]</strong>, <strong>[galvos skausmas]</strong>, <strong>[unikalus pardavimo pasiūlymas]</strong>, <strong>[kanalas]</strong> ir kitus laukus savo duomenimis</p>
             <p class="footer-product-link" id="footer-product-link">Spin-off Nr. 2 (Prompt Anatomy). Pilnas mokymas, metodika ir brand centras: <a href="https://promptanatomy.app/" target="_blank" rel="noopener noreferrer">promptanatomy.app</a>. Paskutinis atnaujinimas: 2026-04-30.</p>
             <p class="footer-email"><span id="footer-email-label">El. paštas:</span> <a href="mailto:info@promptanatomy.app">info@promptanatomy.app</a></p>
-            <address class="footer-address" id="footer-address" aria-labelledby="footer-address-label">
-                <span id="footer-address-label">Pašto adresas:</span>
-                <span class="footer-address-lines">Prompt Anatomy<br>1311 Park St, Unit #654<br>Alameda, CA 94501, USA</span>
-            </address>
             <div class="tags" role="list">
                 <span class="tag" role="listitem"><span aria-hidden="true">📣</span> Rinkodara</span>
                 <span class="tag" role="listitem"><span aria-hidden="true">📚</span> 10 promptų</span>
@@ -1875,7 +1869,7 @@ Klausimai:
         </main>
     </div>
 
-    <textarea class="hidden" id="hiddenTextarea" aria-label="Kopijuojamo teksto laukas" aria-hidden="true"></textarea>
+    <textarea class="hidden" id="hiddenTextarea" aria-label="Kopijuojamo teksto laukas" aria-hidden="true" tabindex="-1"></textarea>
 
     <div class="sticky-prompt-bar no-print" id="stickyPromptBar" hidden>
         <p class="sticky-prompt-bar-label" id="stickyPromptBarLabel">Promptas</p>
@@ -2775,6 +2769,8 @@ Klausimai:
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
+  <script src="/playbooks/ph-config.js" defer></script>
+  <script src="/playbooks/ph.js" defer></script>
 </body>
 </html>
 

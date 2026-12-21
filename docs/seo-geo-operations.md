@@ -6,7 +6,7 @@
 
 ## A. `.app` sitemap — kas įtraukta ir kas ne
 
-**Įtraukta** ([frontend/public/sitemap.xml](../frontend/public/sitemap.xml)): `/`, `/lt`, `/privacy`, `/terms` (4 URL). `/en` – share URL su canonical → `/`, ne sitemap. `/playbooks/*` yra hub URL; į sitemap juos įtraukti laukiama R3 (kartu su CI `loc` patikra).
+**Įtraukta** ([frontend/public/sitemap.xml](../frontend/public/sitemap.xml)): 22 URL nuo R3 (2026-12-21) — `/`, `/lt`, `/privacy`, `/terms`, `/playbooks/`, `/playbooks/lt/`, penkių rolių indeksuojami EN/LT puslapiai ir people HR satelitai EN/LT. `/en` – share URL su canonical → `/`, ne sitemap. `daily/tools.html` ir `tools-lt.html` lieka `noindex` ir ne sitemap.
 
 **Neįtraukti sąmoningai:**
 
@@ -51,15 +51,9 @@
 ## D. Bing Webmaster Tools + IndexNow
 
 1. Bing Webmaster property — **already verified; nothing to do.** Operator UI check 2026-09-15 shows the property `promptanatomy.app` live (site selector keyed on `siteUrl=https://promptanatomy.app/`, i.e. apex, while all canonicals are `www` — Bing accepts this and crawls fine, so do not "fix" it). Verification was **not** done by file or meta tag: `BingSiteAuth.xml` and `msvalidate.01` are absent from the repo, and a request for `/BingSiteAuth.xml` returns the SPA shell rather than a 404 (see §E) — so the property must have been verified by DNS or GSC import, which leave no repo artifact. **Corrects [gsc-2026-09-04.md](archive/snapshots/gsc-2026-09-04.md), which listed „Bing Webmaster: property verified + sitemap — pending“: that was already stale when written.**
-2. Submit `https://www.promptanatomy.app/sitemap.xml` (tas pats kaip GSC) — **done; submitted 2026-03-15.** Operator UI 2026-09-15: known sitemaps 1, errors 0, warnings 0, **4 URLs discovered** (matches the 4-URL hub canon exactly), status `Success`, last crawl **2026-09-13**. Bing is crawling the hub on its own; no resubmit needed unless the sitemap gains or loses a URL.
+2. Submit `https://www.promptanatomy.app/sitemap.xml` (tas pats kaip GSC) — **done; submitted 2026-03-15.** Operator UI 2026-09-15: known sitemaps 1, errors 0, warnings 0, **4 URLs discovered** (tuometinis 4-URL hub kanonas), status `Success`, last crawl **2026-09-13**. Nuo R3 (2026-12-21) repo sitemap turi 22 URL. Po to, kai R3 bus live, GSC ir Bing sitemap reikia submitinti iš naujo — 2026-09-15 skaičius 4 nebėra dabartinis kanonas.
 3. IndexNow key — **key file added 2026-09-15, not yet deployed.** Key `19a7ca026f5a48ca8e65de6f0cab8b97`, served from [frontend/public/19a7ca026f5a48ca8e65de6f0cab8b97.txt](../frontend/public/19a7ca026f5a48ca8e65de6f0cab8b97.txt) (exactly 32 bytes, no trailing newline). Self-issued (IndexNow allows 8–128 chars of `[a-zA-Z0-9-]`); the hosted key file **is** the ownership proof, so this does not depend on step 1. Not a secret — it is public by design, so it belongs in the repo, not in env. *Open check for the operator: Bing Webmaster → IndexNow tab may already hold a key generated in the UI. A host may have several valid keys, so a pre-existing one is not a conflict — but if you prefer it, use that key and delete this file instead.*
-4. After a meaningful hub deploy, POST IndexNow for the four sitemap URLs:
-
-```bash
-curl -X POST "https://api.indexnow.org/indexnow" \
-  -H "Content-Type: application/json; charset=utf-8" \
-  -d "{\"host\":\"www.promptanatomy.app\",\"key\":\"19a7ca026f5a48ca8e65de6f0cab8b97\",\"keyLocation\":\"https://www.promptanatomy.app/19a7ca026f5a48ca8e65de6f0cab8b97.txt\",\"urlList\":[\"https://www.promptanatomy.app/\",\"https://www.promptanatomy.app/lt\",\"https://www.promptanatomy.app/privacy\",\"https://www.promptanatomy.app/terms\"]}"
-```
+4. After a meaningful hub deploy, POST IndexNow for every `<loc>` in the live sitemap (22 URL nuo R3). Iki R3 deploy live sitemap dar gali būti 4 URL.
 
 Expect `200 OK` (accepted) or `202 Accepted` (key validation pending). `403` = key file not reachable; `422` = URL not under the declared host.
 
@@ -83,8 +77,8 @@ curl -sI https://www.promptanatomy.app/llms-full.txt   # 200
 curl -s  https://www.promptanatomy.app/lt | grep -o '<title>[^<]*</title>'   # LT title, not EN
 curl -s  https://www.promptanatomy.app/lt | grep -c 'Turn random AI chats'   # 0
 curl -sI https://www.promptanatomy.app/lt | grep -i '^link:'                 # describedby llms.txt
-curl -s  https://www.promptanatomy.app/sitemap.xml | grep -c '<loc>'         # 4
-curl -sI https://www.promptanatomy.app/lt/privacy     # 308; Location /privacy (relative or absolute)
+curl -s  https://www.promptanatomy.app/sitemap.xml | grep -c '<loc>'         # 22
+curl -sI https://www.promptanatomy.app/lt/privacy     # 308; Location /privacy (relative or absolute). Live 2026-12-19 after PR #130.
 curl -sI https://www.promptanatomy.app/lt/terms       # 308; Location /terms
 curl -sI https://promptanatomy.app/lt/privacy         # 307 → https://www.promptanatomy.app/lt/privacy
 # ADR-0003 static first-byte body (2026-10-14): raw HTML carries H1 + six blocks without JS

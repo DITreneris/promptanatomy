@@ -37,6 +37,21 @@ The free playbooks at promptanatomy.app/playbooks use a five-part Quick mode (ro
 - [Beyond the Chatbox: Mastering the Prompt Anatomy AI Operating System](https://medium.com/@tomas.staniulis76/beyond-the-chatbox-mastering-the-prompt-anatomy-ai-operating-system-ad955724804e): Founder essay on moving from ad-hoc AI chat to a repeatable Prompt Anatomy training system for business workflows.
 - [Context Architecture Will Define AI Winners in 2026](https://medium.com/@tomas.staniulis76/context-architecture-will-define-ai-winners-in-2026-73b0dadab300): Thought leadership on context engineering and why structured context design separates effective AI adopters in 2026.
 
+## Playbooks
+
+- [Playbooks hub](https://www.promptanatomy.app/playbooks/): Role playbooks on this hub (EN)
+- [Playbooks hub LT](https://www.promptanatomy.app/playbooks/lt/): Role playbooks on this hub (LT)
+- [First lesson playbook](https://www.promptanatomy.app/playbooks/daily/): Playbook on the hub (formerly .cloud) — Enter: onboarding and first lesson
+- [First lesson playbook LT](https://www.promptanatomy.app/playbooks/daily/lt/): Playbook on the hub (formerly .cloud) — Enter: onboarding and first lesson
+- [Prompt library playbook](https://www.promptanatomy.app/playbooks/library/en/): Playbook on the hub (formerly .info) — Use: prompt library and daily automation workflows
+- [Prompt library playbook LT](https://www.promptanatomy.app/playbooks/library/lt/): Playbook on the hub (formerly .info) — Use: prompt library and daily automation workflows
+- [Marketing playbook](https://www.promptanatomy.app/playbooks/marketing/en/): Playbook on the hub (formerly .space) — Create: marketing content prompts and templates
+- [Marketing playbook LT](https://www.promptanatomy.app/playbooks/marketing/lt/): Playbook on the hub (formerly .space) — Create: marketing content prompts and templates
+- [People and HR playbook](https://www.promptanatomy.app/playbooks/people/en/): Playbook on the hub (formerly .help) — Hire: HR, recruitment, and people operations prompts
+- [People and HR playbook LT](https://www.promptanatomy.app/playbooks/people/lt/): Playbook on the hub (formerly .help) — Hire: HR, recruitment, and people operations prompts
+- [Executives playbook](https://www.promptanatomy.app/playbooks/executives/en/): Playbook on the hub (formerly .ceo) — Manage: CEO/COO leadership and operations prompts
+- [Executives playbook LT](https://www.promptanatomy.app/playbooks/executives/lt/): Playbook on the hub (formerly .ceo) — Manage: CEO/COO leadership and operations prompts
+
 ## Ecosystem
 
 - [Hub (conversion)](https://www.promptanatomy.app/): Hub — pricing, checkout, access, conversion
@@ -45,7 +60,7 @@ The free playbooks at promptanatomy.app/playbooks use a five-part Quick mode (ro
 - [First lesson playbook](https://www.promptanatomy.app/playbooks/daily/): Playbook on the hub (formerly .cloud) — Enter: onboarding and first lesson (LT: https://www.promptanatomy.app/playbooks/daily/lt/)
 - [Prompt library playbook](https://www.promptanatomy.app/playbooks/library/en/): Playbook on the hub (formerly .info) — Use: prompt library and daily automation workflows (LT: https://www.promptanatomy.app/playbooks/library/lt/)
 - [Marketing playbook](https://www.promptanatomy.app/playbooks/marketing/en/): Playbook on the hub (formerly .space) — Create: marketing content prompts and templates (LT: https://www.promptanatomy.app/playbooks/marketing/lt/)
-- [People and HR playbook](https://www.promptanatomy.app/playbooks/people/en/): Playbook on the hub (formerly .help) — Hire: HR, recruitment, and people operations prompts (LT: https://www.promptanatomy.app/playbooks/people/en/)
+- [People and HR playbook](https://www.promptanatomy.app/playbooks/people/en/): Playbook on the hub (formerly .help) — Hire: HR, recruitment, and people operations prompts (LT: https://www.promptanatomy.app/playbooks/people/lt/)
 - [Executives playbook](https://www.promptanatomy.app/playbooks/executives/en/): Playbook on the hub (formerly .ceo) — Manage: CEO/COO leadership and operations prompts (LT: https://www.promptanatomy.app/playbooks/executives/lt/)
 - [PromptAnatomy Pro (.pro)](https://promptanatomy.pro/): Spoke — Decide: B2B scaling and enterprise AI workflows routing to hub (LT: https://promptanatomy.pro/)
 - [Knowledge hub (.blog)](https://promptanatomy.blog/): Spoke — Deepen: articles, canvases, and systems-thinking content (LT: https://promptanatomy.blog/)
@@ -85,4 +100,4 @@ Temos: DI mokymai, promptų inžinerija, konteksto inžinerija, 6 blokų metodik
 - [Terms of Service](https://www.promptanatomy.app/terms): Legal — secondary for AI context
 - [Training app](https://www.promptanatomy.app/anatomy/): Interactive course; disallowed in robots.txt for hub crawl focus
 - Do not index transactional routes: https://www.promptanatomy.app/success, https://www.promptanatomy.app/cancel, https://www.promptanatomy.app/api/
-- lastUpdated: 2026-12-19
+- lastUpdated: 2026-12-21

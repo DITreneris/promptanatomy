@@ -1399,10 +1399,10 @@ body.sticky-bar-visible {
   background: #0f766e;
 }
 
-.cb-quality-hint {
+.cb-output-sheet .cb-quality-hint {
   margin: 0;
   font-size: 0.85rem;
-  color: #cbd5e1;
+  color: #e2e8f0;
   line-height: 1.4;
 }
 
@@ -1444,10 +1444,10 @@ body.sticky-bar-visible {
   color: var(--color-text-inverse);
 }
 
-.cb-tools-desc {
+.cb-output-sheet .cb-tools-desc {
   margin: 0.25rem 0 var(--space-3);
   font-size: 0.85rem;
-  color: var(--color-hero-diagram-muted);
+  color: #e2e8f0;
 }
 
 .cb-tool-grid {
@@ -2156,7 +2156,7 @@ pre.code-text {
 }
 
 .header-brand-name-accent {
-  color: var(--color-brand-primary);
+  color: #855d14;
 }
 
 @media (min-width: 640px) {

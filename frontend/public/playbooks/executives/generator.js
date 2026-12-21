@@ -252,9 +252,9 @@
     var activeDepth = 'GREITA';
 
     var WEEKLY_SAMPLE = {
-        s_pajamos: '$12,500',
-        s_sanaudos: '$9,800',
-        s_likutis: '$115,000',
+        s_pajamos: '€12,500',
+        s_sanaudos: '€9,800',
+        s_likutis: '€115,000',
         projektai: 'New product launch (70%), CRM migration (45%), SEO (20%)',
         s_pipeline: '3 proposals pending, 2 demos scheduled',
         question: 'Which projects should be prioritized and what are the top 3 actions this week?'
@@ -377,7 +377,7 @@
     }
 
     function applyStaticLocaleText() {
-        document.documentElement.lang = locale === 'lt' ? 'lt' : 'en-US';
+        document.documentElement.lang = locale === 'lt' ? 'lt' : 'en';
 
         if (locale !== 'lt') {
             return;
@@ -532,22 +532,22 @@
             horizonSelect.options[2].text = uiText('Šie metai', 'This year');
             horizonSelect.options[3].text = uiText('3 metai', '3 years');
         }
-        setPlaceholder('m-goal', uiText('Pvz.: Pasiekti 100K MRR per Q2', 'E.g.: Reach $100K MRR by Q2'));
-        setPlaceholder('m-income', uiText('Pvz.: 45 000 €', 'E.g.: $45,000'));
-        setPlaceholder('m-expenses', uiText('Pvz.: 38 000 €', 'E.g.: $38,000'));
-        setPlaceholder('m-profit', uiText('Pvz.: 7 000 €', 'E.g.: $7,000'));
-        setPlaceholder('m-cash', uiText('Pvz.: 120 000 €', 'E.g.: $120,000'));
+        setPlaceholder('m-goal', uiText('Pvz.: Pasiekti 100K MRR per Q2', 'E.g.: Reach €100K MRR by Q2'));
+        setPlaceholder('m-income', uiText('Pvz.: 45 000 €', 'E.g.: €45,000'));
+        setPlaceholder('m-expenses', uiText('Pvz.: 38 000 €', 'E.g.: €38,000'));
+        setPlaceholder('m-profit', uiText('Pvz.: 7 000 €', 'E.g.: €7,000'));
+        setPlaceholder('m-cash', uiText('Pvz.: 120 000 €', 'E.g.: €120,000'));
         setPlaceholder('m-runway', uiText('Pvz.: 16 mėn.', 'E.g.: 16 months'));
         setPlaceholder('m-facts', uiText('Pvz.: Praradome 2 klientus, bet pritraukėme 5 naujus. Naujas produktas paleidžiamas kitą mėnesį.', 'E.g.: Lost 2 clients but gained 5 new. New product launch next month.'));
         setPlaceholder('m-question', uiText('Pvz.: Kokius 3 veiksmus turėčiau atlikti šią savaitę?', 'E.g.: What 3 actions should I take this week?'));
-        setPlaceholder('d-pajamos', uiText('Pvz.: 2 340 €', 'E.g.: $2,340'));
+        setPlaceholder('d-pajamos', uiText('Pvz.: 2 340 €', 'E.g.: €2,340'));
         setPlaceholder('d-klientai', uiText('Pvz.: 3 naujos užklausos', 'E.g.: 3 new leads'));
-        setPlaceholder('d-islaidos', uiText('Pvz.: 1 200 €', 'E.g.: $1,200'));
+        setPlaceholder('d-islaidos', uiText('Pvz.: 1 200 €', 'E.g.: €1,200'));
         setPlaceholder('d-ivykiai', uiText('Pvz.: Pasirašyta sutartis su X, atšauktas susitikimas su Y, serverio incidentas 2h', 'E.g.: Contract signed with X, meeting cancelled with Y, server incident 2h'));
         setPlaceholder('d-question', uiText('Pvz.: Ką turėčiau daryti šiandien kitaip?', 'E.g.: What should I do differently today?'));
-        setPlaceholder('s-pajamos', uiText('Pvz.: 12 500 €', 'E.g.: $12,500'));
-        setPlaceholder('s-sanaudos', uiText('Pvz.: 9 800 €', 'E.g.: $9,800'));
-        setPlaceholder('s-likutis', uiText('Pvz.: 115 000 €', 'E.g.: $115,000'));
+        setPlaceholder('s-pajamos', uiText('Pvz.: 12 500 €', 'E.g.: €12,500'));
+        setPlaceholder('s-sanaudos', uiText('Pvz.: 9 800 €', 'E.g.: €9,800'));
+        setPlaceholder('s-likutis', uiText('Pvz.: 115 000 €', 'E.g.: €115,000'));
         setPlaceholder('s-projektai', uiText('Pvz.: Naujo produkto paleidimas (70%), CRM migracija (45%), SEO optimizacija (20%)', 'E.g.: New product launch (70%), CRM migration (45%), SEO (20%)'));
         setPlaceholder('s-pipeline', uiText('Pvz.: 3 pasiūlymai laukia atsakymo, 2 demo suplanuoti', 'E.g.: 3 proposals pending, 2 demos scheduled'));
         setPlaceholder('s-question', uiText('Pvz.: Kuriuos projektus prioritetizuoti šią savaitę?', 'E.g.: Which projects to prioritize this week?'));
@@ -680,14 +680,14 @@
         }
         var footerSummary = document.querySelector('[data-copy-footer-summary]');
         if (footerSummary) footerSummary.textContent = uiText(
-            'KPI į savaitės prioritetus—nemokamas generatorius ir optional CEO playbooks.',
-            'Weekly CEO operating brief—free builder plus optional playbooks.'
+            'Nemokamas brief šiame puslapyje. Duomenys lieka jūsų naršyklėje.',
+            'Free brief on this page. Your inputs stay in your browser.'
         );
         var footerProductLink = document.querySelector('[data-copy-footer-product-link]') || document.querySelector('.footer-product-link');
         if (footerProductLink) {
             footerProductLink.innerHTML = uiText(
-                'Promptų Anatomijos ekosistema · Mokymai ir checkout → <a href="' + ENTITY_FOOTER_URL + '" target="_blank" rel="noopener noreferrer">promptanatomy.app</a>',
-                'Part of Prompt Anatomy · Training & checkout → <a href="' + ENTITY_FOOTER_URL + '" target="_blank" rel="noopener noreferrer">promptanatomy.app</a>'
+                'Promptų Anatomijos ekosistema · <a href="/playbooks/lt/">Visi playbook’ai</a> · <a href="/lt">Promptų Anatomijos mokymai</a>',
+                'Part of Prompt Anatomy · <a href="/playbooks/">All playbooks</a> · <a href="/">Prompt Anatomy training</a>'
             );
         }
         var hubContext = document.querySelector('[data-copy-hub-context]');
@@ -754,9 +754,27 @@
         document.querySelectorAll('.hub-map-item[data-module]').forEach(function (el) {
             var mod = el.getAttribute('data-module');
             if (mod === 'hub') el.setAttribute('href', ANATOMY_URL);
-            if (mod === 'library') el.setAttribute('href', '/playbooks/library/');
-            if (mod === 'content') el.setAttribute('href', '/playbooks/marketing/');
-            if (mod === 'free-lesson') el.setAttribute('href', '/playbooks/daily/');
+            if (mod === 'library') {
+                el.setAttribute('href', locale === 'lt' ? '/playbooks/library/lt/' : '/playbooks/library/');
+                if (el.tagName === 'A') el.textContent = uiText('Biblioteka', 'Library');
+            }
+            if (mod === 'content') {
+                el.setAttribute('href', locale === 'lt' ? '/playbooks/marketing/lt/' : '/playbooks/marketing/');
+                if (el.tagName === 'A') el.textContent = uiText('Turinys', 'Content');
+            }
+            if (mod === 'free-lesson') {
+                el.setAttribute('href', locale === 'lt' ? '/playbooks/daily/lt/' : '/playbooks/daily/');
+                if (el.tagName === 'A') el.textContent = uiText('Pamoka', 'Free Lesson');
+            }
+            if (mod === 'operations') {
+                var here = el.querySelector('.hub-map-here');
+                el.childNodes.forEach(function (node) {
+                    if (node.nodeType === 3 && node.textContent.trim()) {
+                        node.textContent = uiText('Operacijos ', 'Operations ');
+                    }
+                });
+                if (here) here.textContent = uiText('jūs čia', 'you are here');
+            }
         });
 
         if (window.lucide && typeof window.lucide.createIcons === 'function') {

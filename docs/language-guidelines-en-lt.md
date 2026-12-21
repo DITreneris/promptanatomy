@@ -46,7 +46,7 @@ Nav/footer etiketės pagal `lt.json` / `en.json` (Metodas, Ekosistema, Kainodara
 
 ## 4. Legal (SPA vs crawler)
 
-- Canonical ir og:url lieka `/privacy` / `/terms`. Sitemap — 4 URL; nėra `/lt/privacy` puslapio. `/lt/privacy` ir `/lt/terms` 308 į `/privacy` ir `/terms`.
+- Canonical ir og:url lieka `/privacy` / `/terms`. Sitemap — 22 URL nuo R3 (hub + `/playbooks`); nėra `/lt/privacy` puslapio. `/lt/privacy` ir `/lt/terms` 308 į `/privacy` ir `/terms`.
 - Crawler / direct URL / refresh → EN `privacy.html` / `terms.html` ([generate-legal-static.mjs](../frontend/scripts/generate-legal-static.mjs); Vercel rewrite). GEO dump — `privacy.md` / `terms.md` ([generate-geo-static.mjs](../frontend/scripts/generate-geo-static.mjs)). Tik iš `en.json`. Static Home nuoroda = `/` (EN).
 - In-app navigacija iš LP (Footer `Link`, be refresh) → SPA `useLocale()` + `LocaleToggle`; Home/Back = `localeHomePath` (`/lt` | `/en`).
 - Nauji `legal.*` raktai — abiejuose JSON; LT = tie patys faktai, tu, laconic.

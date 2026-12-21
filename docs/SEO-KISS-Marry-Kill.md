@@ -24,7 +24,7 @@ Trumpa išvada iš interneto šaltinių (GitHub repo SEO, React/Vite SPA SEO) ir
 | **20 GitHub topics** | Per daug – atrodo triukšmingai. Pakanka 5–10 tiksliai pasirinktų. |
 | **Dinaminis sitemap su 100+ URL** | Projektas turi kelis statinius puslapius (/ , /success , /cancel). Paprastas statinis `sitemap.xml` užtenka. |
 | **Atskiros subdomenų/kelio strategijos vien kalbai** | Dabar LT/EN per lang switcher – paprasčiau palikti vieną domeną + `hreflang` / `lang` atributai. |
-| **Viešas hub Žodynėlis** (`/glossary`, per-term URL, `glossary.json` kopija, `/anatomy/` ungating) | Hub = konversija, ne wiki. Thin 1–2 sakinių puslapiai; sitemap lieka 4 URL; be SSR; Žodynėlis = training produktas. [ADR-0002](decisions/0002-hub-glossary-wont.md). |
+| **Viešas hub Žodynėlis** (`/glossary`, per-term URL, `glossary.json` kopija, `/anatomy/` ungating) | Hub = konversija, ne wiki. Thin 1–2 sakinių puslapiai; sitemap nuo R3 — 22 URL (hub + `/playbooks`); be SSR; Žodynėlis = training produktas. [ADR-0002](decisions/0002-hub-glossary-wont.md). |
 
 ---
 
@@ -110,7 +110,7 @@ Trumpa išvada iš interneto šaltinių (GitHub repo SEO, React/Vite SPA SEO) ir
 - **JSON-LD ItemList** — [SeoHead.jsx](../frontend/src/components/SeoHead.jsx): 8 items (7 spokes + `promptanatomy.site` discovery) iš `getEcosystemItemList(routeLocale)`; locale-aware spoke URLs.
 - **llms.txt / llms-full.txt** — [generate-geo-static.mjs](../frontend/scripts/generate-geo-static.mjs): `ECOSYSTEM_DISCOVERY` eilutė ekosistemos bloke.
 - **index.html** — `<link rel="alternate" type="text/plain" href=".../llms.txt">` papildomai prie `vercel.json` `rel=describedby`.
-- **sitemap.xml** — **neplėsti** spokes; lieka 4 hub URL (`/`, `/lt`, `/privacy`, `/terms`). GSC: žr. [seo-geo-operations.md](seo-geo-operations.md).
+- **sitemap.xml** — **neplėsti** spokes. Nuo R3 (2026-12-21) hub sitemap turi 22 URL: `/`, `/lt`, `/privacy`, `/terms`, `/playbooks/`, `/playbooks/lt/` ir indeksuojami rolių EN/LT puslapiai, įskaitant people HR satelitus. `tools.html` ir `tools-lt.html` lieka noindex ir ne sitemap. GSC: žr. [seo-geo-operations.md](seo-geo-operations.md).
 - **CI** — GEO smoke: `promptanatomy.site`, `/playbooks/people/en/` grep `dist/llms-full.txt`; `llms*.txt` neturi turėti 301 spoke domenų (`.cloud`, `.info`, `.space`, `.help`, `.ceo`).
 
 ---
@@ -160,9 +160,9 @@ Trumpa išvada iš interneto šaltinių (GitHub repo SEO, React/Vite SPA SEO) ir
 
 ### Įgyvendinimo būsena (2026-12-19, Promptanatomy 2.0)
 
-- **Spoke domenai hub sitemap'e** — neįtraukiami (nepakito). Hub sitemap vis dar 4 URL: `/`, `/lt`, `/privacy`, `/terms`.
-- **`/playbooks/*`** — hub URL, ne spoke domenai. Sitemap lieka 4, kol R3 pakeis sitemap ir CI `loc = 4` patikrą kartu.
-- **`/lt/privacy`** — puslapio nėra. `/lt/privacy` ir `/lt/terms` (su ir be `/`) 308 į `/privacy` ir `/terms`. Legal lieka `/privacy` ir `/terms`.
+- **Spoke domenai hub sitemap'e** — neįtraukiami (nepakito).
+- **`/playbooks/*`** — hub URL, ne spoke domenai. R3 (2026-12-21): sitemap ir CI `loc` = 22. Spoke hostai `<loc>` viduje vis dar draudžiami.
+- **`/lt/privacy`** — puslapio nėra. `/lt/privacy` ir `/lt/terms` (su ir be `/`) 308 į `/privacy` ir `/terms` (PR #130, live 2026-12-19). Legal lieka `/privacy` ir `/terms`.
 - **KILL unchanged** — no SSR/Next.js; no public `/glossary`; no spoke domains in hub sitemap.
 
 ---
