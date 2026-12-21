@@ -1,6 +1,6 @@
 /**
  * Prompt Anatomy hire spoke – shared runtime (EN public product)
- * Locale from <html lang> (build outputs en-US). Authoring template uses lang="lt"; shipped pages use en-US only.
+ * Locale from <html lang>. Pages use lang="en" or lang="lt".
  */
 (function() {
     'use strict';
@@ -829,7 +829,7 @@
     }
 
     function loadSotConfig() {
-        if (!document.getElementById('pdf-guides')) {
+        if (!document.getElementById('pdf-guides') && !document.getElementById('hiring-tool')) {
             return Promise.resolve(null);
         }
         return fetch('/playbooks/people/config/sot.json', { cache: 'no-store' })
@@ -873,11 +873,103 @@
         } catch (e) { /* ignore */ }
     }
 
+    var LT_HIRING_FIELDS = {
+        prompt1: {
+            company: { label: 'Įmonė', token: '[įmonė, pvz., Vilnius]' },
+            location: { label: 'Rolės vieta', token: '[pvz., Nuotolinis – ES, Hibridinis – Vilnius arba Biure – Kaunas]' },
+            role: { label: 'Rolė', token: '[pareigų pavadinimas]' },
+            period: { label: 'Ataskaitinis laikotarpis', token: '[pvz., 2026-07-01–2026-09-30]' },
+            applicants: { label: 'Kandidatai', token: '- Kandidatai: [ ]' },
+            interviews: { label: 'Pokalbiai', token: '- Pokalbiai: [ ]' },
+            offers: { label: 'Pasiūlymai', token: '- Pasiūlymai: [ ]' },
+            accepted: { label: 'Priimti pasiūlymai', token: '- Priimti pasiūlymai: [ ]' }
+        },
+        prompt2: {
+            company: { label: 'Įmonė', token: '[įmonė, pvz., Vilnius]' },
+            location: { label: 'Rolės vieta', token: '[pvz., Nuotolinis – ES, Hibridinis – Vilnius arba Biure – Kaunas]' },
+            role: { label: 'Rolė', token: '[pareigų pavadinimas]' },
+            days90: { label: 'Pirmos 90 dienų', token: 'Darbas, kurį šis žmogus turi atlikti per pirmas 90 dienų: [ ]' },
+            strong: { label: 'Stiprus darbuotojas', token: '[stebimas darbas, ne asmenybė]' },
+            train: { label: 'Ką galime išmokyti', token: 'Ką galime išmokyti po įdarbinimo: [ ]' }
+        },
+        prompt3: {
+            company: { label: 'Įmonė', token: '[įmonė, pvz., Vilnius]' },
+            location: { label: 'Rolės vieta', token: '[pvz., Vilnius, Nuotolinis – ES arba Hibridinis – Kaunas]' },
+            ad: { label: 'Darbo skelbimo tekstas', token: '[įklijuok čia]' },
+            pay: { label: 'Atlygis', token: '[atlyginimo rėžis, pvz., 70 000–90 000 €]' }
+        },
+        prompt4: {
+            company: { label: 'Įmonė', token: '[įmonė, pvz., Vilnius]' },
+            role: { label: 'Rolė', token: '[pareigų pavadinimas]' },
+            location: { label: 'Rolės vieta', token: '[pvz., Nuotolinis – ES, Hibridinis – Vilnius arba Biure – Kaunas]' },
+            industry: { label: 'Sritis', token: '[pvz., B2B SaaS]' },
+            skills: { label: 'Privalomi įgūdžiai', token: '[2–4 įgūdžiai, kuriuos šis žmogus naudojo darbe]' }
+        },
+        prompt5: {
+            role: { label: 'Rolė', token: '[pareigų pavadinimas]' },
+            location: { label: 'Rolės vieta', token: '[pvz., Nuotolinis – ES, Hibridinis – Vilnius arba Biure – Kaunas]' },
+            competencies: { label: 'Kompetencijos', token: '[3–5, susietos su darbu]' },
+            must: { label: 'Privalomi reikalavimai', token: '[stebimi, privalomi pirmą dieną]' }
+        },
+        prompt6: {
+            role: { label: 'Rolė', token: '[pareigų pavadinimas]' },
+            location: { label: 'Rolės vieta', token: '[pvz., Nuotolinis – ES]' },
+            salary: { label: 'Atlyginimo rėžis', token: '[pvz., 70 000–90 000 €]' },
+            offered: { label: 'Ką pasiūlėme', token: 'Ką pasiūlėme: [ ]' },
+            said: { label: 'Ką kandidatas pasakė', token: '[įklijuok arba parašyk „nesurinkta“]' }
+        },
+        prompt7: {
+            company: { label: 'Įmonė', token: '[įmonė, pvz., Vilnius]' },
+            role: { label: 'Rolė', token: '[pareigų pavadinimas]' },
+            location: { label: 'Rolės vieta', token: '[pvz., Vilnius, Nuotolinis – ES arba Hibridinis – Kaunas]' },
+            phone: { label: 'Kontaktinis telefonas', token: '[pasirinktinai, pvz., +370 600 12345]' },
+            salary: { label: 'Atlyginimo rėžis', token: '[pvz., 70 000–90 000 €]' },
+            offer: { label: 'Ką siūlome', token: 'Ką siūlome: [ ]' }
+        },
+        prompt8: {
+            role: { label: 'Rolė', token: '[pareigų pavadinimas]' },
+            location: { label: 'Rolės vieta', token: '[pvz., Vilnius arba Nuotolinis – ES]' },
+            start: { label: 'Pradžios data', token: '[YYYY-MM-DD]' },
+            manager: { label: 'Vadovas', token: '[vardas arba rolė]' }
+        },
+        prompt9: {
+            company: { label: 'Įmonė', token: '[įmonė, pvz., Vilnius]' },
+            location: { label: 'Rolės vieta', token: '[pvz., Kaunas, Nuotolinis – ES arba Hibridinis – Vilnius]' },
+            role: { label: 'Rolė', token: '[pareigų pavadinimas]' },
+            reasons: { label: 'Priežastys', token: 'Priežastys, kurias girdėjome: [ ]' }
+        },
+        prompt10: {
+            role: { label: 'Rolė', token: '[pareigų pavadinimas]' },
+            location: { label: 'Rolės vieta', token: '[pvz., Nuotolinis – ES, Hibridinis – Vilnius arba Biure – Kaunas]' },
+            stuck: { label: 'Užstrigęs etapas', token: '[kandidatai, pokalbiai, pasiūlymai arba priimti pasiūlymai]' },
+            tried: { label: 'Ką jau išbandėme', token: 'Ką jau išbandėme: [ ]' },
+            period: { label: 'Ataskaitinis laikotarpis', token: '[pvz., paskutinės 90 dienų]' }
+        }
+    };
+
+    function localizeHiringFields(fieldsByPrompt) {
+        if (locale !== 'lt') return fieldsByPrompt;
+        var out = {};
+        Object.keys(fieldsByPrompt).forEach(function(promptId) {
+            var overlay = LT_HIRING_FIELDS[promptId] || {};
+            out[promptId] = (fieldsByPrompt[promptId] || []).map(function(field) {
+                var lt = overlay[field.id];
+                if (!lt) return field;
+                var next = {};
+                Object.keys(field).forEach(function(key) { next[key] = field[key]; });
+                next.label = lt.label;
+                next.token = lt.token;
+                return next;
+            });
+        });
+        return out;
+    }
+
     function initHiringTool(config) {
         var root = document.getElementById('hiring-tool');
         if (!root) return;
         var tool = config && config.marketing && config.marketing.hiringTool;
-        var fieldsByPrompt = (tool && tool.fields) || {};
+        var fieldsByPrompt = localizeHiringFields((tool && tool.fields) || {});
         var form = document.getElementById('hiringToolForm');
         var fieldsRoot = document.getElementById('hiringToolFields');
         var output = document.getElementById('hiringToolOutput');
@@ -948,7 +1040,7 @@
             if (!saved) return;
             if (memory.role) {
                 saved.hidden = false;
-                saved.textContent = ((tool && tool.savedRoleLabel) || 'Saved role') + ': ' + memory.role;
+                saved.textContent = uiText('Išsaugota rolė', (tool && tool.savedRoleLabel) || 'Saved role') + ': ' + memory.role;
             } else {
                 saved.hidden = true;
                 saved.textContent = '';

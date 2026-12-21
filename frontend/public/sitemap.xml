@@ -2,18 +2,90 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.promptanatomy.app/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://www.promptanatomy.app/lt</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://www.promptanatomy.app/privacy</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://www.promptanatomy.app/terms</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/lt/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/daily/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/daily/lt/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/library/en/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/library/lt/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/marketing/en/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/marketing/lt/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/people/en/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/people/lt/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/people/en/hr-ai-prompts/job-description/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/people/en/hr-ai-prompts/interview-scorecard/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/people/en/hr-ai-prompts/master-hiring-prompt/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/people/lt/hr-ai-prompts/job-description/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/people/lt/hr-ai-prompts/interview-scorecard/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/people/lt/hr-ai-prompts/master-hiring-prompt/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/executives/en/</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.promptanatomy.app/playbooks/executives/lt/</loc>
+    <lastmod>2026-12-21</lastmod>
   </url>
 </urlset>

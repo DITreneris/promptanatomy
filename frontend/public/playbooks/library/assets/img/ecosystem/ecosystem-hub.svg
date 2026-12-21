@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Prompt Anatomy on promptanatomy.app</title>
+  <desc id="desc">Five playbooks on promptanatomy.app, plus promptanatomy.pro, promptanatomy.blog, and promptanatomy.site.</desc>
+  <rect width="1200" height="675" fill="#0b1320"/>
+  <circle cx="600" cy="300" r="92" fill="#0b1320" stroke="#cfa73a" stroke-width="4"/>
+  <text x="600" y="292" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">promptanatomy.app</text>
+  <text x="600" y="320" text-anchor="middle" fill="#cfa73a" font-family="Segoe UI, sans-serif" font-size="16">hub</text>
+  <g fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="18">
+    <text x="210" y="120">/playbooks/daily/</text>
+    <text x="760" y="120">/playbooks/library/</text>
+    <text x="150" y="250">/playbooks/marketing/</text>
+    <text x="820" y="250">/playbooks/people/</text>
+    <text x="390" y="470">/playbooks/executives/</text>
+  </g>
+  <g fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="16">
+    <text x="180" y="560">promptanatomy.pro</text>
+    <text x="500" y="560">promptanatomy.blog</text>
+    <text x="820" y="560">promptanatomy.site</text>
+  </g>
+  <g stroke="#cfa73a" stroke-width="2" fill="none">
+    <path d="M320 140 L520 250"/>
+    <path d="M860 140 L680 250"/>
+    <path d="M300 250 L520 300"/>
+    <path d="M900 250 L680 300"/>
+    <path d="M520 450 L560 380"/>
+  </g>
+</svg>

@@ -12,7 +12,7 @@
 
 export const SITE_URL = 'https://www.promptanatomy.app'
 
-export const LAST_UPDATED = '2026-12-19'
+export const LAST_UPDATED = '2026-12-21'
 
 /** Marketing / discovery site — full 9-domain map, quiz, Anatomizer (not a spoke). */
 export const ECOSYSTEM_DISCOVERY_SITE = 'https://promptanatomy.site'
@@ -74,7 +74,7 @@ export const ECOSYSTEM_SPOKES = [
   },
   {
     name: 'People and HR playbook',
-    urls: { en: `${SITE_URL}/playbooks/people/en/`, lt: `${SITE_URL}/playbooks/people/en/` },
+    urls: { en: `${SITE_URL}/playbooks/people/en/`, lt: `${SITE_URL}/playbooks/people/lt/` },
     role: 'Playbook on the hub (formerly .help) — Hire: HR, recruitment, and people operations prompts',
   },
   {

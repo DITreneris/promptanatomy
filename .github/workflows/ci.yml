@@ -104,6 +104,10 @@ jobs:
         working-directory: frontend
         run: node scripts/check-logo-dims.mjs
 
+      - name: Playbook review locks
+        working-directory: frontend
+        run: node scripts/check-playbook-review.mjs
+
       - name: Bundle size budget (LP critical path)
         run: node scripts/check-bundle-size.mjs
 
@@ -145,6 +149,7 @@ jobs:
           grep -q 'medium.com/@tomas.staniulis76' dist/llms-full.txt
           grep -q 'promptanatomy.site' dist/llms-full.txt
           grep -q '/playbooks/people/en/' dist/llms-full.txt
+          grep -q '/playbooks/people/lt/' dist/llms-full.txt
           grep -q 'https://www.promptanatomy.app/playbooks/' dist/llms.txt
           if grep -qE 'https?://(www\.)?promptanatomy\.(cloud|info|space|help|ceo)' dist/llms.txt dist/llms-full.txt; then
             echo '::error::llms files must link the hub /playbooks pages, not the redirected spoke domains' >&2
@@ -158,14 +163,23 @@ jobs:
           grep -q '## LT' dist/llms.txt
           grep -q 'DI mokymai' dist/llms.txt
           grep -q '## Method' dist/llms.txt
+          grep -q '## Playbooks' dist/llms.txt
+          grep -q '/playbooks/people/lt/' dist/llms.txt
           grep -q 'REASONING' dist/llms-full.txt
           grep -q 'Quick mode' dist/llms-full.txt
           grep -q 'areaServed' dist/index.html
           grep -q '## Optional' dist/llms.txt
           test -f dist/sitemap.xml
-          [ "$(grep -c '<loc>' dist/sitemap.xml)" = "4" ]
+          [ "$(grep -c '<loc>' dist/sitemap.xml)" = "22" ]
           grep -q '<loc>https://www.promptanatomy.app/</loc>' dist/sitemap.xml
           grep -q '<loc>https://www.promptanatomy.app/lt</loc>' dist/sitemap.xml
+          grep -q '<loc>https://www.promptanatomy.app/playbooks/</loc>' dist/sitemap.xml
+          grep -q '<loc>https://www.promptanatomy.app/playbooks/people/lt/</loc>' dist/sitemap.xml
+          grep -q '<loc>https://www.promptanatomy.app/playbooks/executives/lt/</loc>' dist/sitemap.xml
+          if grep -q 'tools.html\|tools-lt.html' dist/sitemap.xml; then
+            echo '::error::Hub sitemap must not list daily tools pages' >&2
+            exit 1
+          fi
           if grep -qE '<loc>[^<]*promptanatomy\.(site|cloud|info|space|help|ceo|pro|blog|lol)' dist/sitemap.xml; then
             echo '::error::Hub sitemap must not list spoke or discovery domains' >&2
             exit 1

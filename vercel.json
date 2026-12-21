@@ -77,6 +77,7 @@
     { "source": "/playbooks/people", "destination": "/playbooks/people/en/", "permanent": true },
     { "source": "/playbooks/people/", "destination": "/playbooks/people/en/", "permanent": true },
     { "source": "/playbooks/people/en", "destination": "/playbooks/people/en/", "permanent": true },
+    { "source": "/playbooks/people/lt", "destination": "/playbooks/people/lt/", "permanent": true },
     { "source": "/playbooks/daily", "destination": "/playbooks/daily/", "permanent": true },
     { "source": "/playbooks/daily/lt", "destination": "/playbooks/daily/lt/", "permanent": true }
   ],

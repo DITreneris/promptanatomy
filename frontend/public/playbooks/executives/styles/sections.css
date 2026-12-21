@@ -612,11 +612,13 @@
 .mode-tab-desc {
     font-size: var(--text-xs);
     font-weight: 500;
-    opacity: 0.8;
+    color: #334155;
+    opacity: 1;
 }
 
 .mode-tab.is-active .mode-tab-desc {
-    opacity: 0.9;
+    color: #4A148C;
+    opacity: 1;
 }
 
 .mode-tab-icon {

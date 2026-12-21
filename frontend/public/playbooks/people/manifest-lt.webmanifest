@@ -1,0 +1,26 @@
+{
+  "name": "Promptų Anatomija",
+  "short_name": "Atranka",
+  "description": "10 nemokamų kopijuojamų DI promptų visam atrankos ciklui — diagnostika, rolės apibrėžimas, kandidatų paieška, pokalbis, pasiūlymas, įvedimas.",
+  "start_url": "/playbooks/people/lt/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F8FA",
+  "theme_color": "#103B5A",
+  "lang": "lt",
+  "icons": [
+    {
+      "src": "/playbooks/people/apple-touch-icon.png?v=1.6.9",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/playbooks/people/favicon.svg?v=1.6.9",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
